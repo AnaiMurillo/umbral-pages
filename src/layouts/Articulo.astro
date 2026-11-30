@@ -193,7 +193,8 @@ const conCursiva = (t: string) => escapar(t).replace(/\*(.+?)\*/g, '<em>$1</em>'
   .recomendaciones dt { font-weight: 700; }
   .recomendaciones dd { margin: var(--s-1) 0 0; }
 
-  .cierre { position: relative; z-index: 1; display: grid; gap: var(--s-3); max-width: calc(46rem + 2 * var(--gutter)); margin-top: var(--s-6); }
+  .cierre { position: relative; z-index: 1; display: grid; gap: var(--s-3); max-width: calc(52rem + 2 * var(--gutter)); margin-top: var(--s-6); }
+  @media (min-width: 52rem) { .cierre { font-size: 1.125rem; } }
   .cierre__llevar { border-width: 2.5px; }
   .cierre__hallazgo--largo { font-size: clamp(1.3rem, 1.1rem + 0.9vw, 1.75rem) !important; line-height: 1.2 !important; }
   .cierre__como :global(.acordeon) { margin: 0; border-radius: var(--r-card); }

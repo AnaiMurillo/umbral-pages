@@ -32,7 +32,7 @@ const config = {
 } as const;
 const c = actual ? { etiqueta: String(n), titulo } : config[n];
 ---
-<Parada escena={escenas[n]} etiqueta={c.etiqueta} titulo={c.titulo} nombre={c.titulo ?? c.etiqueta} evitar={art.criaturaPilar}>
+<Parada escena={escenas[n]} etiqueta={c.etiqueta} titulo={c.titulo} nombre={c.titulo ?? c.etiqueta} evitar={art.criaturaPilar} ancha={actual}>
   {actual && <div class="escena-libre"><slot /></div>}
 
   {!actual && n === 1 && <div class="escena-gancho"><slot /></div>}
@@ -81,6 +81,11 @@ const c = actual ? { etiqueta: String(n), titulo } : config[n];
 
 <style>
   .escena-libre :global(> p:last-child) { margin-bottom: 0; }
+  /* Lectura cómoda en computador: letra más grande y líneas de unos 70 caracteres. */
+  @media (min-width: 52rem) {
+    .escena-libre { font-size: clamp(1.125rem, 0.95rem + 0.35vw, 1.3rem); line-height: 1.65; }
+    .escena-libre :global(> p) { max-width: 68ch; }
+  }
   .escena-gancho { font-size: var(--t-lead); }
   .escena-gancho :global(p:last-child) { margin-bottom: 0; }
   .escena-instruccion { font-size: var(--t-lead); }

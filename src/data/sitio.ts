@@ -22,7 +22,7 @@ export const sitio = {
  * publicado, el bloque no aparece aunque la bandera esté activa.
  */
 export const banderas = {
-  pruebaRapida: { activa: false, articulo: 'sigues-pagando-lo-que-no-usas' },
+  pruebaRapida: { activa: true, articulo: 'sigues-pagando-lo-que-no-usas' },
 };
 
 // ==========================================================

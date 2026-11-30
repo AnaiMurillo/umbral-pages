@@ -24,15 +24,17 @@ interface Props {
   evitar?: NombreCriatura;
   /** Mostrar el slot "figura" en lugar de la criatura (p. ej. el cerebro). */
   conFigura?: boolean;
+  /** Escena de lectura larga (artículos): en computador la tarjeta ocupa más ancho. */
+  ancha?: boolean;
 }
-const { escena, etiqueta, nombre, titulo, nivel = 'h2', criatura, id: idSeccion, pilar, evitar, conFigura = false } = Astro.props;
+const { escena, etiqueta, nombre, titulo, nivel = 'h2', criatura, id: idSeccion, pilar, evitar, conFigura = false, ancha = false } = Astro.props;
 const comp = paradas[escena];
 let nombreCriatura = criatura ?? comp.criatura;
 if (!criatura && evitar && nombreCriatura === evitar) nombreCriatura = alternativa[nombreCriatura];
 const id = `parada-${escena}`;
 const Titulo = nivel;
 ---
-<section id={idSeccion} class:list={['parada', `parada--${escena}`, `parada--${comp.lado}`]} data-parada={escena} data-pilar={pilar} data-pilar-parada={pilar} aria-labelledby={titulo ? `${id}-titulo` : undefined} aria-label={titulo ? undefined : (nombre ?? etiqueta)}>
+<section id={idSeccion} class:list={['parada', `parada--${escena}`, `parada--${comp.lado}`, { 'parada--ancha': ancha }]} data-parada={escena} data-pilar={pilar} data-pilar-parada={pilar} aria-labelledby={titulo ? `${id}-titulo` : undefined} aria-label={titulo ? undefined : (nombre ?? etiqueta)}>
   <div class="parada__criatura" data-ancla>
     {conFigura && Astro.slots.has('figura') ? <slot name="figura" /> : <Criatura nombre={nombreCriatura} />}
     <Objetos lista={comp.objetos} id={escena} />
@@ -95,6 +97,13 @@ const Titulo = nivel;
     .parada--izq .parada__tarjeta { grid-column: 2; grid-row: 1; }
     .parada--der .parada__criatura { grid-column: 2; grid-row: 1; justify-self: center; margin-right: 0; }
     .parada--der .parada__tarjeta { grid-column: 1; grid-row: 1; }
+
+    /* Escenas de lectura larga: más ancho para el texto (≈ 760-820 px) y criatura más angosta. */
+    .parada--ancha { max-width: calc(1240px + 2 * var(--gutter)); column-gap: clamp(1.5rem, 3vw, 3.5rem); }
+    .parada--ancha.parada--izq { grid-template-columns: minmax(0, 0.62fr) minmax(0, 1.38fr); }
+    .parada--ancha.parada--der { grid-template-columns: minmax(0, 1.38fr) minmax(0, 0.62fr); }
+    .parada--ancha .parada__criatura { width: clamp(280px, 26vw, 420px); }
+    .parada--ancha .parada__tarjeta { padding: clamp(2rem, 1.2rem + 2vw, 3.25rem); }
 
     .parada--cabecera { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); padding-top: 8vh; }
     .parada--cabecera .parada__criatura { width: clamp(300px, 36vw, 520px); top: 14vh; }

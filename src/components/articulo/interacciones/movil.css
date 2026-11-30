@@ -1,0 +1,137 @@
+/* ==========================================================
+   Interacciones con aspecto de app real en un celular.
+   La pantalla usa la tipografía del sistema y colores de app (no los del sitio)
+   para que se sienta como una app de verdad. Siempre clara por dentro, como
+   un teléfono en modo claro; el marco se ve en ambos modos del sitio.
+   Contraste AA en todo el texto, objetivos táctiles de 44 px o más.
+   ========================================================== */
+
+/* Bloque de la interacción: texto a un lado y teléfono al otro cuando hay espacio. */
+.ix { container-type: inline-size; margin: var(--s-5) 0 0; }
+.ix__rejilla { display: grid; gap: var(--s-4); align-items: start; }
+@container (min-width: 40rem) {
+  .ix__rejilla { grid-template-columns: minmax(0, 1fr) 21.5rem; gap: var(--s-5); }
+  .ix__texto { position: sticky; top: 6rem; }
+}
+.ix__etiqueta { font-weight: 700; color: var(--fg); }
+.ix__instruccion { margin: var(--s-2) 0 0; }
+.ix__aviso {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-3);
+  margin-top: var(--s-3); padding: var(--s-2) var(--s-3);
+  background: var(--mantequilla); color: var(--on-color); border-radius: 16px;
+}
+.ix__aviso p { margin: 0; font-weight: 700; font-size: var(--t-small); }
+.ix__aviso .boton { font-size: var(--t-small); }
+
+/* ---------- El teléfono ---------- */
+.movil {
+  --m-fondo: #F2F2F7; --m-tarjeta: #FFFFFF; --m-texto: #1C1C1E; --m-gris: #5E5E63;
+  --m-linea: #D1D1D6; --m-acento: #5B3FD9; --m-acento-txt: #FFFFFF; --m-rojo: #C4271C;
+  width: 100%; max-width: 21.5rem; margin-inline: auto;
+  border: 11px solid #111214; border-radius: 48px;
+  outline: 1.5px solid var(--outline); outline-offset: 0;
+  background: var(--m-fondo); color: var(--m-texto);
+  overflow: hidden; position: relative;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Roboto', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 15px; line-height: 1.35; letter-spacing: -0.01em;
+}
+.movil__pantalla { min-height: 36rem; display: flex; flex-direction: column; }
+/* Isla superior (decorativa) */
+.movil__isla { height: 34px; display: grid; place-items: center; background: var(--m-fondo); }
+.movil__isla::before { content: ''; width: 92px; height: 24px; border-radius: 999px; background: #111214; }
+/* Barra de la app */
+.movil__barra {
+  display: grid; grid-template-columns: 44px 1fr 44px; align-items: center;
+  min-height: 44px; padding: 0 6px; background: var(--m-fondo);
+}
+.movil__barra-titulo { text-align: center; font-weight: 600; font-size: 16px; margin: 0; }
+.movil__volver {
+  width: 44px; height: 44px; border: 0; background: none; color: var(--m-acento); cursor: pointer;
+  font: inherit; font-size: 26px; line-height: 1; border-radius: 12px;
+}
+.movil__cuerpo { flex: 1; padding: 10px 16px 18px; display: flex; flex-direction: column; gap: 14px; }
+.movil__grande { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; margin: 4px 0 0; outline-offset: 4px; }
+.movil__texto { margin: 0; color: var(--m-texto); }
+.movil__suave { margin: 0; color: var(--m-gris); font-size: 13px; }
+.movil__paso { margin: 0; color: var(--m-gris); font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+
+/* Listas agrupadas (ajustes) */
+.movil__grupo { background: var(--m-tarjeta); border-radius: 12px; overflow: hidden; }
+.movil__fila {
+  width: 100%; min-height: 48px; display: flex; align-items: center; gap: 12px;
+  padding: 0 14px; border: 0; background: var(--m-tarjeta); color: var(--m-texto);
+  font: inherit; text-align: left; cursor: pointer;
+}
+.movil__fila + .movil__fila { border-top: 1px solid var(--m-linea); }
+.movil__fila-icono { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; color: #fff; font-size: 15px; flex: none; }
+.movil__fila-texto { flex: 1; }
+.movil__fila-flecha { color: var(--m-gris); font-size: 20px; }
+
+/* Botones de app */
+.movil__btn {
+  width: 100%; min-height: 50px; border: 0; border-radius: 14px; cursor: pointer;
+  font: inherit; font-size: 17px; font-weight: 600;
+  background: var(--m-acento); color: var(--m-acento-txt);
+}
+.movil__btn--gris { background: #E5E5EA; color: var(--m-texto); }
+.movil__btn--rojo { background: var(--m-rojo); color: #FFFFFF; }
+.movil__btn--borde { background: var(--m-tarjeta); color: var(--m-acento); border: 1.5px solid var(--m-acento); }
+.movil__enlace {
+  align-self: center; min-height: 44px; min-width: 44px; padding: 0 10px;
+  border: 0; background: none; cursor: pointer; font: inherit; font-size: 12.5px; color: var(--m-gris);
+}
+.movil :is(button, input):focus-visible { outline: 3px solid #111214; outline-offset: 2px; }
+
+/* Opciones en píldora */
+.movil__chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.movil__chip {
+  min-height: 44px; padding: 0 16px; border-radius: 999px; cursor: pointer;
+  border: 1.5px solid var(--m-linea); background: var(--m-tarjeta); color: var(--m-texto); font: inherit;
+}
+.movil__chip[aria-pressed='true'] { background: var(--m-acento); border-color: var(--m-acento); color: var(--m-acento-txt); }
+
+/* Campo y contador */
+.movil__campo { display: grid; gap: 6px; min-width: 0; }
+.movil__campo span { font-size: 13px; color: var(--m-gris); }
+.movil__entrada {
+  width: 100%; min-width: 0; box-sizing: border-box;
+  min-height: 46px; padding: 0 12px; border-radius: 12px; border: 1.5px solid var(--m-linea);
+  background: var(--m-tarjeta); color: var(--m-texto); font: inherit; font-size: 17px;
+}
+.movil__contador { display: grid; grid-template-columns: 56px 1fr 56px; align-items: center; background: var(--m-tarjeta); border-radius: 16px; padding: 10px; }
+.movil__contador output { text-align: center; font-size: 54px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; }
+.movil__contador button {
+  width: 56px; height: 56px; border-radius: 50%; border: 0; cursor: pointer;
+  background: #E5E5EA; color: var(--m-texto); font: inherit; font-size: 28px; font-weight: 600;
+}
+.movil__deslizador { width: 100%; min-height: 44px; accent-color: var(--m-acento); }
+.movil__empuje { margin-top: auto; display: grid; gap: 8px; }
+
+/* Tarjetas dentro de la app */
+.movil__tarjeta { background: var(--m-tarjeta); border-radius: 14px; padding: 14px; display: grid; gap: 10px; }
+.movil__tarjeta h4, .movil__titulito { margin: 0; font-size: 15px; font-weight: 700; }
+.movil__barras { display: grid; gap: 8px; }
+.movil__barra-fila { display: grid; grid-template-columns: 7.2rem 1fr 2.6rem; align-items: center; gap: 8px; font-size: 13px; }
+.movil__pista { height: 12px; border-radius: 999px; background: #E5E5EA; overflow: hidden; }
+.movil__relleno { display: block; height: 100%; border-radius: 999px; background: var(--m-acento); }
+.movil__relleno--real { background: #1E8E5A; }
+.movil__valor { text-align: right; font-weight: 700; }
+
+/* Hoja de advertencia y confirmación */
+.movil__alerta-icono { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: #FDE7E5; color: var(--m-rojo); font-size: 28px; font-weight: 800; margin: 8px auto 0; }
+.movil__centro { text-align: center; }
+
+/* Lista con casillas redondas (estilo recordatorios) */
+.movil__check { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 14px; background: var(--m-tarjeta); cursor: pointer; }
+.movil__check + .movil__check { border-top: 1px solid var(--m-linea); }
+.movil__check input { appearance: none; -webkit-appearance: none; width: 24px; height: 24px; border-radius: 50%; border: 2px solid #8E8E93; margin: 0; flex: none; display: grid; place-items: center; cursor: pointer; }
+.movil__check input:checked { background: var(--m-acento); border-color: var(--m-acento); }
+.movil__check input:checked::after { content: ''; width: 6px; height: 11px; border: solid #fff; border-width: 0 2.5px 2.5px 0; transform: translateY(-1px) rotate(45deg); }
+.movil__check:has(input:checked) span { color: var(--m-gris); text-decoration: line-through; }
+.movil__estado { min-height: 1.4em; text-align: center; color: var(--m-gris); font-size: 13px; margin: 0; }
+
+/* Transición entre pantallas (solo con movimiento) */
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-estatico]) .movil__vista { animation: movil-entra 220ms ease-out both; }
+}
+@keyframes movil-entra { from { opacity: 0; transform: translateX(14px); } to { opacity: 1; transform: none; } }
