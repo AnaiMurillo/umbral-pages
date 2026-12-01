@@ -3,9 +3,9 @@
     #root { position: absolute; inset: 0; background: #FCFCF0; overflow: hidden; }
     #e2-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
     #e2-ui .listo { background: #BDEBCB; }
-    #e2-lista { position: absolute; left: 0; right: 0; top: 640px; height: 600px; overflow: hidden; }
-    #e2-filas { position: absolute; left: 0; right: 0; top: 0; height: 1300px; }
-    #e2-hueco { border: 3px dashed #464746; background: transparent; }
+    #e2-lista { position: absolute; left: 0; right: 0; top: 380px; height: 980px; overflow: hidden; }
+    #e2-filas { position: absolute; left: 0; right: 0; top: 0; height: 1500px; }
+    #e2-hueco { border: 4px dashed #464746; background: transparent; }
     #e2-tap { position: absolute; left: 0; top: 0; overflow: visible; }
     #e2-titulo { top: 466px; font-size: 118px; }
     #e2-sub { top: 708px; }
@@ -17,35 +17,42 @@
       <div id="e2-ui" class="ui" data-layout-allow-overflow>
         <!-- A · oferta -->
         <div class="pane" id="e2-oferta">
-          <div class="barra" style="top:150px;width:200px"></div>
-          <div style="position:absolute;left:90px;top:500px;width:150px;height:150px;border-radius:50%;background:#7CCBE8"></div>
-          <h2 style="top:690px">Plan mensual</h2>
-          <div class="barra" style="top:800px;width:700px"></div>
-          <div class="barra" style="top:845px;width:520px"></div>
-          <div class="btn" id="e2-suscribir" style="top:960px;height:190px;background:#FF8DC7">Suscribirme</div>
+          <div class="estado"><span class="hora"></span><span class="ic"><i></i><i></i><i></i></span></div>
+          <div class="cab"><span class="atras"></span>Planes</div>
+          <div style="position:absolute;left:390px;top:390px;width:300px;height:300px;border-radius:50%;background:#7CCBE8"></div>
+          <div style="position:absolute;left:470px;top:470px;width:140px;height:140px;border-radius:36px;background:#FFFFFF"></div>
+          <h2 style="top:740px;text-align:center">Plan mensual</h2>
+          <div class="barra" style="top:880px;left:200px;width:680px"></div>
+          <div class="barra" style="top:935px;left:290px;width:500px"></div>
+          <div class="btn" id="e2-suscribir" style="top:1170px;height:170px;background:#FF8DC7">Suscribirme</div>
+          <div class="barra" style="top:1400px;left:390px;width:300px;height:22px"></div>
+          <div class="tabbar"><i></i><i></i><i></i><i></i></div><div class="home"></div>
         </div>
         <!-- B · listo -->
         <div class="pane listo" id="e2-listo">
+          <div class="estado"><span class="hora"></span><span class="ic"><i></i><i></i><i></i></span></div>
           <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0">
-            <circle cx="540" cy="760" r="150" fill="#FFFFFF"/>
-            <path id="e2-check" d="M465 765 L520 820 L625 700" fill="none" stroke="#1F2120" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1 1"/>
+            <circle cx="540" cy="700" r="210" fill="#FFFFFF"/>
+            <path id="e2-check" d="M440 705 L515 780 L655 620" fill="none" stroke="#1F2120" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1 1"/>
           </svg>
-          <h2 style="top:960px;text-align:center">Listo</h2>
+          <h2 style="top:1000px;text-align:center">Listo</h2>
+          <div class="home"></div>
         </div>
         <!-- C · ajustes -->
         <div class="pane" id="e2-ajustes">
-          <div class="barra" style="top:150px;width:200px"></div>
-          <h2 style="top:500px">Ajustes</h2>
+          <div class="estado"><span class="hora"></span><span class="ic"><i></i><i></i><i></i></span></div>
+          <div class="cab"><span class="atras"></span>Ajustes</div>
           <div id="e2-lista"><div id="e2-filas"></div></div>
+          <div class="tabbar"><i></i><i></i><i></i><i></i></div><div class="home"></div>
         </div>
         <svg id="e2-tap" width="1080" height="1920" viewBox="0 0 1080 1920">
-          <circle id="e2-ring1" cx="600" cy="1055" r="40" fill="none" stroke="#1F2120" stroke-width="8" opacity="0"/>
-          <circle id="e2-ring2" cx="600" cy="1055" r="40" fill="none" stroke="#1F2120" stroke-width="8" opacity="0"/>
-          <g id="e2-dedo-pos" transform="translate(600,1055) scale(1.5)"><g id="e2-dedo-mov"></g></g>
+          <circle id="e2-ring1" cx="540" cy="1255" r="40" fill="none" stroke="#1F2120" stroke-width="10" opacity="0"/>
+          <circle id="e2-ring2" cx="540" cy="1255" r="40" fill="none" stroke="#1F2120" stroke-width="10" opacity="0"/>
+          <g id="e2-dedo-pos" transform="translate(540,1255) scale(1.35)"><g id="e2-dedo-mov"></g></g>
         </svg>
-        <div class="chip cola-abajo" id="e2-toque1" style="left:150px;top:820px">Toque 1</div>
-        <div class="chip cola-abajo" id="e2-toque2" style="left:640px;top:820px">Toque 2</div>
-        <div class="chip cola-izq" id="e2-salir" style="left:560px;top:500px">¿Y para salir?</div>
+        <div class="chip cola-abajo" id="e2-toque1" style="left:120px;top:1010px">Toque 1</div>
+        <div class="chip cola-abajo" id="e2-toque2" style="left:660px;top:1010px">Toque 2</div>
+        <div class="chip cola-izq" id="e2-salir" style="left:560px;top:200px">¿Y para salir?</div>
       </div>
     </div>
     <div id="e2-titulo" class="titulo"><span class="marca"><span class="hl" id="e2-hl1"></span><span class="t">Patrones</span></span><br><span class="marca"><span class="hl" id="e2-hl2"></span><span class="t">oscuros</span></span></div>
@@ -66,8 +73,8 @@
       const filas = ["Perfil", "Pagos", "Ayuda", "Avisos", "Privacidad", "Idioma", "Seguridad"];
       const icos = [C.celesteV, C.mantequilla, C.menta, C.rosa, C.celeste, C.mantequilla, C.menta];
       document.getElementById("e2-filas").innerHTML = filas.map((f, i) =>
-        `<div class="fila" style="top:${i * 140}px"><span class="ico" style="background:${icos[i]}"></span>${f}<span class="rel"></span></div>`).join("")
-        + `<div class="fila" id="e2-hueco" style="top:${filas.length * 140}px"></div>`;
+        `<div class="fila" style="top:${i * 186}px"><span class="ico" style="background:${icos[i]}"></span>${f}<span class="rel"></span></div>`).join("")
+        + `<div class="fila" id="e2-hueco" style="top:${filas.length * 186}px"></div>`;
 
       const rig = new U.Rig("e2p", "P1");
       const K = U.SALA.k, OX = U.SALA.x, OY = U.SALA.y;
@@ -85,7 +92,7 @@
 
       // ---- E8: zoom a la pantalla ----
       const zIn = 0.45, zDur = 1.15;
-      tl.fromTo("#e2-cam", { ...U.CAM_E1_FIN }, { ...U.fill(r1), duration: zDur, ease: "power2.inOut", transformOrigin: "0 0" }, zIn);
+      tl.fromTo("#e2-cam", { ...U.CAM_E1_FIN }, { ...U.fillPhone(r1), duration: zDur, ease: "power2.inOut", transformOrigin: "0 0" }, zIn);
       tl.fromTo(ui, { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "none" }, zIn + zDur * 0.55);
 
       // ---- Dos toques en "dos" y "toques" ----
@@ -94,7 +101,7 @@
       [[tap1, "#e2-ring1", "#e2-toque1"], [tap2, "#e2-ring2", "#e2-toque2"]].forEach(([t, ring, chip]) => {
         tl.to("#e2-dedo-mov", { y: 14, scale: 0.96, duration: 0.07, ease: "power2.in" }, t - 0.07);
         tl.to("#e2-dedo-mov", { y: 0, scale: 1, duration: 0.12, ease: "power2.out" }, t);
-        tl.fromTo(ring, { attr: { r: 40 }, opacity: 1 }, { attr: { r: 150 }, opacity: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, t);
+        tl.fromTo(ring, { attr: { r: 40 }, opacity: 1 }, { attr: { r: 170 }, opacity: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, t);
         tl.fromTo("#e2-suscribir", { scale: 1 }, { scale: 0.96, duration: 0.07, yoyo: true, repeat: 1 }, t - 0.03);
         U.e7(tl, chip, t + 0.02);
       });
@@ -110,12 +117,12 @@
       const tAj = Math.max(L("y cuando"), tListo + 0.4);
       tl.fromTo("#e2-ajustes", { opacity: 1, xPercent: 100 }, { xPercent: 0, duration: 0.45, ease: "power3.out" }, tAj);
       tl.set("#e2-listo", { opacity: 0 }, tAj + 0.45);
-      gsap.set("#e2-dedo-pos", { attr: { transform: "translate(760,1150) scale(1.5)" } });
+      tl.set("#e2-dedo-pos", { attr: { transform: "translate(800,1180) scale(1.35)" } }, tAj + 0.25);
       tl.fromTo("#e2-dedo-mov", { y: 700 }, { y: 0, duration: 0.35, ease: "power3.out" }, tAj + 0.3);
       U.e7(tl, "#e2-salir", L("cancelar"));
       tl.fromTo("#e2-salir", { rotation: 0 }, { rotation: 4, duration: 0.3, yoyo: true, repeat: 5, ease: "sine.inOut" }, L("cancelar") + 0.3);
       // Tres pasadas de arriba abajo
-      const fondo = -(filas.length * 140 + 120 - 600);
+      const fondo = -((filas.length + 1) * 186 - 36 - 980 + 20);
       const s0 = tAj + 0.45, fin = L("aparece") + 0.2;
       const pos = [fondo, -150, fondo];
       const paso = (fin - s0) / pos.length;
@@ -129,11 +136,11 @@
 
       // ---- E8 inversa: de vuelta a ella, ya de pie, con duda ----
       const zOut = L("eso tiene") - 0.55;
-      tl.set("#e2-cam", { ...U.fill(r2) }, zOut - 0.02);
+      tl.set("#e2-cam", { ...U.fillPhone(r2) }, zOut - 0.02);
       tl.set(ui, { x: r2.x, y: r2.y, scale: r2.w / 1080 }, zOut - 0.02);
       tl.set("#e2-brazos", { opacity: 0 }, zOut - 0.02);
       tl.set("#e2-cards", { opacity: 0 }, zOut - 0.02);
-      rig.to(tl, "P2", zOut - 0.3, 0.01, "none");
+      rig.to(tl, "P2", zOut - 0.02, 0.001, "none");
       tl.to("#e2-cam", { x: 0, y: 0, scale: 1, duration: 1.1, ease: "power2.inOut" }, zOut);
       tl.to(ui, { opacity: 0, duration: 0.3, ease: "none" }, zOut + 0.15);
       rig.to(tl, "P3", L("nombre") - 0.1, 0.5);

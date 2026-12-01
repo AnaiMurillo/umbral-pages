@@ -35,7 +35,7 @@
   const UPPER = 72, FORE = 76;
   const POSES = {
     // P1 sentada con el teléfono en el regazo, hombros caídos
-    P1: { aR: 8, eR: 78, aL: 8, eL: 78, seat: 1, droop: 10, headDy: 14, tilt: 0, phone: 1, q: 0 },
+    P1: { aR: 6, eR: 92, aL: 6, eL: 92, seat: 1, droop: 10, headDy: 14, tilt: 0, phone: 1, q: 0 },
     // P2 de pie mirando el teléfono
     P2: { aR: 10, eR: 104, aL: 10, eL: 104, seat: 0, droop: 2, headDy: 10, tilt: 0, phone: 1, q: 0 },
     // P3 duda: mano en la barbilla, "?" arriba
@@ -79,8 +79,7 @@
         ${rr(-48, -20, 44, 20, 10, C.tinta)}${rr(4, -20, 44, 20, 10, C.tinta)}
       </g>
       <g id="${id}-legsSeat" opacity="0">
-        ${rr(-40, -118, 34, 112, 17, pan)}${rr(6, -118, 34, 112, 17, pan)}
-        ${rr(-46, -128, 44, 52, 22, pan)}${rr(2, -128, 44, 52, 22, pan)}
+        ${rr(-44, -80, 34, 74, 17, pan)}${rr(10, -80, 34, 74, 17, pan)}
         ${rr(-48, -20, 44, 20, 10, C.tinta)}${rr(4, -20, 44, 20, 10, C.tinta)}
       </g>
       <g id="${id}-body">
@@ -90,6 +89,9 @@
           <g transform="translate(0,-6)">${hair}</g>
         </g>
         ${rr(-60, -310, 120, 162, 46, cam)}
+        <g id="${id}-knees" opacity="0">
+          ${rr(-56, -196, 54, 70, 26, pan)}${rr(2, -196, 54, 70, 26, pan)}
+        </g>
         ${arm("R")}${arm("L")}
         <g id="${id}-phone" opacity="0">
           ${rr(-30, -52, 60, 104, 14, C.tinta)}
@@ -139,6 +141,7 @@
       this.el("body").setAttribute("transform", `translate(0,${dy})`);
       this.el("legsStand").setAttribute("opacity", p.seat < 0.5 ? 1 : 0);
       this.el("legsSeat").setAttribute("opacity", p.seat < 0.5 ? 0 : 1);
+      this.el("knees").setAttribute("opacity", p.seat < 0.5 ? 0 : 1);
       this.el("head").setAttribute("transform", `translate(0,${-352 + p.headDy}) rotate(${p.tilt})`);
       const px = (R.x + L.x) / 2, py = (R.y + L.y) / 2 - 10;
       const ph = this.el("phone");
@@ -240,22 +243,37 @@
     w = w || 520;
     const h = w / 2;
     return `<g transform="translate(${x},${y})">
-      ${rr(-w / 2 + 60, -h * 0.54, w - 120, h * 0.2, 24, C.celesteV)}
       ${rr(-w / 2, -h * 0.66, 92, h * 0.5, 40, C.celesteV)}${rr(w / 2 - 92, -h * 0.66, 92, h * 0.5, 40, C.celesteV)}
     </g>`;
   }
-  // Dedo (mano que toca): punta en (0,0), entra desde abajo
-  function dedo(id, piel) {
+  // Mano que toca: índice extendido (punta en 0,0), los otros tres dedos doblados, pulgar cruzado y puño de camiseta.
+  // Es una mano derecha vista por el dorso; las formas siguen el recorte de papel (sin contorno, tonos planos).
+  function dedo(id, piel, manga) {
     piel = piel || PIEL[1];
+    manga = manga || C.rosaV;
+    const sombra = tono(piel, -0.12);
     return `<g id="${id}">
-      ${rr(-22, 0, 44, 150, 22, piel)}
-      ${rr(-60, 110, 120, 180, 56, piel)}
-      ${rr(-14, 8, 28, 26, 10, "#F6E6D8")}
+      ${rr(48, 236, 130, 120, 30, manga)}
+      ${rr(-18, 104, 168, 150, 56, piel)}
+      ${rr(-17, 0, 38, 150, 19, piel)}
+      ${rr(24, 92, 40, 62, 20, sombra)}${rr(64, 100, 40, 58, 20, sombra)}${rr(104, 112, 38, 52, 19, sombra)}
+      ${rr(-36, 150, 92, 40, 20, sombra, ' transform="rotate(-28 10 170)"')}
+      ${rr(-8, 8, 20, 20, 8, "#F6E6D8")}
     </g>`;
+  }
+  // Aclara (+) u oscurece (−) un color hex
+  function tono(hex, k) {
+    const n = parseInt(hex.slice(1), 16);
+    const f = (c) => Math.max(0, Math.min(255, Math.round(k < 0 ? c * (1 + k) : c + (255 - c) * k)));
+    return "#" + [n >> 16, (n >> 8) & 255, n & 255].map(f).map((c) => c.toString(16).padStart(2, "0")).join("");
   }
   // Encuadre de cámara (contenedor de 1080 × 1920 con transformOrigin 0 0)
   const frame = (cx, cy, s) => ({ x: 540 - cx * s, y: 960 - cy * s, scale: s });
   const fill = (r) => { const s = 1080 / r.w; return { x: -r.x * s, y: -r.y * s, scale: s }; };
+  // E8: la pantalla del teléfono queda en x 160–920, y 300–1651 (se ve el marco del teléfono).
+  // La UI se diseña en 1080 × 1920 y se ve a escala 0,7037: lo importante va en y ≤ 1350 de la UI (≤ 1250 en pantalla).
+  const PHONE = { x: 160, y: 300, w: 760 };
+  const fillPhone = (r) => { const s = PHONE.w / r.w; return { x: PHONE.x - r.x * s, y: PHONE.y - r.y * s, scale: s }; };
   // Pantalla del teléfono de una persona en coordenadas del mundo
   function pantalla(rig, ox, oy, k) {
     const s = rig.screen;
@@ -310,5 +328,5 @@
     return `<g id="${p}-cards">${h}</g>`;
   }
 
-  window.U = { C, PIEL, CAMISETAS, POSES, rng, persona, Rig, hand, e1, e2, e3, e4, e6, e7, e9, e10, palabras, sofa, sofaBrazos, dedo, frame, fill, pantalla, rr, sala, SALA, CAM_E1_FIN, tarjetas };
+  window.U = { C, PIEL, CAMISETAS, POSES, rng, persona, Rig, hand, e1, e2, e3, e4, e6, e7, e9, e10, palabras, sofa, sofaBrazos, dedo, frame, fill, pantalla, rr, tono, fillPhone, PHONE, sala, SALA, CAM_E1_FIN, tarjetas };
 })();
