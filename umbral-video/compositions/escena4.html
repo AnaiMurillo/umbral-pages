@@ -1,0 +1,97 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #FCFCF0; overflow: hidden; }
+    #e4-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #e4-tab { left: 65px; top: 455px; width: 950px; height: 590px; }
+    #e4-svg { position: absolute; left: 0; top: 0; overflow: visible; }
+    #e4-cont { top: 112px; left: 0; width: 950px; font-size: 40px; }
+    #e4-cont b { font-size: 52px; }
+  </style>
+  <div id="root" data-composition-id="escena4" data-width="1080" data-height="1920">
+    <div id="e4-cam" data-layout-allow-overflow>
+      <svg id="e4-world" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+    </div>
+    <div id="e4-tab" class="tablero">
+      <svg id="e4-svg" width="950" height="610" viewBox="0 0 950 610">
+        <g id="e4-insp" transform="translate(0,100)"></g>
+        <g id="e4-grid" transform="translate(205,190)"></g>
+        <g id="e4-lupa" transform="translate(150,380)"></g>
+      </svg>
+      <div class="dato" id="e4-cont"><span id="e4-c1"><b id="e4-n26">0</b> países</span><span id="e4-c2"> · <b id="e4-n642">0</b> comercios con suscripciones</span></div>
+      <div id="e4-final"></div>
+    </div>
+  </div>
+  <script>
+    document.fonts.ready.then(function () {
+      const C = U.C, N = 4, t0 = T.escena(N).start;
+      const L = (f) => T.at(f, N) - t0;
+
+      // ---- Mundo: la sala de las escenas 1 a 3 (de pie, sin brazos del sofá) ----
+      document.getElementById("e4-world").innerHTML = U.sala("e4");
+      document.getElementById("e4-brazos").setAttribute("opacity", 0);
+      document.getElementById("e4-pers").innerHTML = U.persona({ id: "e4p", piel: U.PIEL[1], camiseta: C.rosaV });
+      const rig = new U.Rig("e4p", "P3");
+
+      // ---- 26 inspectores con tablilla ----
+      let ins = "";
+      for (let i = 0; i < 26; i++) {
+        ins += `<g transform="translate(${50 + i * 34},0) scale(0.19)"><g class="e4-ins">${U.persona({ id: "e4i" + i, piel: U.PIEL[i % 4], camiseta: U.CAMISETAS[i % 8], pelo: i % 3 ? C.tinta : C.gris, pantalon: i % 2 ? C.tinta : C.gris })}</g></g>`;
+      }
+      document.getElementById("e4-insp").innerHTML = ins;
+      for (let i = 0; i < 26; i++) new U.Rig("e4i" + i, "P2");
+
+      // ---- 642 tiendas: 30 columnas × 21 filas + 12 (paso 18 px) ----
+      let g = "";
+      for (let i = 0; i < 642; i++) g += U.tienda((i % 30) * 18, Math.floor(i / 30) * 18, 1, C.celesteV, "e4-t");
+      document.getElementById("e4-grid").innerHTML = g;
+      const tiendas = Array.from(document.querySelectorAll("#e4-grid .e4-t"));
+      // 486 de 642 (75,7 %) en rosa-v, orden fijo con semilla
+      const r = U.rng(642486), idx = tiendas.map((_, i) => i);
+      for (let i = idx.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [idx[i], idx[j]] = [idx[j], idx[i]]; }
+      const pint = idx.slice(0, 486);
+      document.getElementById("e4-lupa").innerHTML = U.lupa(46);
+      document.getElementById("e4-final").innerHTML = U.tablero3de4("e4");
+
+      const tl = gsap.timeline({ paused: true });
+      gsap.set("#e4-cam", { transformOrigin: "0 0" });
+      gsap.set(["#e4-c1", "#e4-c2", "#e4-lupa", "#e4-final", ".e4-ins"], { opacity: 0 });
+      gsap.set(tiendas, { opacity: 0 });
+
+      // ---- "Y no es raro": la cámara sube por el camino; ella queda abajo, pequeña, mirando arriba ----
+      const CAM = U.CAM_E4_FIN;
+      tl.fromTo("#e4-cam", { x: 0, y: 0, scale: 1 }, { ...CAM, duration: 1.1, ease: "power2.inOut" }, 0.2);
+      tl.fromTo("#e4-tab", { y: 1300 }, { y: 0, duration: 1.1, ease: "power2.inOut" }, 0.2);
+      rig.to(tl, Object.assign({}, U.POSES.P4, { headDy: -8, tilt: 0 }), 0.6, 0.5);
+
+      // ---- "autoridades de 26 países": inspectores de uno en uno + contador ----
+      const tA = L("autoridades");
+      tl.fromTo(".e4-ins", { opacity: 0, y: 150 }, { opacity: 1, y: 0, duration: 0.25, stagger: 0.05, ease: "back.out(2)", immediateRender: false }, tA);
+      tl.fromTo("#e4-c1", { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, L("26") - 0.1);
+      U.e4(tl, document.getElementById("e4-n26"), 26, L("26") - 0.1, 1.0);
+
+      // ---- "revisaron 642 comercios": se arman fila por fila; la lupa pasa ----
+      const tR = L("revisaron");
+      tiendas.forEach((t, i) => tl.to(t, { opacity: 1, duration: 0.12 }, tR + Math.floor(i / 30) * 0.075));
+      tl.fromTo("#e4-c2", { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, L("642") - 0.1);
+      U.e4(tl, document.getElementById("e4-n642"), 642, L("642") - 0.1, 1.3);
+      tl.fromTo("#e4-lupa", { opacity: 0, x: 150, y: 300 }, { opacity: 1, x: 260, y: 330, duration: 0.3, immediateRender: false }, tR + 0.6);
+      tl.to("#e4-lupa", { x: 760, y: 470, duration: 1.8, ease: "sine.inOut" }, tR + 0.9);
+      tl.to("#e4-lupa", { opacity: 0, duration: 0.2 }, tR + 2.7);
+
+      // ---- "y 3 de cada 4": ola rosa-v de izquierda a derecha (486 tiendas) ----
+      const tW = L("3 de cada");
+      pint.forEach((i) => tl.to(tiendas[i].querySelectorAll("rect,path"), { fill: C.rosaV, duration: 0.15 }, tW + (i % 30) * 0.028));
+
+      // ---- "usaban al menos un patrón oscuro": el tablero se resume en 4 tiendas grandes ----
+      const tU = L("usaban") + 0.15;
+      tl.to(["#e4-grid", "#e4-cont", "#e4-insp"], { opacity: 0, duration: 0.3 }, tU);
+      tl.fromTo("#e4-final", { opacity: 0 }, { opacity: 1, duration: 0.01, immediateRender: false }, tU + 0.25);
+      U.e3(tl, "#e4-t4-tit", tU + 0.25);
+      tl.fromTo(".e4-t4", { y: 4, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, stagger: 0.08, ease: "back.out(2)", immediateRender: false }, tU + 0.35);
+      tl.fromTo(["#e4-t4-lbl", "#e4-t4-nota"], { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, stagger: 0.15, immediateRender: false }, tU + 0.6);
+
+      rig.reset();
+      window.__timelines["escena4"] = tl;
+    });
+  </script>
+</template>

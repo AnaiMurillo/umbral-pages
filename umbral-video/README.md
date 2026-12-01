@@ -4,16 +4,18 @@ Proyecto de Hyperframes (HTML + GSAP → MP4), 1080×1920, 30 fps.
 
 | Qué | Dónde |
 |---|---|
-| Composición raíz | `index.html` (primer corte: escenas 1 a 3, 0 a 25,83 s) |
-| Escenas | `compositions/escena1.html` … `escena3.html` |
-| Subtítulos (generados) | `compositions/subtitulos.html` ← `node tools/gen.mjs --hasta 25.83` |
+| Composición raíz | `index.html` (9 escenas, 98,99 s = duración del audio) |
+| Escenas | `compositions/escena1.html` … `escena9.html` |
+| Subtítulos (generados) | `compositions/subtitulos.html` ← `node tools/gen.mjs` |
 | Tiempos por palabra | `timing.json` ← `python3 -I tools/build_timing.py` (Whisper medium, es, alineado al guión v4) |
 | Personas, teléfono, sala, efectos de texto | `assets/lib/umbral.js` · estilos en `assets/umbral.css` |
 | Voz limpia (la que usa el video) | `assets/narracion_limpia.wav` (recortada 1,18 s al inicio; Resemble Enhance con tau 0 + `tools/voz/master.sh`, −17 LUFS, pico −1,5 dB). Alternativa: `audio-src/narracion_deepfilternet.flac` |
 | Voz original | `audio-src/narracion_original.flac` · comparación en `out/comparacion_antes_despues.m4a` (original · DeepFilterNet · Resemble Enhance) |
 | Mapa horneado | `assets/mapa-region.json` ← `node tools/bake_mapa.mjs` |
 | Informe de viabilidad | `VIABILIDAD.md` · prototipos en `prototipos/` |
-| Primer corte | `out/corte1_escenas1-3_540p.mp4` |
+| Video final | `out/articulo01_con_subtitulos.mp4` y `out/articulo01_sin_subtitulos.mp4` |
+| Miniatura | `out/miniatura.png` ← `tools/miniatura/miniatura.html` (captura con Playwright a 1080 × 1920) |
+| Sin subtítulos | se renderiza con `data-hidden` en el host `#subtitulos` de `index.html` |
 
 Comandos (desde esta carpeta, con las skills instaladas: `npx skills add heygen-com/hyperframes --all`):
 

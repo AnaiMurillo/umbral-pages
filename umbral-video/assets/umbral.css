@@ -81,3 +81,16 @@
 .titulo .marca .t { position: relative; }
 .titulo-sub { position: absolute; left: 65px; width: 950px; text-align: center; font-family: "Questrial"; font-size: 40px; color: #464746; }
 .ui .estado .hora { display: block; width: 110px; height: 30px; border-radius: 15px; background: #1F2120; }
+
+/* Teléfono suelto en pantalla (escenas 5, 7 y 9) */
+.tel { position: absolute; background: #1F2120; border-radius: 64px; box-sizing: border-box; overflow: hidden; }
+.tel > .ui { border-radius: 150px; }
+/* Rótulos de datos */
+.dato { position: absolute; left: 65px; width: 950px; text-align: center; font-family: "Questrial"; font-size: 44px; color: #1F2120; line-height: 1.2; }
+.dato b { font-family: "Bricolage Grotesque"; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.nota { position: absolute; left: 65px; width: 950px; text-align: center; font-family: "Questrial"; font-size: 28px; color: #464746; line-height: 1.3; }
+.cifra { position: absolute; font-family: "Bricolage Grotesque"; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: #1F2120; text-align: center; }
+.tablero { position: absolute; background: #FFFFFF; border: 1.5px solid #1F2120; border-radius: 36px; overflow: hidden; }
+.hlw { position: relative; display: inline-block; }
+.hlw > i { position: absolute; left: -8px; right: -8px; top: 6%; bottom: 0; background: #FFE27A; border-radius: 10px; }
+.hlw > span { position: relative; }

@@ -1,0 +1,143 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #FCFCF0; overflow: hidden; }
+    #e6-svg { position: absolute; left: 0; top: 0; overflow: visible; }
+    #e6-p1, #e6-p2 { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #e6-cal { left: 278px; top: 592px; width: 524px; height: 420px; }
+    #e6-l1, #e6-l1b { top: 452px; }
+    #e6-l2 { top: 520px; }
+    #e6-l1 b, #e6-l1b b, #e6-l2 b { font-size: 56px; }
+    #e6-nota { left: 0; width: 524px; top: 364px; font-size: 22px; padding: 0 20px; box-sizing: border-box; }
+    .e6-mes { position: absolute; top: 1022px; width: 104px; height: 40px; margin-left: -52px; background: #FFFFFF; border: 1.5px solid #1F2120; border-radius: 999px;
+      font-family: "Questrial"; font-size: 28px; color: #1F2120; display: flex; align-items: center; justify-content: center; }
+    #e6-paq-t { position: absolute; width: 200px; margin-left: -100px; text-align: center; font-family: "Questrial"; font-size: 30px; color: #1F2120; }
+  </style>
+  <div id="root" data-composition-id="escena6" data-width="1080" data-height="1920">
+    <!-- Parte 1: tú hoy y tu yo del futuro -->
+    <div id="e6-p1">
+      <svg id="e6-svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+        <path d="M-60 1250 A170 170 0 0 1 280 1250 Z" fill="#D6F7FF"/>
+        <path d="M-200 1300 C 200 1230, 760 1230, 1300 1290" fill="none" stroke="#FF8DC7" stroke-width="150" stroke-linecap="round"/>
+        <circle id="e6-sol" cx="780" cy="905" r="215" fill="#FFE27A"/>
+        <g transform="translate(290,1220) scale(0.82)"><g id="e6-hoy"></g></g>
+        <g transform="translate(780,1220) scale(0.98)"><g id="e6-fut"></g></g>
+        <path id="e6-arco" d="M330 1010 Q 545 640 740 1000" fill="none" stroke="#1F2120" stroke-width="7" stroke-linecap="round" stroke-dasharray="0.012 0.03" pathLength="1"/>
+        <g id="e6-paq"><circle cx="0" cy="0" r="40" fill="#FFE27A" stroke="#1F2120" stroke-width="3"/><path d="M-14 -6 L0 8 L14 -6" stroke="#1F2120" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+        <g id="e6-agenda" transform="translate(735,960)"><g id="e6-agenda-in">
+          <rect x="-70" y="-60" width="140" height="120" rx="16" fill="#FFFFFF" stroke="#1F2120" stroke-width="3"/>
+          <rect x="-70" y="-60" width="140" height="28" rx="14" fill="#FF8DC7"/>
+        </g></g>
+      </svg>
+      <div id="e6-paq-t">tiempo y ganas</div>
+      <div class="chip cola-abajo" id="e6-chip-hoy" style="left:205px;top:720px">Tú hoy</div>
+      <div class="chip cola-abajo" id="e6-chip-fut" style="left:625px;top:640px">Tu yo del futuro</div>
+    </div>
+
+    <!-- Parte 2: gimnasios -->
+    <div id="e6-p2">
+      <div id="e6-l0" class="dato" style="top:452px">Gimnasios de EE. UU.</div>
+      <div id="e6-l1" class="dato">Esperaban ir <b id="e6-n95">0</b> veces al mes</div>
+      <div id="e6-l2" class="dato">Iban unas <b>4</b></div>
+      <div id="e6-cal" class="tablero">
+        <svg width="524" height="425" viewBox="0 0 524 425" style="position:absolute;left:0;top:0"><g id="e6-cal-g"></g></svg>
+        <div id="e6-nota" class="nota">7.752 socios; más de 17 US$ por visita frente a 10 con pase de 10 entradas; encuesta de 48 personas y registros de los gimnasios</div>
+      </div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;overflow:visible"><g id="e6-gym"></g></svg>
+      <div id="e6-mes"></div>
+    </div>
+  </div>
+  <script>
+    document.fonts.ready.then(function () {
+      const C = U.C, N = 6, t0 = T.escena(N).start, D = T.escena(N).end - t0;
+      const L = (f) => T.at(f, N) - t0;
+      const coma = (v) => (Math.round(v * 2) / 2).toFixed(1).replace(".", ",").replace(",0", "");
+
+      // ---- Personas ----
+      document.getElementById("e6-hoy").innerHTML = U.persona({ id: "e6h", piel: U.PIEL[1], camiseta: C.rosaV });
+      document.getElementById("e6-fut").innerHTML = U.persona({ id: "e6f", piel: U.PIEL[1], camiseta: C.celesteV });
+      const hoy = new U.Rig("e6h", { aR: 4, eR: 50, aL: 4, eL: 50, seat: 0, droop: 12, headDy: 16, tilt: 4, phone: 0, q: 0 });
+      const fut = new U.Rig("e6f", { aR: 8, eR: 4, aL: 8, eL: 4, seat: 0, droop: -6, headDy: -4, tilt: 0, phone: 0, q: 0 });
+
+      // ---- Gimnasio: 5 personas con mancuerna y su tarjeta "/mes" ----
+      const XS = [150, 345, 540, 735, 930];
+      let gym = "", mes = "";
+      XS.forEach((x, i) => {
+        gym += `<g transform="translate(${x},1245) scale(0.44)"><g class="e6-g">${U.persona({ id: "e6g" + i, piel: U.PIEL[(i + 2) % 4], camiseta: [C.menta, C.mantequilla, C.rosaV, C.celesteV, "#B9A7F0"][i], pelo: i % 2 ? C.gris : C.tinta })}</g></g>`;
+        mes += `<div class="e6-mes" style="left:${x}px">/mes</div>`;
+      });
+      document.getElementById("e6-gym").innerHTML = gym;
+      document.getElementById("e6-mes").innerHTML = mes;
+      const POSE_G = { aR: 40, eR: 125, aL: 8, eL: 10, seat: 0, droop: 0, headDy: 0, tilt: 0, phone: 0, q: 0 };
+      XS.forEach((x, i) => {
+        const r = new U.Rig("e6g" + i, POSE_G);
+        const h = U.hand(POSE_G, "R");
+        document.getElementById("e6g" + i + "-body").insertAdjacentHTML("beforeend",
+          `<g transform="translate(${h.x},${h.y}) rotate(20)">${U.rr(-46, -7, 92, 14, 7, C.tinta)}${U.rr(-62, -24, 22, 48, 8, C.tinta)}${U.rr(40, -24, 22, 48, 8, C.tinta)}</g>`);
+      });
+      // ---- Calendario del mes ----
+      document.getElementById("e6-cal-g").innerHTML = U.calendario(15 + 0, 15, 62, 10);
+      const full = Array.from(document.querySelectorAll("#e6-cal .cal-full")), half = Array.from(document.querySelectorAll("#e6-cal .cal-half"));
+
+      const tl = gsap.timeline({ paused: true });
+      gsap.set(["#e6-p2", "#e6-paq", "#e6-paq-t", "#e6-agenda", "#e6-chip-hoy", "#e6-chip-fut", "#e6-l1", "#e6-l2", "#e6-l0", "#e6-arco"], { opacity: 0 });
+      gsap.set("#e6-arco", { strokeDasharray: "0.012 0.03" });
+
+      // ---- Entrada: las dos figuras llegan al mismo fondo ----
+      tl.fromTo("#e6-hoy", { x: -500 }, { x: 0, duration: 0.6, ease: "power3.out" }, 0.0);
+      tl.fromTo("#e6-fut", { x: 500 }, { x: 0, duration: 0.6, ease: "power3.out" }, 0.08);
+      tl.fromTo("#e6-sol", { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.5, ease: "back.out(1.6)", transformOrigin: "50% 50%" }, 0.3);
+      U.e7(tl, "#e6-chip-hoy", L("a eso") + 0.3);
+      U.e7(tl, "#e6-chip-fut", L("a eso") + 0.55);
+      U.e9(tl, "#e6-fut", L("optimistas"));
+      U.e9(tl, "#e6-sol", L("optimistas"));
+
+      // ---- El paquete "tiempo y ganas" viaja por el arco ----
+      const tP = L("con nuestro") - 0.2;
+      tl.fromTo("#e6-arco", { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, tP - 0.3);
+      hoy.to(tl, { aR: 18, eR: 70, aL: 18, eL: 70 }, tP - 0.3, 0.35);
+      const arco = document.getElementById("e6-arco"), len = arco.getTotalLength();
+      const pq = { k: 0 }, paq = document.getElementById("e6-paq"), pqt = document.getElementById("e6-paq-t");
+      const ponPaq = () => { const p = arco.getPointAtLength(len * pq.k); paq.setAttribute("transform", `translate(${p.x},${p.y})`); pqt.style.left = p.x + "px"; pqt.style.top = p.y + 48 + "px"; };
+      ponPaq();
+      tl.fromTo(["#e6-paq", "#e6-paq-t"], { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, tP);
+      tl.fromTo(pq, { k: 0 }, { k: 1, duration: 1.0, ease: "power1.inOut", onUpdate: ponPaq, immediateRender: false }, tP);
+      fut.to(tl, { aR: 14, eR: 70, aL: 14, eL: 70 }, tP + 0.7, 0.35);
+      tl.to(["#e6-paq", "#e6-paq-t", "#e6-arco"], { opacity: 0, duration: 0.2 }, tP + 1.05);
+      // la agenda del futuro, llena de marcas
+      tl.fromTo("#e6-agenda", { opacity: 0 }, { opacity: 1, duration: 0.1, immediateRender: false }, tP + 1.1);
+      tl.fromTo("#e6-agenda-in", { scale: 0.3 }, { scale: 1.6, duration: 0.4, ease: "back.out(1.8)", immediateRender: false }, tP + 1.1);
+      const ag = document.getElementById("e6-agenda-in");
+      for (let i = 0; i < 12; i++) ag.insertAdjacentHTML("beforeend", `<rect class="e6-m" x="${-58 + (i % 4) * 30}" y="${-22 + Math.floor(i / 4) * 26}" width="22" height="18" rx="5" fill="#FFE27A"/>`);
+      tl.fromTo(".e6-m", { opacity: 0 }, { opacity: 1, duration: 0.05, stagger: 0.03, immediateRender: false }, tP + 1.3);
+
+      // ---- Gimnasios de EE. UU. ----
+      const tG = L("gimnasios") - 0.3;
+      tl.to("#e6-p1", { xPercent: -100, opacity: 0, duration: 0.5, ease: "power2.in" }, tG);
+      tl.fromTo("#e6-p2", { opacity: 0 }, { opacity: 1, duration: 0.01, immediateRender: false }, tG + 0.3);
+      tl.fromTo(".e6-g", { y: 500 }, { y: 0, duration: 0.45, stagger: 0.08, ease: "back.out(1.5)", immediateRender: false }, tG + 0.3);
+      tl.fromTo("#e6-l0", { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, tG + 0.4);
+      tl.fromTo(".e6-mes", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, stagger: 0.08, ease: "back.out(2)", immediateRender: false }, L("pagaban"));
+      tl.fromTo("#e6-cal", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out", immediateRender: false }, L("esperaban") - 0.4);
+
+      // ---- "esperaban ir casi diez veces al mes": 9 casillas y media ----
+      const tE = L("esperaban");
+      tl.to("#e6-l0", { opacity: 0, duration: 0.2 }, tE - 0.2);
+      tl.fromTo("#e6-l1", { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, tE);
+      const tC = L("casi diez") - 0.2;
+      U.e4(tl, document.getElementById("e6-n95"), 9.5, tC, 1.0, coma);
+      for (let i = 0; i < 9; i++) tl.to(full[i], { opacity: 1, duration: 0.08 }, tC + i * 0.1);
+      tl.to(half[9], { opacity: 1, duration: 0.08 }, tC + 0.95);
+
+      // ---- "y iban unas cuatro": se borran cinco y media; quedan 4 en celeste-v ----
+      const tI = L("unas cuatro");
+      tl.to([...full.slice(4, 9), half[9]], { opacity: 0, duration: 0.15, stagger: 0.04 }, tI - 0.3);
+      tl.to(full.slice(0, 4), { attr: { fill: C.celesteV }, duration: 0.3 }, tI);
+      tl.fromTo("#e6-l2", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, immediateRender: false }, tI);
+
+      // salida hacia la escena 7
+      tl.to("#e6-p2", { opacity: 0, duration: 0.25, ease: "power2.in" }, D - 0.3);
+      hoy.reset(); fut.reset();
+      window.__timelines["escena6"] = tl;
+    });
+  </script>
+</template>

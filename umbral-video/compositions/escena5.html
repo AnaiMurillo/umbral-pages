@@ -1,0 +1,331 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #FCFCF0; overflow: hidden; }
+    #e5-cam, #e5-pcam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #e5-tab { left: 65px; top: 455px; width: 950px; height: 590px; }
+    #e5-tit { top: 560px; font-size: 112px; }
+    #e5-crowdbox { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: #FCFCF0; }
+    #e5-crowd, #e5-over, #e5-pics, #e5-maze, #e5-doors { position: absolute; left: 0; top: 0; overflow: visible; }
+    #e5-lbl-crowd { top: 462px; font-size: 46px; }
+    #e5-lbl-crowd b { font-size: 60px; }
+    #e5-tit2 { top: 452px; font-size: 92px; }
+    .e5-cifra { font-size: 84px; width: 320px; }
+    .e5-sub { position: absolute; width: 360px; text-align: center; font-family: "Questrial"; font-size: 30px; color: #464746; line-height: 1.2; }
+    #e5-lblA { left: 90px; top: 1185px; width: 900px; }
+    #e5-tel { left: 600px; top: 470px; }
+    #e5-tel .ui .pane { background: #FCFCF0; }
+    #e5-dedo2 { position: absolute; left: 0; top: 0; width: 175px; height: 256px; }
+    #e5-nota { top: 1222px; }
+  </style>
+  <div id="root" data-composition-id="escena5" data-width="1080" data-height="1920">
+    <!-- Mundo de la sala (continúa la escena 4) -->
+    <div id="e5-cam" data-layout-allow-overflow>
+      <svg id="e5-world" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+    </div>
+    <div id="e5-tab" class="tablero"></div>
+    <div id="e5-tit" class="titulo"><span class="marca"><span class="hl" id="e5-tit-hl"></span><span class="t">¿Funcionan?</span></span></div>
+
+    <!-- Multitud -->
+    <div id="e5-crowdbox">
+      <div id="e5-lbl-crowd" class="dato">Casi <b id="e5-n2000">0</b> adultos · EE. UU.</div>
+      <svg id="e5-crowd" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+      <svg id="e5-over" width="1080" height="1920" viewBox="0 0 1080 1920">
+        <circle id="e5-elige" cx="0" cy="0" r="62" fill="none" stroke="#FF8DC7" stroke-width="10" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1"/>
+      </svg>
+    </div>
+
+    <!-- Participante y su teléfono -->
+    <div id="e5-pcam" data-layout-allow-overflow>
+      <svg id="e5-pworld" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+      <div id="e5-ui" class="ui" data-layout-allow-overflow>
+        <div class="pane" id="e5-plan">
+          <div class="estado"><span class="hora"></span><span class="ic"><i></i><i></i><i></i></span></div>
+          <div class="cab"><span class="atras"></span>Mi cuenta</div>
+          <div style="position:absolute;left:90px;right:90px;top:380px;height:700px;background:#FFFFFF;border:2px solid #1F2120;border-radius:48px"></div>
+          <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0">
+            <path d="M540 440 L680 495 L680 610 C680 700 610 750 540 780 C470 750 400 700 400 610 L400 495 Z" fill="#7CCBE8"/>
+            <path d="M485 610 L530 655 L605 570" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="txt" style="top:810px;left:140px;right:140px;text-align:center;color:#1F2120;font-family:'Bricolage Grotesque';font-weight:800;font-size:64px;line-height:1.08;letter-spacing:-0.02em">Servicio de protección de datos</div>
+          <div class="txt" style="top:975px;text-align:center">cobro mensual</div>
+          <div id="e5-tiene" style="position:absolute;left:250px;right:250px;top:1140px;height:110px;border-radius:999px;background:#BDEBCB;display:flex;align-items:center;justify-content:center;font-size:56px">Ya tienes el plan</div>
+          <div class="tabbar"><i></i><i></i><i></i><i></i></div><div class="home"></div>
+        </div>
+        <div class="pane" id="e5-rech">
+          <div class="estado"><span class="hora"></span><span class="ic"><i></i><i></i><i></i></span></div>
+          <div class="cab"><span class="atras"></span>Mi cuenta</div>
+          <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0">
+            <path d="M540 420 L660 467 L660 565 C660 642 600 685 540 710 C480 685 420 642 420 565 L420 467 Z" fill="#7CCBE8"/>
+          </svg>
+          <div class="txt" style="top:760px;text-align:center">Servicio de protección de datos</div>
+          <div class="btn" id="e5-rechazar" style="top:1000px;height:220px;background:#FFFFFF;border:4px solid #1F2120;font-size:96px">Rechazar</div>
+          <div class="tabbar"><i></i><i></i><i></i><i></i></div><div class="home"></div>
+        </div>
+        <div class="pane" id="e5-listo" style="background:#BDEBCB">
+          <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0">
+            <circle cx="540" cy="700" r="210" fill="#FFFFFF"/>
+            <path id="e5-check" d="M440 705 L515 780 L655 620" fill="none" stroke="#1F2120" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1 1"/>
+          </svg>
+          <h2 style="top:1000px;text-align:center">Listo</h2>
+        </div>
+        <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;overflow:visible">
+          <circle id="e5-ring" cx="540" cy="1110" r="40" fill="none" stroke="#1F2120" stroke-width="10" opacity="0"/>
+          <g transform="translate(540,1110) scale(1.35)"><g id="e5-dedo"></g></g>
+        </svg>
+        <div class="chip cola-abajo" id="e5-chip-sim" style="left:330px;top:1240px">Plan simulado</div>
+        <div class="chip cola-abajo" id="e5-chip-1" style="left:400px;top:860px">1 toque</div>
+      </div>
+    </div>
+
+    <!-- Pictogramas, teléfono B, laberinto y puertas -->
+    <svg id="e5-maze" width="1080" height="1920" viewBox="0 0 1080 1920">
+      <path id="e5-maze-p" d="M600 1150 L600 980 L1000 980 L1000 800 L560 800 L560 640 L960 640 L960 470 L620 470" fill="none" stroke="#FF8DC7" stroke-width="40" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1 1"/>
+    </svg>
+    <div id="e5-tel" class="tel">
+      <div class="ui">
+        <div class="pane" id="e5-b1">
+          <div class="estado"><span class="hora"></span><span class="ic"><i></i><i></i><i></i></span></div>
+          <h2 style="top:300px">Antes de irte…</h2>
+          <div style="position:absolute;left:390px;top:560px;width:300px;height:300px;border-radius:50%;background:#FFE27A"></div>
+          <div class="btn" style="top:1100px;height:180px;background:#FF8DC7">Quedarme</div>
+          <div class="txt" style="top:1330px;text-align:center;font-size:48px">seguir</div>
+        </div>
+        <div class="pane" id="e5-b2">
+          <div class="estado"><span class="hora"></span><span class="ic"><i></i><i></i><i></i></span></div>
+          <h2 style="top:300px">Tu oferta termina en</h2>
+          <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0">
+            <circle cx="540" cy="880" r="250" fill="none" stroke="#FFCFE9" stroke-width="60"/>
+            <circle id="e5-anillo" cx="540" cy="880" r="250" fill="none" stroke="#FF8DC7" stroke-width="60" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1" transform="rotate(-90 540 880)"/>
+          </svg>
+          <div class="cifra" id="e5-num" style="left:0;right:0;top:770px;font-size:200px">10</div>
+        </div>
+        <div class="pane" id="e5-b3">
+          <div class="estado"><span class="hora"></span><span class="ic"><i></i><i></i><i></i></span></div>
+          <h2 style="top:300px">¿No quieres dejar de no continuar?</h2>
+          <div class="btn" style="top:900px;height:180px;background:#FFFFFF;border:4px solid #1F2120">Sí</div>
+          <div class="btn" style="top:1120px;height:180px;background:#FFFFFF;border:4px solid #1F2120">No</div>
+        </div>
+      </div>
+    </div>
+    <div id="e5-dedo2"><svg width="175" height="256" viewBox="-60 -10 260 380"><g id="e5-dedo2-svg"></g></svg></div>
+    <div class="chip cola-arriba" id="e5-chB1" style="left:640px;top:1150px">Pantallas extra</div>
+    <div class="chip cola-arriba" id="e5-chB2" style="left:630px;top:1150px">Cuenta regresiva</div>
+    <div class="chip cola-arriba" id="e5-chB3" style="left:630px;top:1150px">Pregunta confusa</div>
+
+    <svg id="e5-pics" width="1080" height="1920" viewBox="0 0 1080 1920">
+      <g id="e5-pA-pos" transform="translate(250,560)"><g id="e5-pA"></g></g>
+      <g id="e5-pB-pos" transform="translate(650,650) scale(0.55)"><g id="e5-pB"></g></g>
+      <g id="e5-escudo" transform="translate(540,820)"><g id="e5-escudo-in">
+        <path d="M0 -70 L56 -48 L56 0 C56 36 28 56 0 68 C-28 56 -56 36 -56 0 L-56 -48 Z" fill="#7CCBE8"/>
+        <path d="M-100 0 L-70 0 M-88 -16 L-70 0 L-88 16" stroke="#1F2120" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M100 0 L70 0 M88 -16 L70 0 L88 16" stroke="#1F2120" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </g></g>
+    </svg>
+    <div class="cifra e5-cifra" id="e5-cA" style="left:380px;top:460px"><span id="e5-nA">0</span>%</div>
+    <div class="cifra e5-cifra" id="e5-cB" style="left:650px;top:560px"><span id="e5-nB">0</span>%</div>
+    <div class="dato" id="e5-lblA">De cada 100 personas, se quedó el 11%</div>
+    <div class="e5-sub" id="e5-sA" style="left:90px;top:1000px">1 toque para rechazar</div>
+    <div class="e5-sub" id="e5-sB" style="left:630px;top:1000px">con más pantallas</div>
+    <div id="e5-tit2" class="titulo"><span class="marca"><span class="hl" id="e5-tit2-hl"></span><span class="t">Mismo servicio</span></span></div>
+    <svg id="e5-doors" width="1080" height="1920" viewBox="0 0 1080 1920">
+      <path id="e5-camA" d="M150 1180 L330 1180" stroke="#FFCFE9" stroke-width="18" stroke-linecap="round" fill="none"/>
+      <path id="e5-camB" d="M600 1180 L600 1100 L700 1100 L700 1170 L800 1170 L800 1090 L900 1090 L900 1180 L960 1180" stroke="#FF8DC7" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none" pathLength="1" stroke-dasharray="1 1"/>
+    </svg>
+    <div class="nota" id="e5-nota">Experimento con plan simulado</div>
+  </div>
+  <script>
+    document.fonts.ready.then(function () {
+      const C = U.C, N = 5, t0 = T.escena(N).start, D = T.escena(N).end - t0;
+      const L = (f) => T.at(f, N) - t0;
+      const mil = (v) => { const n = Math.round(v); return n >= 1000 ? Math.floor(n / 1000) + "." + String(n % 1000).padStart(3, "0") : String(n); };
+
+      // ---- Sala (igual que el final de la escena 4) ----
+      document.getElementById("e5-world").innerHTML = U.sala("e5");
+      document.getElementById("e5-brazos").setAttribute("opacity", 0);
+      document.getElementById("e5-pers").innerHTML = U.persona({ id: "e5p", piel: U.PIEL[1], camiseta: C.rosaV });
+      const rig = new U.Rig("e5p", Object.assign({}, U.POSES.P4, { headDy: -8 }));
+      document.getElementById("e5-tab").innerHTML = U.tablero3de4("e5");
+
+      // ---- Multitud: 12 × 10 = 120 figuras (una muestra, no un conteo) ----
+      const COLS = 12, ROWS = 10, SX = 76, SY = 64, OX = 122, OY = 604;
+      let cr = "";
+      for (let i = 0; i < COLS * ROWS; i++) {
+        const c = i % COLS, r = Math.floor(i / COLS);
+        cr += `<g transform="translate(${OX + c * SX},${OY + r * SY}) scale(0.15)"><g class="e5-c" data-r="${r}">${U.persona({ id: "e5c" + i, piel: U.PIEL[(i * 7) % 4], camiseta: U.CAMISETAS[(i * 3) % 8], pelo: i % 3 ? C.tinta : C.gris, pantalon: [C.tinta, C.gris, C.celesteV][i % 3] })}</g></g>`;
+      }
+      document.getElementById("e5-crowd").innerHTML = cr;
+      for (let i = 0; i < COLS * ROWS; i++) new U.Rig("e5c" + i, "P0");
+      const ELEGIDA = 4 * COLS + 7; // fila 5, columna 8
+      const ec = ELEGIDA % COLS, er = Math.floor(ELEGIDA / COLS);
+      const fx = OX + ec * SX, fy = OY + er * SY; // pies de la elegida
+      gsap.set("#e5-elige", { attr: { cx: fx, cy: fy - 30 } });
+
+      // ---- Participante: misma figura, grande, con teléfono ----
+      const camQ = U.CAMISETAS[(ELEGIDA * 3) % 8];
+      document.getElementById("e5-pworld").innerHTML = `
+        <path d="M-40 1250 A260 260 0 0 1 480 1250 Z" fill="${C.celeste}"/><path d="M700 1250 A210 210 0 0 1 1120 1250 Z" fill="${C.menta}"/>
+        <path d="M-240 1330 C 160 1250, 720 1250, 900 1470 S 1060 1880, 1320 2080" fill="none" stroke="${C.rosaV}" stroke-width="280" stroke-linecap="round"/>
+        <g transform="translate(540,1250) scale(1.1)">${U.persona({ id: "e5q", piel: U.PIEL[(ELEGIDA * 7) % 4], camiseta: camQ, pelo: ELEGIDA % 3 ? C.tinta : C.gris, pantalon: [C.tinta, C.gris, C.celesteV][ELEGIDA % 3] })}</g>`;
+      const rq = new U.Rig("e5q", "P2");
+      const rr = U.pantalla(rq, 540, 1250, 1.1);
+      document.getElementById("e5-dedo").innerHTML = U.dedo("e5-d", U.PIEL[(ELEGIDA * 7) % 4], camQ);
+      document.getElementById("e5-dedo2-svg").innerHTML = U.dedo("e5-d2", U.PIEL[2], C.celesteV);
+
+      // ---- Pictogramas de 100 ----
+      const pict = (id, col) => { let h = ""; for (let i = 0; i < 100; i++) h += U.figura((i % 10) * 58, Math.floor(i / 10) * 62, C.grisClaro, id + "-f", 0.78); return h; };
+      document.getElementById("e5-pA").innerHTML = pict("e5A");
+      document.getElementById("e5-pB").innerHTML = pict("e5B");
+      const fA = Array.from(document.querySelectorAll(".e5A-f")), fB = Array.from(document.querySelectorAll(".e5B-f"));
+      // quiénes se quedan: orden fijo con semilla
+      const orden = (seed) => { const r = U.rng(seed), a = Array.from({ length: 100 }, (_, i) => i); for (let i = 99; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+      const qA = orden(11).slice(0, 11).sort((a, b) => (a % 10) - (b % 10)), qB = orden(42).slice(0, 42).sort((a, b) => (a % 10) - (b % 10));
+
+      // ---- Puertas ----
+      const doors = document.getElementById("e5-doors");
+      doors.insertAdjacentHTML("beforeend", `<g transform="translate(355,1190)">${U.puerta(110)}</g><g transform="translate(985,1190)">${U.puerta(110)}</g>
+        <g transform="translate(150,1186) scale(0.17)"><g id="e5-wA">${U.persona({ id: "e5wa", piel: U.PIEL[0], camiseta: C.celesteV })}</g></g>
+        <g transform="translate(600,1186) scale(0.17)"><g id="e5-wB">${U.persona({ id: "e5wb", piel: U.PIEL[3], camiseta: C.rosaV })}</g></g>`);
+      new U.Rig("e5wa", "P0"); new U.Rig("e5wb", "P0");
+
+      const tl = gsap.timeline({ paused: true });
+      gsap.set(["#e5-cam", "#e5-pcam"], { transformOrigin: "0 0" });
+      gsap.set("#e5-cam", { ...U.CAM_E4_FIN });
+      gsap.set("#e5-cB", { scale: 0.75 });
+      gsap.set(["#e5-crowdbox", "#e5-pcam", "#e5-tit", "#e5-maze", "#e5-tel", "#e5-dedo2", "#e5-pics", "#e5-cA", "#e5-cB", "#e5-lblA", "#e5-sA", "#e5-sB",
+        "#e5-tit2", "#e5-doors", "#e5-nota", "#e5-chB1", "#e5-chB2", "#e5-chB3", "#e5-escudo", "#e5-pB-pos", "#e5-ui .chip", "#e5-rech", "#e5-listo"], { opacity: 0 });
+      gsap.set("#e5-ui", { x: rr.x, y: rr.y, scale: rr.w / 1080, transformOrigin: "0 0", opacity: 0 });
+      gsap.set("#e5-dedo", { y: 900 });
+      U.telefono(document.getElementById("e5-tel"), 330);
+      gsap.set(["#e5-b2", "#e5-b3"], { opacity: 0 });
+
+      // ---- "¿Funcionan?": el tablero se va; la cámara baja; ella se encoge de hombros ----
+      tl.fromTo("#e5-tab", { y: 0, opacity: 1 }, { y: -900, opacity: 0, duration: 0.6, ease: "power2.in" }, 0.0);
+      tl.fromTo("#e5-cam", { ...U.CAM_E4_FIN }, { x: 300 - 540 * 0.7, y: 1245 - 1250 * 0.7, scale: 0.7, duration: 0.9, ease: "power2.inOut" }, 0.1);
+      rig.to(tl, { aR: 30, eR: -60, aL: 30, eL: -60, droop: -10, headDy: 4, tilt: 0 }, L("¿funcionan?") + 0.1, 0.35, "power2.out");
+      rig.to(tl, { aR: 34, eR: -40, aL: 34, eL: -40, droop: 0, headDy: 0 }, L("¿funcionan?") + 0.6, 0.4, "power2.inOut");
+      const tT = L("¿funcionan?") + 0.45;
+      tl.fromTo("#e5-tit", { y: 365 - 560, scale: 0.42, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.5, ease: "back.out(1.6)", immediateRender: false }, tT);
+      U.e2(tl, "#e5-tit-hl", tT + 0.35);
+
+      // ---- "En un experimento, a casi 2.000 adultos": la multitud llena el cuadro de abajo arriba ----
+      const tX = L("experimento");
+      tl.to("#e5-tit", { opacity: 0, y: -40, duration: 0.3, ease: "power2.in" }, tX - 0.1);
+      tl.fromTo("#e5-crowdbox", { opacity: 0 }, { opacity: 1, duration: 0.01, immediateRender: false }, tX);
+      tl.set("#e5-cam", { opacity: 0 }, tX + 0.05);
+      gsap.set(".e5-c", { opacity: 0 });
+      document.querySelectorAll(".e5-c").forEach((g) => {
+        const r = +g.dataset.r;
+        tl.fromTo(g, { opacity: 0, y: 160 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(1.8)", immediateRender: false }, tX + (ROWS - 1 - r) * 0.09 + ((g.parentNode.getAttribute("transform").length * 7) % 5) * 0.012);
+      });
+      tl.fromTo("#e5-lbl-crowd", { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, L("casi 2.000") - 0.1);
+      U.e4(tl, document.getElementById("e5-n2000"), 2000, L("casi 2.000") - 0.1, 1.2, mil);
+
+      // ---- "les dijeron que ya estaban inscritos...": la cámara elige a una persona y entra a su teléfono ----
+      const tE = L("les dijeron");
+      U.e6(tl, "#e5-elige", tE, 0.45);
+      tl.to(".e5-c", { opacity: 0.22, duration: 0.3 }, tE + 0.4);
+      tl.to(`.e5-c`, { opacity: 0.22, duration: 0.01 }, tE + 0.4);
+      const kq = 0.15 / 1.1 * 1.0; // escala de la figura chica respecto de la grande
+      const camIni = { x: fx - 540 * kq, y: fy - 1250 * kq, scale: kq };
+      tl.set("#e5-pcam", { ...camIni }, tE + 0.79);
+      tl.fromTo("#e5-pcam", { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, tE + 0.8);
+      tl.to("#e5-crowdbox", { opacity: 0, duration: 0.3 }, tE + 1.0);
+      tl.to("#e5-pcam", { ...U.fillPhone(rr), duration: 1.3, ease: "power2.inOut" }, tE + 0.9);
+      tl.fromTo("#e5-ui", { opacity: 0 }, { opacity: 1, duration: 0.35, immediateRender: false }, tE + 1.6);
+      U.e7(tl, "#e5-chip-sim", L("cobro mensual"));
+
+      // ---- "Si rechazarlo era un solo toque": un botón, un toque, listo ----
+      const tR = L("si rechazarlo");
+      tl.to("#e5-chip-sim", { opacity: 0, duration: 0.15 }, tR - 0.1);
+      tl.fromTo("#e5-rech", { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, tR);
+      tl.to("#e5-plan", { opacity: 0, duration: 0.15 }, tR);
+      const tap = L("toque") + 0.05;
+      tl.fromTo("#e5-dedo", { y: 900 }, { y: 0, duration: 0.4, ease: "power3.out", immediateRender: false }, tap - 0.5);
+      tl.to("#e5-dedo", { y: 14, duration: 0.07, ease: "power2.in" }, tap - 0.07);
+      tl.to("#e5-dedo", { y: 0, duration: 0.12 }, tap);
+      tl.fromTo("#e5-ring", { attr: { r: 40 }, opacity: 1 }, { attr: { r: 170 }, opacity: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, tap);
+      U.e7(tl, "#e5-chip-1", L("un solo toque"));
+      tl.fromTo("#e5-listo", { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, tap + 0.2);
+      U.e6(tl, "#e5-check", tap + 0.3, 0.35);
+      tl.to("#e5-rech", { opacity: 0, duration: 0.1 }, tap + 0.4);
+      tl.to(["#e5-dedo", "#e5-chip-1"], { opacity: 0, duration: 0.2 }, tap + 0.25);
+
+      // ---- "se quedó con el servicio el 11%": pictograma de 100 ----
+      const tQ = L("se quedó") + 0.1;
+      tl.to("#e5-pcam", { opacity: 0, duration: 0.35 }, tQ);
+      tl.fromTo("#e5-pics", { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, tQ + 0.1);
+      tl.fromTo(".e5A-f", { opacity: 0 }, { opacity: 1, duration: 0.2, stagger: 0.006, immediateRender: false }, tQ + 0.1);
+      const t11 = L("11%") - 0.6;
+      qA.forEach((i, k) => {
+        tl.to(fA[i].querySelectorAll("circle,rect"), { fill: C.celesteV, duration: 0.15 }, t11 + k * 0.07);
+        tl.fromTo(fA[i].querySelector(".fig-in"), { y: 0 }, { y: -12, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, t11 + k * 0.07);
+      });
+      tl.fromTo("#e5-cA", { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, t11);
+      U.e4(tl, document.getElementById("e5-nA"), 11, t11, 0.8);
+      U.e9(tl, "#e5-cA", L("11%") + 0.25);
+      tl.fromTo("#e5-lblA", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, immediateRender: false }, L("11%") + 0.1);
+
+      // ---- "Con más pantallas y preguntas confusas": A a la izquierda; teléfono B y laberinto ----
+      const tM = L("con más pantallas") - 0.1;
+      tl.to("#e5-lblA", { opacity: 0, duration: 0.2 }, tM);
+      tl.to("#e5-pA-pos", { attr: { transform: "translate(110,650) scale(0.55)" }, duration: 0.6, ease: "power2.inOut" }, tM);
+      tl.to("#e5-cA", { x: -270, y: 100, scale: 0.75, duration: 0.6, ease: "power2.inOut" }, tM);
+      U.e6(tl, "#e5-maze-p", tM + 0.2, 2.4);
+      tl.fromTo("#e5-maze", { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, tM + 0.2);
+      tl.fromTo("#e5-tel", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out", immediateRender: false }, tM + 0.2);
+      const dd = (x, y) => ({ x: x - 40, y: y - 6.7 });
+      gsap.set("#e5-dedo2", { ...dd(770, 1300) });
+      const pasos = [[L("pantallas") , "#e5-b1", "#e5-chB1"], [L("y preguntas"), "#e5-b2", "#e5-chB2"], [L("confusas"), "#e5-b3", "#e5-chB3"]];
+      pasos.forEach(([t, pane, chip], i) => {
+        if (i) {
+          tl.to(pasos[i - 1][1], { xPercent: -100, duration: 0.3, ease: "power2.in" }, t - 0.05);
+          tl.fromTo(pane, { opacity: 1, xPercent: 100 }, { xPercent: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, t - 0.05);
+          tl.to(pasos[i - 1][2], { opacity: 0, duration: 0.1 }, t - 0.1);
+        }
+        U.e7(tl, chip, t + 0.05);
+        // el dedo toca para pasar a la siguiente
+        if (i < 2) {
+          tl.fromTo("#e5-dedo2", { opacity: 1, ...dd(770, 1300) }, { ...dd(770, 1010), duration: 0.25, ease: "power2.out", immediateRender: false }, pasos[i + 1][0] - 0.4);
+          tl.to("#e5-dedo2", { ...dd(770, 1300), duration: 0.2, ease: "power2.in" }, pasos[i + 1][0] - 0.12);
+        }
+      });
+      tl.fromTo("#e5-anillo", { strokeDashoffset: 0 }, { strokeDashoffset: -0.2, duration: 2, ease: "none", immediateRender: false }, pasos[1][0]);
+      tl.set("#e5-num", { textContent: "9" }, pasos[1][0] + 0.7);
+
+      // ---- "se quedó el 42%": pictograma B ----
+      const t42 = L("42%") - 0.7;
+      tl.to(["#e5-tel", "#e5-maze", "#e5-chB3", "#e5-dedo2"], { opacity: 0, duration: 0.3 }, t42 - 0.3);
+      tl.fromTo("#e5-pB-pos", { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, t42 - 0.1);
+      qB.forEach((i, k) => tl.to(fB[i].querySelectorAll("circle,rect"), { fill: C.rosaV, duration: 0.12 }, t42 + k * 0.022));
+      tl.fromTo("#e5-cB", { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, t42);
+      U.e4(tl, document.getElementById("e5-nB"), 42, t42, 1.0);
+      U.e9(tl, "#e5-cB", L("42%") + 0.3);
+      tl.fromTo(["#e5-sA", "#e5-sB"], { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, L("42%") + 0.2);
+
+      // ---- "Era el mismo servicio": el escudo baja entre los dos; título ----
+      const tS = L("era el mismo");
+      tl.fromTo("#e5-escudo", { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, tS);
+      tl.fromTo("#e5-escudo-in", { y: -260 }, { y: 0, duration: 0.5, ease: "bounce.out", immediateRender: false }, tS);
+      const tT2 = L("mismo") + 0.45;
+      tl.to(["#e5-cA", "#e5-cB"], { opacity: 0.0, duration: 0.01 }, tT2 - 0.01);
+      tl.fromTo("#e5-tit2", { y: 365 - 452, scale: 0.45, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.5, ease: "back.out(1.6)", immediateRender: false }, tT2);
+      U.e2(tl, "#e5-tit2-hl", tT2 + 0.35);
+      // las cifras bajan junto a cada pictograma
+      tl.set("#e5-cA", { x: -270, y: 100, scale: 0.75 }, tT2);
+      tl.fromTo(["#e5-cA", "#e5-cB"], { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, tT2 + 0.4);
+
+      // ---- "cambió lo difícil que era irse": dos puertas ----
+      const tD = L("cambió");
+      tl.fromTo(["#e5-doors", "#e5-nota"], { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, tD - 0.1);
+      U.e6(tl, "#e5-camB", tD, 0.6);
+      tl.fromTo("#e5-wA", { x: 0 }, { x: 170 / 0.17, duration: 0.7, ease: "power2.inOut", immediateRender: false }, tD + 0.3);
+      const ruta = [[0, -80], [100, -80], [100, -10], [200, -10], [200, -90], [300, -90], [300, 0], [355, 0]];
+      ruta.forEach(([x, y], i) => tl.to("#e5-wB", { x: x / 0.17, y: y / 0.17, duration: 0.24, ease: "none" }, tD + 0.3 + i * 0.24));
+
+      // salida: todo se desvanece hacia el fondo crema (la escena 6 entra sobre el mismo fondo)
+      tl.to(["#e5-pics", "#e5-cA", "#e5-cB", "#e5-sA", "#e5-sB", "#e5-tit2", "#e5-doors", "#e5-nota"], { opacity: 0, duration: 0.25, ease: "power2.in" }, D - 0.3);
+      rig.reset(); rq.reset();
+      window.__timelines["escena5"] = tl;
+    });
+  </script>
+</template>

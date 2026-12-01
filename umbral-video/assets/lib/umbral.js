@@ -285,6 +285,8 @@
   // Devuelve el SVG (1080 × 1920). La persona queda en <g id="${p}-pers"> en (SALA.x, SALA.y) escala SALA.k.
   const SALA = { x: 540, y: 1250, k: 1.1 };
   // Cámara al final de la escena 1 (= inicio de la escena 2): escala 1,06 con punto fijo en (540, 1050)
+  // Cámara al final de la escena 4 (= inicio de la escena 5): ella pequeña abajo, el tablero arriba
+  const CAM_E4_FIN = { x: 540 * (1 - 0.38), y: 1248 - 1250 * 0.38, scale: 0.38 };
   const CAM_E1_FIN = { x: 540 * (1 - 1.06), y: 1050 * (1 - 1.06), scale: 1.06 };
   function sala(p) {
     return `
@@ -328,5 +330,65 @@
     return `<g id="${p}-cards">${h}</g>`;
   }
 
-  window.U = { C, PIEL, CAMISETAS, POSES, rng, persona, Rig, hand, e1, e2, e3, e4, e6, e7, e9, e10, palabras, sofa, sofaBrazos, dedo, frame, fill, pantalla, rr, tono, fillPhone, PHONE, sala, SALA, CAM_E1_FIN, tarjetas };
+
+  /* ---------- Piezas de las escenas 4 a 9 ---------- */
+  // Teléfono suelto en pantalla (no en el mundo): el contenedor .tel mide w de ancho y lleva una .ui de 1080 × 1920 escalada.
+  function telefono(el, w) {
+    const k = w / 1080, b = Math.round(w * 0.045);
+    el.style.width = w + 2 * b + "px";
+    el.style.height = Math.round(w * 16 / 9) + 2 * b + "px";
+    el.style.padding = b + "px";
+    const ui = el.querySelector(".ui");
+    gsap.set(ui, { scale: k, transformOrigin: "0 0", position: "absolute", left: b, top: b });
+    return { w: w + 2 * b, h: Math.round(w * 16 / 9) + 2 * b, k };
+  }
+  // Figura de pictograma (cabeza + cuerpo), caja 40 × 56
+  function figura(x, y, fill, cls, k) {
+    k = k || 1;
+    return `<g class="${cls || "fig"}" transform="translate(${x + 20 * (1 - k)},${y + 29 * (1 - k)}) scale(${k})"><g class="fig-in">
+      <circle cx="20" cy="12" r="12" fill="${fill}"/><rect x="2" y="27" width="36" height="31" rx="15" fill="${fill}"/></g></g>`;
+  }
+  // Lupa: aro en tinta y mango; centro del aro en (0,0)
+  function lupa(r, color) {
+    color = color || C.tinta;
+    return `<circle cx="0" cy="0" r="${r}" fill="#FFFFFF" fill-opacity="0.35" stroke="${color}" stroke-width="${r * 0.22}"/>
+      <rect x="${r * 0.62}" y="${-r * 0.16}" width="${r * 0.95}" height="${r * 0.32}" rx="${r * 0.16}" fill="${color}" transform="rotate(45 0 0) translate(${r * 0.12},0)"/>`;
+  }
+  // Puerta de salida: marco tinta, hoja celeste-v; base en (0,0)
+  function puerta(h) {
+    h = h || 120;
+    const w = h * 0.6;
+    return `${rr(-w / 2 - 8, -h - 8, w + 16, h + 8, 10, C.tinta)}${rr(-w / 2, -h, w, h, 6, C.celesteV)}<circle cx="${w / 2 - 12}" cy="${-h / 2}" r="5" fill="${C.tinta}"/>`;
+  }
+  // Calendario de un mes (5 × 7) en una tarjeta; casillas .cal-c con data-i
+  function calendario(x, y, cel, gap) {
+    let h = "";
+    for (let i = 0; i < 35; i++) {
+      const cx = x + (i % 7) * (cel + gap), cy = y + Math.floor(i / 7) * (cel + gap);
+      h += `<g transform="translate(${cx},${cy})"><rect width="${cel}" height="${cel}" rx="${cel * 0.22}" fill="#F1F1EA"/>
+        <rect class="cal-full" data-i="${i}" width="${cel}" height="${cel}" rx="${cel * 0.22}" fill="${C.mantequilla}" opacity="0"/>
+        <rect class="cal-half" data-i="${i}" width="${cel / 2}" height="${cel}" rx="${cel * 0.22}" fill="${C.mantequilla}" opacity="0"/></g>`;
+    }
+    return h;
+  }
+
+
+  // Tiendita: cuadrado con toldo semicircular; caja de 16 × 16 (o escalada)
+  function tienda(x, y, k, fill, cls) {
+    return `<g transform="translate(${x},${y}) scale(${k})"><g class="${cls || "tienda"}">
+      <rect x="1" y="7" width="14" height="9" rx="2.5" fill="${fill}"/><path d="M0 8 A8 6 0 0 1 16 8 Z" fill="${fill}"/></g></g>`;
+  }
+  // Contenido final del tablero de la escena 4 (lo usan las escenas 4 y 5 para que la costura coincida)
+  function tablero3de4(p) {
+    let shops = "";
+    [C.rosaV, C.rosaV, C.rosaV, C.celesteV].forEach((f, i) => { shops += tienda(130 + i * 180, 0, 9, f, p + "-t4"); });
+    return `<div id="${p}-t4" style="position:absolute;inset:0">
+      <div class="cifra" id="${p}-t4-tit" style="left:0;right:0;top:36px;font-size:124px">3 de cada 4</div>
+      <svg style="position:absolute;left:0;top:220px" width="950" height="170" viewBox="0 0 950 170"><g transform="translate(0,10)">${shops}</g></svg>
+      <div class="dato" id="${p}-t4-lbl" style="left:0;width:950px;top:420px">usaban al menos un patrón oscuro</div>
+      <div class="nota" id="${p}-t4-nota" style="left:0;width:950px;top:500px">Barrido de autoridades de consumo, 2024</div>
+    </div>`;
+  }
+
+  window.U = { C, PIEL, CAMISETAS, POSES, rng, persona, Rig, hand, e1, e2, e3, e4, e6, e7, e9, e10, palabras, sofa, sofaBrazos, dedo, frame, fill, pantalla, rr, tono, fillPhone, PHONE, sala, SALA, CAM_E1_FIN, CAM_E4_FIN, tarjetas, telefono, figura, lupa, puerta, calendario, tienda, tablero3de4 };
 })();

@@ -1,0 +1,135 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #FCFCF0; overflow: hidden; }
+    #e8-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #e8-tit { top: 462px; font-size: 104px; }
+    .e8-chip { position: absolute; font-size: 40px; }
+    .e8-chip::after { display: none; }
+    .e8-chip i { position: absolute; inset: 0; border-radius: 999px; background: #BDEBCB; }
+    .e8-chip span { position: relative; }
+    #e8-lupa { position: absolute; left: 0; top: 0; overflow: visible; }
+    .e8-glob { position: absolute; top: 690px; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 54px; letter-spacing: -0.02em; padding: 18px 40px 22px; }
+    #e8-mas { position: absolute; left: 0; width: 1080px; top: 692px; text-align: center; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 80px; color: #1F2120; }
+    #e8-ui .umb { position: absolute; left: 90px; top: 175px; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 54px; letter-spacing: -0.03em; color: #1F2120; display: flex; align-items: center; gap: 16px; }
+    #e8-ui .umb i { display: block; width: 46px; height: 46px; border-radius: 50%; background: #FF8DC7; }
+    #e8-ui .fila { gap: 28px; font-size: 54px; padding: 0 36px; }
+    #e8-ui .fila .caja { margin-left: auto; width: 84px; height: 84px; border-radius: 22px; border: 5px solid #1F2120; position: relative; flex: none; background: #FFFFFF; }
+    #e8-ui .fila .caja i { position: absolute; inset: 0; border-radius: 17px; background: #BDEBCB; }
+    #e8-ui .fila .caja svg { position: absolute; left: 0; top: 0; }
+    #e8-ui .fila .t { line-height: 1.1; }
+  </style>
+  <div id="root" data-composition-id="escena8" data-width="1080" data-height="1920">
+    <div id="e8-cam" data-layout-allow-overflow>
+      <svg id="e8-world" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+      <div id="e8-ui" class="ui" data-layout-allow-overflow>
+        <div class="pane">
+          <div class="estado"><span class="hora"></span><span class="ic"><i></i><i></i><i></i></span></div>
+          <div class="umb"><i></i>Umbral</div>
+          <h2 style="top:280px">Mi plan de salida</h2>
+          <div id="e8-filas"></div>
+          <div class="txt" style="top:1255px;text-align:center;font-size:42px">Esto es una simulación. No se guarda nada.</div>
+          <div class="home"></div>
+        </div>
+      </div>
+    </div>
+    <div id="e8-tit" class="titulo"><span class="marca"><span class="hl" id="e8-tit-hl"></span><span class="t">Lo que te llevas</span></span></div>
+    <div class="chip e8-chip" id="e8-c0" style="left:80px;top:720px"><i></i><span>Botón escondido</span></div>
+    <div class="chip e8-chip" id="e8-c1" style="left:650px;top:760px"><i></i><span>Pantallas extra</span></div>
+    <div class="chip e8-chip" id="e8-c2" style="left:70px;top:1010px"><i></i><span>Cuenta regresiva</span></div>
+    <div class="chip e8-chip" id="e8-c3" style="left:610px;top:1050px"><i></i><span>Pregunta enredada</span></div>
+    <svg id="e8-lupa" width="1080" height="1920" viewBox="0 0 1080 1920"><g id="e8-lupa-g"></g></svg>
+    <div class="chip cola-abajo e8-glob" id="e8-desc" style="left:150px">Descuido</div>
+    <div id="e8-mas">+</div>
+    <div class="chip cola-abajo e8-glob" id="e8-dis" style="left:640px">Diseño</div>
+  </div>
+  <script>
+    document.fonts.ready.then(function () {
+      const C = U.C, N = 8, t0 = T.escena(N).start, D = T.escena(N).end - t0;
+      const L = (f) => T.at(f, N) - t0;
+
+      // ---- Sala, de pie con la tarjeta apagada en las manos ----
+      document.getElementById("e8-world").innerHTML = U.sala("e8");
+      document.getElementById("e8-pers").innerHTML = U.persona({ id: "e8p", piel: U.PIEL[1], camiseta: C.rosaV });
+      const tel = document.getElementById("e8p-phone");
+      tel.querySelectorAll(":scope > rect").forEach((r) => r.classList.add("e8-tel"));
+      tel.insertAdjacentHTML("beforeend", `<g id="e8-tarj"><rect x="-44" y="-44" width="88" height="88" rx="14" fill="#E4E4DC"/>
+        <path d="M0 -30 L7 -12 L26 -11 L11 0 L16 18 L0 8 L-16 18 L-11 0 L-26 -11 L-7 -12 Z" fill="#B8B8B0"/></g>`);
+      gsap.set(".e8-tel", { opacity: 0 });
+      const DE_PIE = { aR: 10, eR: 104, aL: 10, eL: 104, seat: 0, droop: 0, headDy: 0, tilt: 0, phone: 1, q: 0 };
+      const rig = new U.Rig("e8p", DE_PIE);
+      document.getElementById("e8-brazos").setAttribute("opacity", 0);
+      rig.apply(U.POSES.P1);
+      const rp = U.pantalla(rig, U.SALA.x, U.SALA.y, U.SALA.k);
+      rig.reset();
+      document.getElementById("e8-lupa-g").innerHTML = U.lupa(48);
+
+      // ---- Mi plan de salida ----
+      const filas = [
+        ["Mira cuántas veces lo usaste el mes pasado", `<rect x="14" y="46" width="14" height="22" rx="4" fill="#1F2120"/><rect x="34" y="30" width="14" height="38" rx="4" fill="#1F2120"/><rect x="54" y="14" width="14" height="54" rx="4" fill="#1F2120"/>`],
+        ["Revisa tu extracto", `<path d="M18 8 H62 V72 L54 66 L46 72 L38 66 L30 72 L18 66 Z" fill="#1F2120"/><rect x="28" y="22" width="24" height="6" rx="3" fill="#FFFFFF"/><rect x="28" y="36" width="24" height="6" rx="3" fill="#FFFFFF"/>`],
+        ["Decide hoy", `<rect x="10" y="16" width="60" height="54" rx="10" fill="#1F2120"/><rect x="10" y="16" width="60" height="16" rx="8" fill="#FF8DC7"/><rect x="22" y="42" width="14" height="14" rx="3" fill="#FFFFFF"/>`],
+        ["Si cancelas, guarda la constancia", `<path d="M16 6 H50 L64 20 V74 H16 Z" fill="#1F2120"/><path d="M28 44 L36 52 L52 34" stroke="#FFFFFF" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`],
+      ];
+      document.getElementById("e8-filas").innerHTML = filas.map(([t, ico], i) =>
+        `<div class="fila" id="e8-f${i}" style="top:${470 + i * 190}px;height:170px"><svg width="80" height="80" viewBox="0 0 80 80" style="flex:none">${ico}</svg><span class="t">${t}</span>
+          <span class="caja"><i></i><svg width="74" height="74" viewBox="0 0 74 74"><path class="e8-ck" d="M16 38 L30 52 L58 22" stroke="#1F2120" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1 1"/></svg></span></div>`).join("");
+
+      const tl = gsap.timeline({ paused: true });
+      gsap.set("#e8-cam", { transformOrigin: "0 0" });
+      gsap.set("#e8-ui", { x: rp.x, y: rp.y, scale: rp.w / 1080, transformOrigin: "0 0", opacity: 0 });
+      gsap.set(["#e8-tit", ".e8-chip", ".e8-chip i", "#e8-lupa", "#e8-desc", "#e8-mas", "#e8-dis", ".fila .caja i"], { opacity: 0 });
+      gsap.set(".fila", { opacity: 0 });
+      gsap.set(".e8-ck", { strokeDashoffset: 1 });
+
+      // ---- Entrada: el camino y ella con la tarjeta ----
+      tl.fromTo("#e8-cam", { opacity: 0, y: 120 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.0);
+      // "Entonces": el título (no se oye "lo que te llevas"; entra con "Entonces")
+      U.e3(tl, "#e8-tit", L("entonces") + 0.05);
+      U.e2(tl, "#e8-tit-hl", L("entonces") + 0.3);
+
+      // ---- "ahora puedes reconocerlos": los cuatro chips vuelven y la lupa los marca ----
+      const tC = L("ahora puedes") - 0.2;
+      tl.fromTo(".e8-chip", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, stagger: 0.08, ease: "back.out(2.2)", immediateRender: false }, tC);
+      tl.fromTo(".e8-chip", { y: 0 }, { y: -10, duration: 0.6, yoyo: true, repeat: 1, ease: "sine.inOut", stagger: 0.1, immediateRender: false }, tC + 0.35);
+      tl.fromTo("#e8-lupa", { opacity: 0 }, { opacity: 1, duration: 0.15, immediateRender: false }, tC + 0.4);
+      const P = [[240, 760], [800, 800], [240, 1050], [820, 1090]];
+      const lg = { i: 0 };
+      P.forEach(([x, y], i) => {
+        const t = tC + 0.45 + i * 0.32;
+        tl.to("#e8-lupa-g", { attr: { transform: `translate(${x},${y})` }, duration: 0.22, ease: "power2.inOut" }, t);
+        tl.to(`#e8-c${i} i`, { opacity: 1, duration: 0.15 }, t + 0.18);
+      });
+      gsap.set("#e8-lupa-g", { attr: { transform: "translate(540,600)" } });
+      tl.to("#e8-lupa", { opacity: 0, duration: 0.2 }, tC + 1.85);
+
+      // ---- "Si pagas algo que no usas, puede que no sea solo descuido": en el sofá ----
+      const tS = L("si pagas") - 0.2;
+      tl.to(["#e8-tit", ".e8-chip"], { opacity: 0, duration: 0.3 }, tS);
+      tl.set("#e8-brazos", { opacity: 1 }, tS + 0.18);
+      rig.to(tl, Object.assign({}, U.POSES.P1, { phone: 1 }), tS, 0.4, "power2.inOut");
+      U.e7(tl, "#e8-desc", L("no usas") + 0.1);
+      U.e7(tl, "#e8-dis", L("solo") - 0.15);
+      tl.fromTo("#e8-dis", { x: 300 }, { x: 0, duration: 0.35, ease: "power3.out", immediateRender: false }, L("solo") - 0.15);
+      tl.fromTo("#e8-mas", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.5)", immediateRender: false }, L("solo") + 0.05);
+      U.e9(tl, "#e8-mas", L("solo") + 0.35);
+
+      // ---- "Mira cuántas veces...": E8 al teléfono, con Umbral; cuatro filas que se marcan ----
+      const tM = L("mira") - 0.6;
+      tl.to(["#e8-desc", "#e8-dis", "#e8-mas"], { opacity: 0, duration: 0.25 }, tM);
+      tl.to("#e8-tarj", { opacity: 0, duration: 0.15 }, tM);
+      tl.to(".e8-tel", { opacity: 1, duration: 0.15 }, tM);
+      tl.to("#e8-cam", { ...U.fillPhone(rp), duration: 1.0, ease: "power2.inOut" }, tM);
+      tl.fromTo("#e8-ui", { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, tM + 0.55);
+      const entra = [L("mira"), L("revisa"), L("decide"), L("si cancelas") - 0.1];
+      const marca = [L("mes pasado") + 0.35, L("extracto") + 0.35, L("hoy") + 0.15, L("constancia") + 0.1];
+      entra.forEach((t, i) => {
+        tl.fromTo(`#e8-f${i}`, { opacity: 0, x: 80 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, t);
+        tl.to(`#e8-f${i} .caja i`, { opacity: 1, duration: 0.15 }, marca[i]);
+        tl.to(`#e8-f${i} .e8-ck`, { strokeDashoffset: 0, duration: 0.3, ease: "power2.out" }, marca[i]);
+      });
+
+      rig.reset();
+      window.__timelines["escena8"] = tl;
+    });
+  </script>
+</template>

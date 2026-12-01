@@ -64,9 +64,10 @@ const SIN_PASTILLA = new Set([1]);
 const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[¿?¡!.,:;…]/g, "");
 const W = timing.palabras;
 const groups = [];
-const frases = timing.frases.filter((f) => !SIN_PASTILLA.has(f.escena) && f.start < HASTA);
+const frases = timing.frases.filter((f) => !SIN_PASTILLA.has(f.escena) && f.start < HASTA && f.palabras.some((i) => !W[i].noEnAudio));
 frases.forEach((f, gi) => {
-  const ws = f.palabras.map((i) => W[i]);
+  const ws = f.palabras.map((i) => W[i]).filter((w) => !w.noEnAudio);
+  if (!ws.length) return;
   const marks = ws.map(() => ({ hl: false, sube: false }));
   const mark = (lista, key) => {
     for (const k of lista || []) {
