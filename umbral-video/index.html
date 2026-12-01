@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/lib/gsap.min.js"></script>
+    <script src="assets/timing.js"></script>
+    <script src="assets/lib/umbral.js"></script>
+    <link rel="stylesheet" href="assets/umbral.css" />
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #FCFCF0; }
+      #root { position: relative; width: 100%; height: 100%; background: #FCFCF0; }
+    </style>
+  </head>
+  <body>
+    <!-- Primer corte: escenas 1 a 3 (0 a 26,98 s). Las escenas 4 a 9 se agregan después de la aprobación. -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="26.98" data-width="1080" data-height="1920" data-fps="30">
+      <div id="escena1" data-composition-id="escena1" data-composition-src="compositions/escena1.html" data-start="0" data-duration="4.54" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="escena2" data-composition-id="escena2" data-composition-src="compositions/escena2.html" data-start="4.54" data-duration="8.36" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="escena3" data-composition-id="escena3" data-composition-src="compositions/escena3.html" data-start="12.9" data-duration="14.08" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="subtitulos" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html" data-start="0" data-duration="26.98" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <audio id="narracion" class="clip" src="assets/narracion_limpia.wav" data-start="0" data-media-start="0" data-duration="26.98" data-volume="1" data-track-index="3"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

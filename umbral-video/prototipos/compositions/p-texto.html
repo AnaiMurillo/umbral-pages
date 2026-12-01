@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #FCFCF0; font-family: "Questrial"; color: #1F2120; }
+    #pt-hook { position: absolute; left: 90px; right: 90px; top: 420px; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 84px; letter-spacing: -0.03em; line-height: 1.02; }
+    .w { display: inline-block; position: relative; }
+    .w .t { position: relative; }
+    .w .hl { position: absolute; left: -6px; right: -6px; top: 8%; bottom: 4%; background: #FFE27A; border-radius: 10px; }
+    #pt-title { position: absolute; left: 0; right: 0; top: 760px; text-align: center; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 120px; letter-spacing: -0.03em; }
+    #pt-num { position: absolute; left: 90px; top: 960px; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 150px; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+    #pt-lbl { position: absolute; left: 90px; top: 1140px; font-size: 44px; }
+    #pt-tw { position: absolute; left: 520px; top: 980px; width: 470px; font-size: 44px; line-height: 1.2; }
+    #pt-svg { position: absolute; left: 0; top: 0; }
+    .pt-chip { position: absolute; left: 560px; top: 1130px; background: #fff; border: 1.5px solid #1F2120; border-radius: 999px; padding: 14px 30px; font-size: 40px; }
+  </style>
+  <div id="root" data-composition-id="p-texto" data-width="1080" data-height="1920">
+    <div id="pt-hook">¿Cuántas *suscripciones estás pagando ahora mismo… y no usas?</div>
+    <div id="pt-title">Patrones oscuros</div>
+    <div id="pt-num">0</div>
+    <div id="pt-lbl">países</div>
+    <div id="pt-tw" data-text="¿Seguro que no quieres no continuar?"></div>
+    <div class="pt-chip" id="pt-chip">Botón escondido</div>
+    <svg id="pt-svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+      <path id="pt-under" d="M95 700 C 300 690, 600 712, 860 698" fill="none" stroke="#FF8DC7" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 22" pathLength="1"/>
+      <path id="pt-circ" d="M560 1110 C 560 1070, 960 1070, 960 1180 C 960 1240, 560 1240, 556 1170 C 552 1120, 640 1100, 700 1104" fill="none" stroke="#FF8DC7" stroke-width="8" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1"/>
+    </svg>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const ws = U.palabras(document.getElementById("pt-hook"));
+      ws.forEach((w, i) => U.e1(tl, w, 0.05 + i * 0.08));
+      U.e2(tl, ws[1].querySelector(".hl"), 0.35);
+      U.e3(tl, "#pt-title", 0.5);
+      U.e4(tl, document.getElementById("pt-num"), 26, 0.5, 1.2);
+      U.e10(tl, document.getElementById("pt-tw"), 0.4, 30);
+      U.e7(tl, "#pt-chip", 0.9);
+      tl.set("#pt-under", { strokeDasharray: "1 1" }, 0);
+      U.e6(tl, "#pt-under", 0.9, 0.5);
+      U.e6(tl, "#pt-circ", 1.2, 0.5);
+      U.e9(tl, "#pt-title", 1.5);
+      window.__timelines["p-texto"] = tl;
+    })();
+  </script>
+</template>

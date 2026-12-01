@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/lib/gsap.min.js"></script>
+    <script src="assets/lib/umbral.js"></script>
+    <link rel="stylesheet" href="assets/umbral.css" />
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #FCFCF0; }
+      #root { position: relative; width: 100%; height: 100%; background: #FCFCF0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1080" data-height="1920">
+      <div id="p-texto" data-composition-id="p-texto" data-composition-src="compositions/p-texto.html" data-start="0" data-duration="2" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="p-subs" data-composition-id="p-subs" data-composition-src="compositions/p-subs.html" data-start="2" data-duration="2" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="p-zoom" data-composition-id="p-zoom" data-composition-src="compositions/p-zoom.html" data-start="4" data-duration="2" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="p-poses" data-composition-id="p-poses" data-composition-src="compositions/p-poses.html" data-start="6" data-duration="2" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="p-grid" data-composition-id="p-grid" data-composition-src="compositions/p-grid.html" data-start="8" data-duration="2" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="p-mapa" data-composition-id="p-mapa" data-composition-src="compositions/p-mapa.html" data-start="10" data-duration="2" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <audio id="voz" class="clip" src="assets/voz.wav" data-start="2" data-media-start="0" data-duration="2" data-volume="1" data-track-index="3"></audio>
+      <audio id="tono" class="clip" src="assets/tono.wav" data-start="2" data-duration="2" data-volume="1" data-track-index="4"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

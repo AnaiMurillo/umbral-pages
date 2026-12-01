@@ -1,0 +1,27 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #FCFCF0; }
+    #pp-svg { position: absolute; left: 0; top: 0; }
+  </style>
+  <div id="root" data-composition-id="p-poses" data-width="1080" data-height="1920">
+    <svg id="pp-svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+      <rect x="120" y="1050" width="420" height="190" rx="60" fill="#7CCBE8"/>
+      <rect x="90" y="960" width="480" height="120" rx="50" fill="#7CCBE8"/>
+      <g id="pp-a" transform="translate(330,1250) scale(1.15)"></g>
+      <g id="pp-b" transform="translate(800,1250) scale(1.15)"></g>
+    </svg>
+  </div>
+  <script>
+    (function () {
+      document.getElementById("pp-a").innerHTML = U.persona({ id: "ppa", piel: U.PIEL[2], camiseta: U.C.rosaV });
+      document.getElementById("pp-b").innerHTML = U.persona({ id: "ppb", piel: U.PIEL[0], camiseta: U.C.celesteV, pelo: U.C.gris });
+      const tl = gsap.timeline({ paused: true });
+      const a = new U.Rig("ppa", "P1");
+      const b = new U.Rig("ppb", "P2");
+      a.to(tl, "P2", 0.3, 0.4).to(tl, "P3", 0.8, 0.45).to(tl, "P4", 1.3, 0.4);
+      b.to(tl, "P3", 0.3, 0.45).to(tl, "P4", 0.9, 0.4).to(tl, "P5", 1.4, 0.45);
+      a.reset(); b.reset();
+      window.__timelines["p-poses"] = tl;
+    })();
+  </script>
+</template>

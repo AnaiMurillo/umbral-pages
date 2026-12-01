@@ -1,0 +1,10 @@
+node_modules/
+.hyperframes/
+renders/
+# skills de Hyperframes instaladas (se reinstalan con skills-lock.json)
+.agents/
+.claude/skills/
+agent/
+# copias generadas para los prototipos
+prototipos/assets/
+audio-src/*.png

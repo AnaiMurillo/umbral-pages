@@ -1,0 +1,80 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #FCFCF0; overflow: hidden; }
+    #e1-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #e1-hook { position: absolute; left: 80px; width: 920px; top: 300px; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 84px;
+      letter-spacing: -0.03em; line-height: 1.04; color: #1F2120; }
+    #e1-hook .w { display: inline-block; position: relative; }
+    #e1-hook .t { position: relative; }
+    #e1-hook .hl { position: absolute; left: -8px; right: -8px; top: 10%; bottom: 2%; background: #FFE27A; border-radius: 12px; }
+    #e1-under { position: absolute; left: 0; top: 0; overflow: visible; }
+    .e1-mes { font-family: "Questrial"; font-size: 30px; fill: #1F2120; }
+    .e1-zzz { font-family: "Bricolage Grotesque"; font-weight: 800; fill: #464746; }
+  </style>
+  <div id="root" data-composition-id="escena1" data-width="1080" data-height="1920">
+    <div id="e1-cam" data-layout-allow-overflow>
+      <svg id="e1-world" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+    </div>
+    <div id="e1-hook">¿Cuántas *suscripciones estás pagando ahora mismo… y *no *usas?</div>
+  </div>
+  <script>
+    document.fonts.ready.then(function () {
+      const C = U.C, N = 1, t0 = T.escena(N).start;
+      const L = (f) => T.at(f, N) - t0; // tiempo local de una palabra del audio
+
+      // ---- Mundo: sala + cuatro tarjetas ----
+      const svg = document.getElementById("e1-world");
+      svg.innerHTML = U.sala("e1") + U.tarjetas("e1", false);
+      document.getElementById("e1-pers").innerHTML = U.persona({ id: "e1p", piel: U.PIEL[1], camiseta: C.rosaV, pantalon: C.tinta, pelo: C.tinta });
+      const rig = new U.Rig("e1p", "P1");
+
+      const tl = gsap.timeline({ paused: true });
+      gsap.set("#e1-cam", { transformOrigin: "0 0" });
+
+      // ---- Gancho: palabra por palabra (E1), anclado al audio ----
+      const hook = document.getElementById("e1-hook");
+      const ws = U.palabras(hook);
+      const anclas = ["¿cuántas", "suscripciones", "estás", "pagando", "ahora", "mismo", "y", "no", "usas"];
+      ws.forEach((w, i) => U.e1(tl, w, Math.max(0.02, L(anclas[i]) - 0.04)));
+      U.e2(tl, ws[1].querySelector(".hl"), L("suscripciones") + 0.1);
+      U.e2(tl, ws[7].querySelector(".hl"), L("no usas"));
+      U.e2(tl, ws[8].querySelector(".hl"), L("no usas") + 0.18);
+
+      // Subrayado de puntos bajo "no usas" (E6, con máscara que se dibuja)
+      const a = ws[7], b = ws[8];
+      const x1 = a.offsetLeft, x2 = b.offsetLeft + b.offsetWidth, y = a.offsetTop + a.offsetHeight + 4;
+      // Los puntos aparecen de izquierda a derecha: se lee como un trazo que se dibuja
+      const n = Math.floor((x2 - x1) / 22) + 1;
+      let dots = "";
+      for (let i = 0; i < n; i++) dots += `<circle class="e1-dot" cx="${x1 + i * 22}" cy="${y}" r="5.5" fill="${C.rosaV}"/>`;
+      hook.insertAdjacentHTML("beforeend", `<svg id="e1-under" width="920" height="600" viewBox="0 0 920 600">${dots}</svg>`);
+      tl.fromTo("#e1-under .e1-dot", { opacity: 0 }, { opacity: 1, duration: 0.05, stagger: 0.4 / n, ease: "none" }, L("usas") + 0.05);
+
+      // ---- Tarjetas que caen en cascada ----
+      for (let i = 0; i < 4; i++) {
+        const t = 0.25 + i * 0.32;
+        tl.fromTo(`#e1-card${i}`, { y: -980, rotation: i % 2 ? 8 : -8, transformOrigin: "50% 50%" },
+          { y: 0, rotation: 0, transformOrigin: "50% 50%", duration: 0.55, ease: "back.out(1.6)" }, t);
+      }
+      // La cuarta se apaga y sale un "zzz"
+      tl.to("#e1-cardbg3", { attr: { fill: "#E4E4DC" }, duration: 0.4, ease: "power1.inOut" }, L("no") - 0.1);
+      tl.to("#e1-icon3 path", { attr: { fill: "#B8B8B0" }, duration: 0.4 }, L("no") - 0.1);
+      tl.fromTo("#e1-zzz text", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, stagger: 0.12, ease: "power2.out" }, L("no"));
+
+      // ---- Protagonista: pasa el dedo por el teléfono sin mirar ----
+      [1.3, 1.9, 2.6, 3.2].forEach((t, i) => {
+        rig.to(tl, { eR: 64, headDy: 10 }, t, 0.22, "power2.out");
+        rig.to(tl, { eR: 80, headDy: 14 }, t + 0.24, 0.24, "power2.inOut");
+      });
+      rig.reset();
+
+      // ---- Cámara: avance lento hacia ella (1 → 1,06 alrededor de su cabeza) ----
+      tl.fromTo("#e1-cam", { x: 0, y: 0, scale: 1 }, { ...U.CAM_E1_FIN, duration: 3.1, ease: "power1.inOut", transformOrigin: "0 0" }, 1.4);
+
+      // ---- El gancho se reduce y se mete en la banda de subtítulos ----
+      tl.to(hook, { scale: 0.52, y: -40, opacity: 0, duration: 0.32, ease: "power3.in", transformOrigin: "50% 0%" }, 4.54 - 0.36);
+
+      window.__timelines["escena1"] = tl;
+    });
+  </script>
+</template>

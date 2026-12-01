@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #FCFCF0; font-family: "Questrial"; color: #1F2120; }
+    #pg-svg { position: absolute; left: 0; top: 0; }
+  </style>
+  <div id="root" data-composition-id="p-grid" data-width="1080" data-height="1920">
+    <svg id="pg-svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+      <g id="pg-tiendas" transform="translate(90,300)"></g>
+      <g id="pg-pict" transform="translate(290,1060)"></g>
+    </svg>
+  </div>
+  <script>
+    (function () {
+      // 642 tiendas: 30 columnas × 21 filas + 12, paso 30 px
+      const N = 642, COL = 30, P = 30;
+      let h = "";
+      for (let i = 0; i < N; i++) {
+        const x = (i % COL) * P, y = Math.floor(i / COL) * P;
+        h += `<g class="pg-t" transform="translate(${x},${y})"><rect x="3" y="11" width="22" height="16" rx="4" fill="#7CCBE8"/><path d="M2 12 A12 9 0 0 1 26 12 Z" fill="#7CCBE8"/></g>`;
+      }
+      document.getElementById("pg-tiendas").innerHTML = h;
+      // 486 de 642 en rosa-v, orden fijo con semilla
+      const r = U.rng(642486);
+      const idx = Array.from({ length: N }, (_, i) => i);
+      for (let i = N - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [idx[i], idx[j]] = [idx[j], idx[i]]; }
+      const pint = new Set(idx.slice(0, 486));
+      const tiendas = Array.from(document.querySelectorAll(".pg-t"));
+      // pictograma 10 × 10
+      let p = "";
+      for (let i = 0; i < 100; i++) {
+        const x = (i % 10) * 50, y = Math.floor(i / 10) * 50;
+        p += `<g class="pg-p" transform="translate(${x},${y})"><circle cx="20" cy="9" r="8" fill="#464746"/><rect x="9" y="19" width="22" height="22" rx="10" fill="#464746"/></g>`;
+      }
+      document.getElementById("pg-pict").innerHTML = p;
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(tiendas, { opacity: 0 }, { opacity: 1, duration: 0.15, stagger: { each: 0.0012 } }, 0);
+      // ola de izquierda a derecha: el retraso depende de la columna
+      tiendas.forEach((t, i) => {
+        if (!pint.has(i)) return;
+        tl.to(t.querySelectorAll("rect,path"), { fill: "#FF8DC7", duration: 0.2 }, 1.0 + (i % COL) * 0.02 + (Math.floor(i / COL) % 3) * 0.01);
+      });
+      const pp = Array.from(document.querySelectorAll(".pg-p"));
+      pp.slice(0, 11).forEach((g, i) => {
+        tl.to(g.querySelectorAll("circle,rect"), { fill: "#7CCBE8", duration: 0.15 }, 0.6 + i * 0.06);
+        tl.fromTo(g, { y: 0 }, { y: -10, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out" }, 0.6 + i * 0.06);
+      });
+      window.__timelines["p-grid"] = tl;
+    })();
+  </script>
+</template>
