@@ -27,12 +27,18 @@ Método: cada técnica se construyó como sub-composición de 2 s, se revisó co
 
 ## Limpieza de la voz
 
-`assets/narracion_limpia.wav` = original recortado 1,18 s → **DeepFilterNet 3** (reducción de ruido y reverberación con red neuronal, en local) → filtro de graves a 80 Hz, −3 dB en 320 Hz (caja), +1,5 dB en 4,2 kHz (presencia), de-esser suave, compresión 2:1 sin ganancia extra → ganancia fija y limitador suave a −1,5 dB (−17 LUFS).
+`assets/narracion_limpia.wav` = original recortado 1,18 s → **Resemble Enhance** (restauración con red neuronal, en local: quita ruido y eco y recupera agudos) con `lambd 0.5`, `tau 0`, 64 pasos → `tools/voz/master.sh` (filtro de graves a 80 Hz, −2 dB en 300 Hz, de-esser, compresión 2:1 sin ganancia extra, ganancia fija y limitador suave: −17 LUFS, pico −1,5 dB). Script del modelo: `tools/voz/re_run.py`. Tarda ~8,5 min en CPU.
 
-- Cola de eco 60–200 ms después de cada frase: −25 dB en el original → −39 dB.
-- Ruido en las pausas: −24 dB → −49 dB por debajo de la voz.
-- Se descartó la desreverberación WPE (no mejoró la medida) y la compresión fuerte de la primera versión (causaba la sensación de saturación). La grabación original no tiene recorte digital; la aspereza viene del códec de WhatsApp.
-- Resemble Enhance (restauración más agresiva) no se pudo probar: necesita descargar su modelo de Hugging Face, que ya no está permitido en la red del entorno.
+| Versión | Eco 60–200 ms tras la frase | Ruido en pausas | Palabras distintas al guión (Whisper) |
+|---|---|---|---|
+| Original | −24 dB | −26 dB | 21 de 275 |
+| DeepFilterNet 3 (`audio-src/narracion_deepfilternet.flac`) | −37 dB | −61 dB | 26 |
+| **Resemble Enhance, tau 0 (la del video)** | **−45 dB** | −56 dB | 28 |
+| Resemble Enhance por defecto (tau 0,5) | — | — | 57: **descartada**, inventa sonidos en inglés ("descuido" → "Squibb") |
+
+- Con `tau 0` el modelo no inventa: dejan de aparecer palabras en inglés.
+- Para escuchar con atención (Whisper los oye distinto; puede ser error de Whisper o una deformación leve): "te ha pasado" (0:03,9), "yo del futuro" (0:58,3), "puedes reconocerlos" (1:20,7) y "lo usaste" (1:27,2). Si alguno suena mal, se puede usar DeepFilterNet en ese tramo.
+- La grabación original no tiene recorte digital; la aspereza venía del códec de WhatsApp y de la compresión fuerte de la primera versión (ya quitada).
 
 ## Lo que encontró la transcripción (revisar antes de seguir)
 
@@ -44,6 +50,5 @@ Método: cada técnica se construyó como sub-composición de 2 s, se revisó co
 | 0:43,7 | "Si rechazarlo **era** un solo toque" | "en un solo toque" | Menor. |
 | 1:20,1 | "Entonces, **lo que te llevas**:" | "Entonces, ahora puedes reconocerlos" | **Falta en el audio** "lo que te llevas", y el título de la escena 8 depende de esa frase. Regrabar o cambiar el título. |
 | 1:24,9 | "puede que no **sea**" | "no seas" | Probablemente error de Whisper. |
-| 1:36,6 | "revisa **Umbral**" | "revisa un bel" | Con el audio original Whisper sí oyó "umbral"; revisa que se entienda bien en la versión limpia. |
 
 Tiempos de esta tabla sobre el audio recortado.
