@@ -21,16 +21,29 @@ Método: cada técnica se construyó como sub-composición de 2 s, se revisó co
 
 1. **Skills.** La versión actual de Hyperframes ya no tiene `/hyperframes-core`, `/hyperframes-creative`, `/hyperframes-animation`, `/hyperframes-keyframes` ni `/hyperframes-media`: su contenido está dentro de `/hyperframes` (referencias `format`, `motion`, `captions`, `types/vertical`, `types/character`) y de `/media-use` (transcripción). Se leyeron esas.
 2. **Zona segura.** La documentación de Hyperframes usa una zona común a TikTok, Reels y Shorts más estrecha que la tuya: x 120–888 (y 780 px de ancho bajo y 840), y 288–1248. Tu zona (x 65–1015, y 270–1250) es la de Reels; `check --safe-zone reels` la valida. Si el video también va a TikTok, conviene apretar el texto a x 120–888.
-3. **Duración.** El audio dura **100,17 s (1:40)**, no 1:51. Las escenas se reajustaron al audio (ver `timing.json`): 1 · 0–4,5 · 2 · 4,5–12,9 · 3 · 12,9–27,0 · 4 · 27,0–35,7 · 5 · 35,7–56,7 · 6 · 56,7–67,2 · 7 · 67,2–80,9 · 8 · 80,9–93,8 · 9 · 93,8–100,2.
+3. **Duración.** La grabación dura 100,17 s y la voz empieza en 1,28 s. Se recortaron 1,18 s del inicio: el audio del video dura **98,99 s (1:39)**, no 1:51. Escenas ajustadas al audio (ver `timing.json`): 1 · 0–3,3 · 2 · 3,3–11,7 · 3 · 11,7–25,8 · 4 · 25,8–35,0 · 5 · 35,0–55,4 · 6 · 55,4–65,9 · 7 · 65,9–79,8 · 8 · 79,8–92,5 · 9 · 92,5–99,0.
 4. **Red del entorno.** La red bloqueaba Hugging Face (modelos de Whisper) y las CDN de scripts. Se agregaron los hosts de Hugging Face al entorno (aprobado) y GSAP se sirve local (`assets/lib/gsap.min.js`).
 5. **Telemetría.** Se desactivó la telemetría del CLI de Hyperframes (`hyperframes telemetry disable`) y no se envió la "nota de uso" de las skills.
+
+## Limpieza de la voz
+
+`assets/narracion_limpia.wav` = original recortado 1,18 s → **DeepFilterNet 3** (reducción de ruido y reverberación con red neuronal, en local) → filtro de graves a 80 Hz, −3 dB en 320 Hz (caja), +1,5 dB en 4,2 kHz (presencia), de-esser suave, compresión 2:1 sin ganancia extra → ganancia fija y limitador suave a −1,5 dB (−17 LUFS).
+
+- Cola de eco 60–200 ms después de cada frase: −25 dB en el original → −39 dB.
+- Ruido en las pausas: −24 dB → −49 dB por debajo de la voz.
+- Se descartó la desreverberación WPE (no mejoró la medida) y la compresión fuerte de la primera versión (causaba la sensación de saturación). La grabación original no tiene recorte digital; la aspereza viene del códec de WhatsApp.
+- Resemble Enhance (restauración más agresiva) no se pudo probar: necesita descargar su modelo de Hugging Face, que ya no está permitido en la red del entorno.
 
 ## Lo que encontró la transcripción (revisar antes de seguir)
 
 | Momento | Guión | Lo que se oye (Whisper) | Efecto |
 |---|---|---|---|
-| 0:10,4 | "**Eso** tiene nombre" | "Esto tiene nombre" | Menor; el subtítulo usa el guión. |
-| 0:33,4 | "tres de cada **cuatro**" | "tres de cada **uno**" | **Importante**: si de verdad se grabó "uno", hay que regrabar esa frase. |
-| 0:45,0 | "Si rechazarlo **era** un solo toque" | "en un solo toque" | Menor. |
-| 1:21,2 | "Entonces, **lo que te llevas**:" | "Entonces, ahora puedes reconocerlos" | **Falta en el audio** "lo que te llevas", y el título de la escena 8 depende de esa frase. Regrabar o cambiar el título. |
-| 1:26,1 | "puede que no **sea**" | "no seas" | Probablemente error de Whisper. |
+| 0:05,7 | "dos **toques**" | "dos doques" | Probablemente error de Whisper. |
+| 0:09,1 | "**Eso** tiene nombre" | "Esto tiene nombre" | Menor; el subtítulo usa el guión. |
+| 0:32,7 | "tres de cada **cuatro**" | "tres de cada **uno**" | **Importante**: si de verdad se grabó "uno", hay que regrabar esa frase. |
+| 0:43,7 | "Si rechazarlo **era** un solo toque" | "en un solo toque" | Menor. |
+| 1:20,1 | "Entonces, **lo que te llevas**:" | "Entonces, ahora puedes reconocerlos" | **Falta en el audio** "lo que te llevas", y el título de la escena 8 depende de esa frase. Regrabar o cambiar el título. |
+| 1:24,9 | "puede que no **sea**" | "no seas" | Probablemente error de Whisper. |
+| 1:36,6 | "revisa **Umbral**" | "revisa un bel" | Con el audio original Whisper sí oyó "umbral"; revisa que se entienda bien en la versión limpia. |
+
+Tiempos de esta tabla sobre el audio recortado.

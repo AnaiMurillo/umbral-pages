@@ -1,1592 +1,1598 @@
 [
   {
     "text": "¿Cuántas",
-    "start": 0.06,
-    "end": 0.72,
+    "start": 0.05,
+    "end": 0.4,
     "id": "w0"
   },
   {
     "text": "suscripciones",
-    "start": 0.89,
-    "end": 1.89,
+    "start": 0.4,
+    "end": 1.07,
     "id": "w1"
   },
   {
     "text": "estás",
-    "start": 1.89,
-    "end": 2.33,
+    "start": 1.07,
+    "end": 1.31,
     "id": "w2"
   },
   {
     "text": "pagando",
-    "start": 2.34,
-    "end": 2.97,
+    "start": 1.4,
+    "end": 1.69,
     "id": "w3"
   },
   {
     "text": "ahora",
-    "start": 2.97,
-    "end": 3.42,
+    "start": 1.69,
+    "end": 1.95,
     "id": "w4"
   },
   {
     "text": "mismo",
-    "start": 3.42,
-    "end": 3.87,
+    "start": 1.95,
+    "end": 2.28,
     "id": "w5"
   },
   {
     "text": "y",
-    "start": 3.87,
-    "end": 3.94,
+    "start": 2.28,
+    "end": 2.39,
     "id": "w6"
   },
   {
     "text": "no",
-    "start": 3.95,
-    "end": 4.08,
+    "start": 2.39,
+    "end": 2.62,
     "id": "w7"
   },
   {
     "text": "usas?",
-    "start": 4.13,
-    "end": 4.78,
+    "start": 2.62,
+    "end": 3.46,
     "id": "w8"
   },
   {
     "text": "Seguro",
-    "start": 4.84,
-    "end": 5.08,
+    "start": 3.6,
+    "end": 3.89,
     "id": "w9"
   },
   {
     "text": "te",
-    "start": 5.08,
-    "end": 5.18,
+    "start": 3.89,
+    "end": 4,
     "id": "w10"
   },
   {
     "text": "ha",
-    "start": 5.18,
-    "end": 5.28,
+    "start": 4.03,
+    "end": 4.19,
     "id": "w11"
   },
   {
-    "text": "pasado.",
-    "start": 5.28,
-    "end": 5.78,
+    "text": "pasado,",
+    "start": 4.19,
+    "end": 4.77,
     "id": "w12"
   },
   {
-    "text": "Te",
-    "start": 5.78,
-    "end": 5.9,
+    "text": "te",
+    "start": 4.86,
+    "end": 4.88,
     "id": "w13"
   },
   {
     "text": "inscribes",
-    "start": 6.09,
-    "end": 6.47,
+    "start": 4.88,
+    "end": 5.39,
     "id": "w14"
   },
   {
     "text": "en",
-    "start": 6.47,
-    "end": 6.53,
+    "start": 5.39,
+    "end": 5.5,
     "id": "w15"
   },
   {
     "text": "dos",
-    "start": 6.63,
-    "end": 6.7,
+    "start": 5.5,
+    "end": 5.67,
     "id": "w16"
   },
   {
-    "text": "toques",
-    "start": 6.79,
-    "end": 7.2,
+    "text": "doques",
+    "start": 5.67,
+    "end": 6.04,
     "id": "w17"
   },
   {
     "text": "y",
-    "start": 7.2,
-    "end": 7.24,
+    "start": 6.04,
+    "end": 6.08,
     "id": "w18"
   },
   {
     "text": "cuando",
-    "start": 7.24,
-    "end": 7.51,
+    "start": 6.08,
+    "end": 6.33,
     "id": "w19"
   },
   {
     "text": "quieres",
-    "start": 7.51,
-    "end": 7.84,
+    "start": 6.33,
+    "end": 6.44,
     "id": "w20"
   },
   {
-    "text": "cancelar,",
-    "start": 7.84,
-    "end": 8.52,
+    "text": "cancelar",
+    "start": 7.06,
+    "end": 7.2,
     "id": "w21"
   },
   {
     "text": "el",
-    "start": 8.52,
-    "end": 8.63,
+    "start": 7.2,
+    "end": 7.41,
     "id": "w22"
   },
   {
     "text": "botón",
-    "start": 8.63,
-    "end": 8.86,
+    "start": 7.41,
+    "end": 7.84,
     "id": "w23"
   },
   {
     "text": "no",
-    "start": 8.93,
-    "end": 9.02,
+    "start": 7.84,
+    "end": 8.22,
     "id": "w24"
   },
   {
     "text": "aparece.",
-    "start": 9.11,
-    "end": 10.38,
+    "start": 8.22,
+    "end": 8.96,
     "id": "w25"
   },
   {
     "text": "Esto",
-    "start": 10.44,
-    "end": 10.6,
+    "start": 9.1,
+    "end": 9.33,
     "id": "w26"
   },
   {
     "text": "tiene",
-    "start": 10.6,
-    "end": 10.86,
+    "start": 9.33,
+    "end": 9.7,
     "id": "w27"
   },
   {
     "text": "nombre.",
-    "start": 10.86,
-    "end": 11.38,
+    "start": 9.79,
+    "end": 10.38,
     "id": "w28"
   },
   {
     "text": "Patrones",
-    "start": 11.48,
-    "end": 12.09,
+    "start": 10.52,
+    "end": 11.12,
     "id": "w29"
   },
   {
     "text": "oscuros.",
-    "start": 12.23,
-    "end": 13.2,
+    "start": 11.21,
+    "end": 11.84,
     "id": "w30"
   },
   {
     "text": "Son",
-    "start": 13.2,
-    "end": 13.33,
+    "start": 11.98,
+    "end": 12,
     "id": "w31"
   },
   {
     "text": "decisiones",
-    "start": 13.33,
-    "end": 13.76,
+    "start": 12,
+    "end": 12.53,
     "id": "w32"
   },
   {
     "text": "de",
-    "start": 13.76,
-    "end": 13.83,
+    "start": 12.53,
+    "end": 12.58,
     "id": "w33"
   },
   {
     "text": "diseño",
-    "start": 13.84,
-    "end": 14.12,
+    "start": 12.67,
+    "end": 12.94,
     "id": "w34"
   },
   {
     "text": "que",
-    "start": 14.18,
-    "end": 14.31,
+    "start": 12.94,
+    "end": 13.1,
     "id": "w35"
   },
   {
     "text": "te",
-    "start": 14.31,
-    "end": 14.44,
+    "start": 13.1,
+    "end": 13.11,
     "id": "w36"
   },
   {
     "text": "empujan",
-    "start": 14.44,
-    "end": 14.89,
+    "start": 13.24,
+    "end": 13.56,
     "id": "w37"
   },
   {
     "text": "a",
-    "start": 14.89,
-    "end": 14.94,
+    "start": 13.56,
+    "end": 13.61,
     "id": "w38"
   },
   {
     "text": "hacer",
-    "start": 14.95,
-    "end": 15.27,
+    "start": 13.61,
+    "end": 13.88,
     "id": "w39"
   },
   {
     "text": "lo",
-    "start": 15.27,
-    "end": 15.43,
+    "start": 13.88,
+    "end": 13.98,
     "id": "w40"
   },
   {
     "text": "que",
-    "start": 15.43,
-    "end": 15.59,
+    "start": 13.98,
+    "end": 14.13,
     "id": "w41"
   },
   {
     "text": "quizás",
-    "start": 15.59,
-    "end": 15.98,
+    "start": 14.2,
+    "end": 14.45,
     "id": "w42"
   },
   {
     "text": "no",
-    "start": 15.98,
-    "end": 16.04,
+    "start": 14.45,
+    "end": 14.54,
     "id": "w43"
   },
   {
     "text": "harías",
-    "start": 16.13,
-    "end": 16.49,
+    "start": 14.54,
+    "end": 14.82,
     "id": "w44"
   },
   {
     "text": "con",
-    "start": 16.49,
-    "end": 16.63,
+    "start": 14.95,
+    "end": 15.18,
     "id": "w45"
   },
   {
     "text": "un",
-    "start": 16.7,
-    "end": 16.81,
+    "start": 15.18,
+    "end": 15.44,
     "id": "w46"
   },
   {
     "text": "camino",
-    "start": 16.81,
-    "end": 17.2,
+    "start": 15.44,
+    "end": 15.68,
     "id": "w47"
   },
   {
     "text": "neutral.",
-    "start": 17.2,
-    "end": 17.92,
+    "start": 15.68,
+    "end": 16.59,
     "id": "w48"
   },
   {
     "text": "Por",
-    "start": 17.92,
-    "end": 18.1,
+    "start": 16.73,
+    "end": 16.82,
     "id": "w49"
   },
   {
     "text": "ejemplo,",
-    "start": 18.1,
-    "end": 18.62,
+    "start": 16.82,
+    "end": 17.5,
     "id": "w50"
   },
   {
     "text": "el",
-    "start": 18.62,
-    "end": 18.71,
+    "start": 17.5,
+    "end": 17.65,
     "id": "w51"
   },
   {
     "text": "botón",
-    "start": 18.8,
-    "end": 18.94,
+    "start": 17.65,
+    "end": 18.02,
     "id": "w52"
   },
   {
     "text": "de",
-    "start": 19,
-    "end": 19.11,
+    "start": 18.02,
+    "end": 18.17,
     "id": "w53"
   },
   {
     "text": "cancelar",
-    "start": 19.11,
-    "end": 19.8,
+    "start": 18.17,
+    "end": 18.77,
     "id": "w54"
   },
   {
     "text": "es",
-    "start": 19.8,
-    "end": 19.97,
+    "start": 18.77,
+    "end": 18.89,
     "id": "w55"
   },
   {
     "text": "pequeño",
-    "start": 20.25,
-    "end": 20.58,
+    "start": 18.95,
+    "end": 19.45,
     "id": "w56"
   },
   {
     "text": "y",
-    "start": 20.58,
-    "end": 20.66,
+    "start": 19.45,
+    "end": 19.5,
     "id": "w57"
   },
   {
     "text": "gris",
-    "start": 20.66,
-    "end": 21,
+    "start": 19.54,
+    "end": 19.77,
     "id": "w58"
   },
   {
     "text": "al",
-    "start": 21,
-    "end": 21.17,
+    "start": 19.77,
+    "end": 19.97,
     "id": "w59"
   },
   {
     "text": "fondo.",
-    "start": 21.17,
-    "end": 21.92,
+    "start": 20.2,
+    "end": 20.64,
     "id": "w60"
   },
   {
     "text": "Luego",
-    "start": 21.92,
-    "end": 22.18,
+    "start": 20.78,
+    "end": 20.98,
     "id": "w61"
   },
   {
     "text": "vienen",
-    "start": 22.25,
-    "end": 22.64,
+    "start": 20.98,
+    "end": 21.38,
     "id": "w62"
   },
   {
     "text": "más",
-    "start": 22.64,
-    "end": 22.83,
+    "start": 21.47,
+    "end": 21.59,
     "id": "w63"
   },
   {
     "text": "pantallas,",
-    "start": 22.83,
-    "end": 23.54,
+    "start": 21.59,
+    "end": 22.36,
     "id": "w64"
   },
   {
     "text": "una",
-    "start": 23.72,
-    "end": 23.74,
+    "start": 22.36,
+    "end": 22.56,
     "id": "w65"
   },
   {
     "text": "cuenta",
-    "start": 23.74,
-    "end": 24.08,
+    "start": 22.56,
+    "end": 22.93,
     "id": "w66"
   },
   {
     "text": "regresiva",
-    "start": 24.15,
-    "end": 24.77,
+    "start": 23,
+    "end": 23.52,
     "id": "w67"
   },
   {
     "text": "y",
-    "start": 24.83,
-    "end": 24.84,
+    "start": 23.52,
+    "end": 23.61,
     "id": "w68"
   },
   {
     "text": "una",
-    "start": 24.85,
-    "end": 25.06,
+    "start": 23.61,
+    "end": 23.64,
     "id": "w69"
   },
   {
     "text": "pregunta",
-    "start": 25.06,
-    "end": 25.63,
+    "start": 24.24,
+    "end": 24.41,
     "id": "w70"
   },
   {
     "text": "enredada",
-    "start": 25.63,
-    "end": 26.19,
+    "start": 24.41,
+    "end": 24.96,
     "id": "w71"
   },
   {
     "text": "para",
-    "start": 26.19,
-    "end": 26.47,
+    "start": 24.96,
+    "end": 25.03,
     "id": "w72"
   },
   {
     "text": "que",
-    "start": 26.47,
-    "end": 26.68,
+    "start": 25.4,
+    "end": 25.46,
     "id": "w73"
   },
   {
     "text": "dudes.",
-    "start": 26.68,
-    "end": 27.27,
+    "start": 25.46,
+    "end": 26.06,
     "id": "w74"
   },
   {
     "text": "Yno",
-    "start": 27.28,
-    "end": 27.46,
+    "start": 26.13,
+    "end": 26.27,
     "id": "w75"
   },
   {
     "text": "es",
-    "start": 27.46,
-    "end": 27.58,
+    "start": 26.27,
+    "end": 26.41,
     "id": "w76"
   },
   {
     "text": "raro,",
-    "start": 27.58,
-    "end": 27.94,
+    "start": 26.41,
+    "end": 26.8,
     "id": "w77"
   },
   {
     "text": "autoridades",
-    "start": 27.94,
-    "end": 28.62,
+    "start": 26.89,
+    "end": 27.64,
     "id": "w78"
   },
   {
     "text": "de",
-    "start": 28.62,
-    "end": 28.72,
+    "start": 27.64,
+    "end": 27.78,
     "id": "w79"
   },
   {
     "text": "26",
-    "start": 28.72,
-    "end": 28.97,
+    "start": 27.78,
+    "end": 28.22,
     "id": "w80"
   },
   {
     "text": "países",
-    "start": 29.31,
-    "end": 29.54,
+    "start": 28.22,
+    "end": 28.66,
     "id": "w81"
   },
   {
     "text": "revisaron",
-    "start": 29.56,
-    "end": 29.92,
+    "start": 28.66,
+    "end": 29.05,
     "id": "w82"
   },
   {
     "text": "642",
-    "start": 30.04,
-    "end": 30.67,
+    "start": 29.66,
+    "end": 29.97,
     "id": "w83"
   },
   {
     "text": "comercios",
-    "start": 30.67,
-    "end": 31.36,
+    "start": 29.97,
+    "end": 30.44,
     "id": "w84"
   },
   {
     "text": "con",
-    "start": 31.36,
-    "end": 31.59,
+    "start": 30.82,
+    "end": 30.84,
     "id": "w85"
   },
   {
     "text": "suscripciones",
-    "start": 31.59,
-    "end": 32.58,
+    "start": 30.84,
+    "end": 31.81,
     "id": "w86"
   },
   {
     "text": "y",
-    "start": 32.58,
-    "end": 32.65,
+    "start": 31.81,
+    "end": 32.04,
     "id": "w87"
   },
   {
     "text": "tres",
-    "start": 32.65,
-    "end": 32.96,
+    "start": 32.04,
+    "end": 32.27,
     "id": "w88"
   },
   {
     "text": "de",
-    "start": 32.96,
-    "end": 33.11,
+    "start": 32.27,
+    "end": 32.42,
     "id": "w89"
   },
   {
     "text": "cada",
-    "start": 33.11,
-    "end": 33.42,
+    "start": 32.42,
+    "end": 32.64,
     "id": "w90"
   },
   {
     "text": "uno",
-    "start": 33.42,
-    "end": 33.65,
+    "start": 32.73,
+    "end": 32.94,
     "id": "w91"
   },
   {
     "text": "usaban",
-    "start": 33.65,
-    "end": 34.06,
+    "start": 32.94,
+    "end": 33.38,
     "id": "w92"
   },
   {
     "text": "al",
-    "start": 34.11,
-    "end": 34.22,
+    "start": 33.38,
+    "end": 33.53,
     "id": "w93"
   },
   {
     "text": "menos",
-    "start": 34.26,
-    "end": 34.64,
+    "start": 33.53,
+    "end": 33.9,
     "id": "w94"
   },
   {
     "text": "un",
-    "start": 34.76,
-    "end": 34.79,
+    "start": 33.9,
+    "end": 34.05,
     "id": "w95"
   },
   {
     "text": "patrón",
-    "start": 34.79,
-    "end": 35.24,
+    "start": 34.05,
+    "end": 34.48,
     "id": "w96"
   },
   {
     "text": "oscuro.¿Funcionan?",
-    "start": 35.24,
-    "end": 37.44,
+    "start": 34.48,
+    "end": 36.31,
     "id": "w97"
   },
   {
     "text": "En",
-    "start": 37.44,
-    "end": 37.54,
+    "start": 36.31,
+    "end": 36.5,
     "id": "w98"
   },
   {
     "text": "un",
-    "start": 37.54,
-    "end": 37.64,
+    "start": 36.5,
+    "end": 36.54,
     "id": "w99"
   },
   {
     "text": "experimento,",
-    "start": 37.75,
-    "end": 38.32,
+    "start": 36.54,
+    "end": 37.1,
     "id": "w100"
   },
   {
     "text": "a",
-    "start": 38.32,
-    "end": 38.37,
+    "start": 37.2,
+    "end": 37.21,
     "id": "w101"
   },
   {
     "text": "casi",
-    "start": 38.45,
-    "end": 38.58,
+    "start": 37.21,
+    "end": 37.4,
     "id": "w102"
   },
   {
     "text": "2000",
-    "start": 38.58,
-    "end": 39.22,
+    "start": 37.4,
+    "end": 37.99,
     "id": "w103"
   },
   {
     "text": "adultos",
-    "start": 39.22,
-    "end": 39.58,
+    "start": 37.99,
+    "end": 38.32,
     "id": "w104"
   },
   {
     "text": "les",
-    "start": 39.58,
-    "end": 39.8,
+    "start": 38.32,
+    "end": 38.41,
     "id": "w105"
   },
   {
     "text": "dijeron",
-    "start": 39.86,
-    "end": 40.16,
+    "start": 38.49,
+    "end": 38.9,
     "id": "w106"
   },
   {
     "text": "que",
-    "start": 40.16,
-    "end": 40.32,
+    "start": 38.9,
+    "end": 39.03,
     "id": "w107"
   },
   {
     "text": "ya",
-    "start": 40.32,
-    "end": 40.42,
+    "start": 39.04,
+    "end": 39.09,
     "id": "w108"
   },
   {
     "text": "estaban",
-    "start": 40.42,
-    "end": 40.8,
+    "start": 39.09,
+    "end": 39.33,
     "id": "w109"
   },
   {
     "text": "inscritos",
-    "start": 40.8,
-    "end": 41.27,
+    "start": 39.46,
+    "end": 39.9,
     "id": "w110"
   },
   {
     "text": "en",
-    "start": 41.27,
-    "end": 41.37,
+    "start": 39.96,
+    "end": 40,
     "id": "w111"
   },
   {
     "text": "un",
-    "start": 41.37,
-    "end": 41.47,
+    "start": 40,
+    "end": 40.08,
     "id": "w112"
   },
   {
     "text": "servicio",
-    "start": 41.47,
-    "end": 41.9,
+    "start": 40.08,
+    "end": 40.45,
     "id": "w113"
   },
   {
     "text": "de",
-    "start": 41.9,
-    "end": 42,
+    "start": 40.55,
+    "end": 40.68,
     "id": "w114"
   },
   {
     "text": "protección",
-    "start": 42,
-    "end": 42.54,
+    "start": 40.7,
+    "end": 41.08,
     "id": "w115"
   },
   {
     "text": "de",
-    "start": 42.54,
-    "end": 42.64,
+    "start": 41.12,
+    "end": 41.18,
     "id": "w116"
   },
   {
     "text": "datos",
-    "start": 42.64,
-    "end": 42.91,
+    "start": 41.18,
+    "end": 41.44,
     "id": "w117"
   },
   {
     "text": "con",
-    "start": 42.91,
-    "end": 43.06,
+    "start": 41.44,
+    "end": 41.7,
     "id": "w118"
   },
   {
     "text": "cobro",
-    "start": 43.06,
-    "end": 43.32,
+    "start": 41.7,
+    "end": 42.11,
     "id": "w119"
   },
   {
     "text": "mensual.",
-    "start": 43.33,
-    "end": 43.88,
+    "start": 42.21,
+    "end": 42.78,
     "id": "w120"
   },
   {
     "text": "Si",
-    "start": 44.06,
-    "end": 44.17,
+    "start": 42.92,
+    "end": 42.93,
     "id": "w121"
   },
   {
     "text": "rechazarlo",
-    "start": 44.17,
-    "end": 45.02,
+    "start": 42.93,
+    "end": 43.68,
     "id": "w122"
   },
   {
     "text": "en",
-    "start": 45.02,
-    "end": 45.19,
+    "start": 43.68,
+    "end": 43.83,
     "id": "w123"
   },
   {
     "text": "un",
-    "start": 45.31,
-    "end": 45.36,
+    "start": 43.83,
+    "end": 43.98,
     "id": "w124"
   },
   {
     "text": "solo",
-    "start": 45.36,
-    "end": 45.7,
+    "start": 43.98,
+    "end": 44.28,
     "id": "w125"
   },
   {
     "text": "toque,",
-    "start": 45.7,
-    "end": 46.29,
+    "start": 44.28,
+    "end": 44.82,
     "id": "w126"
   },
   {
     "text": "se",
-    "start": 46.29,
-    "end": 46.46,
+    "start": 44.82,
+    "end": 45,
     "id": "w127"
   },
   {
     "text": "quedó",
-    "start": 46.49,
-    "end": 46.88,
+    "start": 45,
+    "end": 45.44,
     "id": "w128"
   },
   {
     "text": "con",
-    "start": 46.88,
-    "end": 47.13,
+    "start": 45.44,
+    "end": 45.66,
     "id": "w129"
   },
   {
     "text": "el",
-    "start": 47.13,
-    "end": 47.29,
+    "start": 45.71,
+    "end": 45.76,
     "id": "w130"
   },
   {
     "text": "servicio",
-    "start": 47.3,
-    "end": 47.98,
+    "start": 46.38,
+    "end": 46.6,
     "id": "w131"
   },
   {
     "text": "el",
-    "start": 47.98,
-    "end": 48.08,
+    "start": 46.6,
+    "end": 46.74,
     "id": "w132"
   },
   {
     "text": "11%.",
-    "start": 48.13,
-    "end": 49.03,
+    "start": 46.78,
+    "end": 47.69,
     "id": "w133"
   },
   {
     "text": "Con",
-    "start": 49.05,
-    "end": 49.14,
+    "start": 47.84,
+    "end": 47.94,
     "id": "w134"
   },
   {
     "text": "más",
-    "start": 49.21,
-    "end": 49.36,
+    "start": 47.94,
+    "end": 48.18,
     "id": "w135"
   },
   {
     "text": "pantallas",
-    "start": 49.36,
-    "end": 49.86,
+    "start": 48.18,
+    "end": 48.9,
     "id": "w136"
   },
   {
     "text": "y",
-    "start": 49.86,
-    "end": 49.93,
+    "start": 48.9,
+    "end": 48.98,
     "id": "w137"
   },
   {
     "text": "preguntas",
-    "start": 49.93,
-    "end": 50.4,
+    "start": 49.1,
+    "end": 49.7,
     "id": "w138"
   },
   {
-    "text": "confusas",
-    "start": 50.46,
-    "end": 51.12,
+    "text": "confusas,",
+    "start": 49.7,
+    "end": 50.5,
     "id": "w139"
   },
   {
     "text": "se",
-    "start": 51.12,
-    "end": 51.3,
+    "start": 50.5,
+    "end": 50.6,
     "id": "w140"
   },
   {
     "text": "quedó",
-    "start": 51.3,
-    "end": 51.75,
+    "start": 50.6,
+    "end": 51.06,
     "id": "w141"
   },
   {
     "text": "el",
-    "start": 51.75,
-    "end": 51.93,
+    "start": 51.06,
+    "end": 51.3,
     "id": "w142"
   },
   {
     "text": "42%.¿Era",
-    "start": 51.93,
-    "end": 53.19,
+    "start": 51.3,
+    "end": 52.32,
     "id": "w143"
   },
   {
     "text": "el",
-    "start": 53.19,
-    "end": 53.37,
+    "start": 52.32,
+    "end": 52.46,
     "id": "w144"
   },
   {
     "text": "mismo",
-    "start": 53.37,
-    "end": 53.82,
+    "start": 52.46,
+    "end": 52.78,
     "id": "w145"
   },
   {
     "text": "servicio?",
-    "start": 53.82,
-    "end": 54.84,
+    "start": 52.87,
+    "end": 53.62,
     "id": "w146"
   },
   {
     "text": "Cambió",
-    "start": 54.84,
-    "end": 55.14,
+    "start": 53.76,
+    "end": 54.07,
     "id": "w147"
   },
   {
     "text": "lo",
-    "start": 55.18,
-    "end": 55.24,
+    "start": 54.07,
+    "end": 54.16,
     "id": "w148"
   },
   {
     "text": "difícil",
-    "start": 55.24,
-    "end": 55.54,
+    "start": 54.29,
+    "end": 54.73,
     "id": "w149"
   },
   {
     "text": "que",
-    "start": 55.61,
-    "end": 55.76,
+    "start": 54.81,
+    "end": 54.93,
     "id": "w150"
   },
   {
     "text": "era",
-    "start": 55.76,
-    "end": 56.12,
+    "start": 55.02,
+    "end": 55.18,
     "id": "w151"
   },
   {
     "text": "irse.",
-    "start": 56.12,
-    "end": 56.98,
+    "start": 55.18,
+    "end": 55.67,
     "id": "w152"
   },
   {
     "text": "A",
-    "start": 57.03,
-    "end": 57.04,
+    "start": 55.67,
+    "end": 55.88,
     "id": "w153"
   },
   {
     "text": "eso",
-    "start": 57.05,
-    "end": 57.26,
+    "start": 55.88,
+    "end": 56,
     "id": "w154"
   },
   {
     "text": "se",
-    "start": 57.26,
-    "end": 57.4,
+    "start": 56,
+    "end": 56.13,
     "id": "w155"
   },
   {
     "text": "suma",
-    "start": 57.4,
-    "end": 57.68,
+    "start": 56.13,
+    "end": 56.39,
     "id": "w156"
   },
   {
     "text": "que",
-    "start": 57.68,
-    "end": 57.89,
+    "start": 56.41,
+    "end": 56.59,
     "id": "w157"
   },
   {
     "text": "somos",
-    "start": 57.89,
-    "end": 58.23,
+    "start": 56.59,
+    "end": 56.85,
     "id": "w158"
   },
   {
     "text": "optimistas",
-    "start": 58.29,
-    "end": 58.9,
+    "start": 56.93,
+    "end": 57.61,
     "id": "w159"
   },
   {
     "text": "con",
-    "start": 58.99,
-    "end": 59.15,
+    "start": 57.61,
+    "end": 57.79,
     "id": "w160"
   },
   {
     "text": "nuestro",
-    "start": 59.15,
-    "end": 59.65,
+    "start": 57.88,
+    "end": 58.29,
     "id": "w161"
   },
   {
     "text": "yo",
-    "start": 59.65,
-    "end": 59.79,
+    "start": 58.29,
+    "end": 58.41,
     "id": "w162"
   },
   {
     "text": "del",
-    "start": 59.79,
-    "end": 60,
+    "start": 58.41,
+    "end": 58.62,
     "id": "w163"
   },
   {
     "text": "futuro.",
-    "start": 60,
-    "end": 60.72,
+    "start": 58.62,
+    "end": 59.32,
     "id": "w164"
   },
   {
     "text": "En",
-    "start": 60.72,
-    "end": 60.82,
+    "start": 59.32,
+    "end": 59.46,
     "id": "w165"
   },
   {
     "text": "gimnasios",
-    "start": 60.82,
-    "end": 61.22,
+    "start": 59.46,
+    "end": 60.05,
     "id": "w166"
   },
   {
     "text": "de",
-    "start": 61.28,
-    "end": 61.37,
+    "start": 60.05,
+    "end": 60.18,
     "id": "w167"
   },
   {
     "text": "Estados",
-    "start": 61.39,
-    "end": 61.7,
+    "start": 60.18,
+    "end": 60.63,
     "id": "w168"
   },
   {
     "text": "Unidos",
-    "start": 61.76,
-    "end": 62.04,
+    "start": 60.72,
+    "end": 61.04,
     "id": "w169"
   },
   {
     "text": "quienes",
-    "start": 62.1,
-    "end": 62.59,
+    "start": 61.04,
+    "end": 61.5,
     "id": "w170"
   },
   {
     "text": "pagaban",
-    "start": 62.59,
-    "end": 63.13,
+    "start": 61.5,
+    "end": 61.96,
     "id": "w171"
   },
   {
     "text": "mensual",
-    "start": 63.35,
-    "end": 63.67,
+    "start": 61.96,
+    "end": 62.3,
     "id": "w172"
   },
   {
     "text": "esperaban",
-    "start": 63.67,
-    "end": 64.37,
+    "start": 62.45,
+    "end": 63.01,
     "id": "w173"
   },
   {
     "text": "ir",
-    "start": 64.37,
-    "end": 64.51,
+    "start": 63.01,
+    "end": 63.14,
     "id": "w174"
   },
   {
     "text": "casi",
-    "start": 64.53,
-    "end": 64.83,
+    "start": 63.14,
+    "end": 63.4,
     "id": "w175"
   },
   {
-    "text": "diez",
-    "start": 64.83,
-    "end": 65.14,
+    "text": "10",
+    "start": 63.4,
+    "end": 63.7,
     "id": "w176"
   },
   {
     "text": "veces",
-    "start": 65.14,
-    "end": 65.53,
+    "start": 64.07,
+    "end": 64.13,
     "id": "w177"
   },
   {
     "text": "al",
-    "start": 65.53,
-    "end": 65.68,
+    "start": 64.13,
+    "end": 64.2,
     "id": "w178"
   },
   {
     "text": "mes",
-    "start": 65.68,
-    "end": 65.91,
+    "start": 64.33,
+    "end": 64.52,
     "id": "w179"
   },
   {
     "text": "e",
-    "start": 65.91,
-    "end": 65.97,
+    "start": 64.58,
+    "end": 64.64,
     "id": "w180"
   },
   {
     "text": "iban",
-    "start": 65.98,
-    "end": 66.23,
+    "start": 64.64,
+    "end": 65.05,
     "id": "w181"
   },
   {
     "text": "unas",
-    "start": 66.27,
-    "end": 66.59,
+    "start": 65.05,
+    "end": 65.47,
     "id": "w182"
   },
   {
     "text": "cuatro.",
-    "start": 66.82,
-    "end": 67.4,
+    "start": 65.47,
+    "end": 66.14,
     "id": "w183"
   },
   {
     "text": "Yaquí,",
-    "start": 67.4,
-    "end": 68.09,
+    "start": 66.2,
+    "end": 66.57,
     "id": "w184"
   },
   {
     "text": "en",
-    "start": 68.22,
-    "end": 68.26,
+    "start": 66.57,
+    "end": 66.68,
     "id": "w185"
   },
   {
     "text": "Colombia,",
-    "start": 68.26,
-    "end": 68.79,
+    "start": 66.69,
+    "end": 67.25,
     "id": "w186"
   },
   {
     "text": "desde",
-    "start": 68.79,
-    "end": 69.06,
+    "start": 67.33,
+    "end": 67.62,
     "id": "w187"
   },
   {
     "text": "octubre,",
-    "start": 69.06,
-    "end": 69.52,
+    "start": 67.62,
+    "end": 68.19,
     "id": "w188"
   },
   {
     "text": "los",
-    "start": 69.52,
-    "end": 69.68,
+    "start": 68.27,
+    "end": 68.39,
     "id": "w189"
   },
   {
     "text": "operadores",
-    "start": 69.68,
-    "end": 70.21,
+    "start": 68.39,
+    "end": 68.97,
     "id": "w190"
   },
   {
     "text": "móviles",
-    "start": 70.21,
-    "end": 70.57,
+    "start": 68.97,
+    "end": 69.14,
     "id": "w191"
   },
   {
     "text": "deben",
-    "start": 70.57,
-    "end": 70.84,
+    "start": 69.14,
+    "end": 69.74,
     "id": "w192"
   },
   {
     "text": "ofrecer",
-    "start": 70.84,
-    "end": 71.2,
+    "start": 69.74,
+    "end": 70.04,
     "id": "w193"
   },
   {
     "text": "un",
-    "start": 71.2,
-    "end": 71.3,
+    "start": 70.04,
+    "end": 70.1,
     "id": "w194"
   },
   {
     "text": "canal",
-    "start": 71.3,
-    "end": 71.57,
+    "start": 70.17,
+    "end": 70.43,
     "id": "w195"
   },
   {
     "text": "digital",
-    "start": 71.57,
-    "end": 71.95,
+    "start": 70.43,
+    "end": 70.94,
     "id": "w196"
   },
   {
     "text": "para",
-    "start": 71.95,
-    "end": 72.24,
+    "start": 70.94,
+    "end": 71.3,
     "id": "w197"
   },
   {
     "text": "cancelar",
-    "start": 72.38,
-    "end": 72.92,
+    "start": 71.3,
+    "end": 72.02,
     "id": "w198"
   },
   {
     "text": "y",
-    "start": 72.92,
-    "end": 73,
+    "start": 72.02,
+    "end": 72.16,
     "id": "w199"
   },
   {
     "text": "no",
-    "start": 73,
-    "end": 73.14,
+    "start": 72.16,
+    "end": 72.21,
     "id": "w200"
   },
   {
     "text": "pueden",
-    "start": 73.21,
-    "end": 73.61,
+    "start": 72.21,
+    "end": 72.56,
     "id": "w201"
   },
   {
     "text": "usarlo",
-    "start": 73.63,
-    "end": 74.04,
+    "start": 72.69,
+    "end": 73.01,
     "id": "w202"
   },
   {
     "text": "para",
-    "start": 74.07,
-    "end": 74.38,
+    "start": 73.04,
+    "end": 73.29,
     "id": "w203"
   },
   {
     "text": "ofrecerte",
-    "start": 74.38,
-    "end": 75.06,
+    "start": 73.29,
+    "end": 73.89,
     "id": "w204"
   },
   {
     "text": "retenciones.",
-    "start": 75.06,
-    "end": 76.2,
+    "start": 73.89,
+    "end": 74.9,
     "id": "w205"
   },
   {
     "text": "Yen",
-    "start": 76.2,
-    "end": 76.36,
+    "start": 74.98,
+    "end": 75.11,
     "id": "w206"
   },
   {
     "text": "cuatro",
-    "start": 76.36,
-    "end": 76.71,
+    "start": 75.11,
+    "end": 75.46,
     "id": "w207"
   },
   {
     "text": "relatos,",
-    "start": 76.71,
-    "end": 77.22,
+    "start": 75.59,
+    "end": 76.04,
     "id": "w208"
   },
   {
     "text": "de",
-    "start": 77.22,
-    "end": 77.33,
+    "start": 76.11,
+    "end": 76.23,
     "id": "w209"
   },
   {
     "text": "Colombia,",
-    "start": 77.33,
-    "end": 78,
+    "start": 76.32,
+    "end": 76.9,
     "id": "w210"
   },
   {
     "text": "México",
-    "start": 78.06,
-    "end": 78.33,
+    "start": 76.9,
+    "end": 77.3,
     "id": "w211"
   },
   {
     "text": "y",
-    "start": 78.33,
-    "end": 78.38,
+    "start": 77.3,
+    "end": 77.36,
     "id": "w212"
   },
   {
     "text": "Chile,",
-    "start": 78.38,
-    "end": 78.77,
+    "start": 77.36,
+    "end": 77.82,
     "id": "w213"
   },
   {
     "text": "aparece",
-    "start": 78.77,
-    "end": 79.16,
+    "start": 77.82,
+    "end": 77.91,
     "id": "w214"
   },
   {
     "text": "frustración",
-    "start": 79.31,
-    "end": 79.71,
+    "start": 78.52,
+    "end": 79.01,
     "id": "w215"
   },
   {
     "text": "y",
-    "start": 79.71,
-    "end": 79.85,
+    "start": 79.02,
+    "end": 79.05,
     "id": "w216"
   },
   {
-    "text": "sospecha.¿Entonces",
-    "start": 79.85,
-    "end": 81.4,
+    "text": "sospecho.¿Entonces",
+    "start": 79.11,
+    "end": 80.66,
     "id": "w217"
   },
   {
     "text": "ahora",
-    "start": 81.41,
-    "end": 81.92,
+    "start": 80.66,
+    "end": 81.05,
     "id": "w218"
   },
   {
     "text": "puedes",
-    "start": 81.92,
-    "end": 82.54,
+    "start": 81.13,
+    "end": 81.54,
     "id": "w219"
   },
   {
     "text": "reconocerlos?",
-    "start": 82.54,
-    "end": 84.12,
+    "start": 81.54,
+    "end": 82.78,
     "id": "w220"
   },
   {
     "text": "Si",
-    "start": 84.12,
-    "end": 84.24,
+    "start": 82.78,
+    "end": 82.92,
     "id": "w221"
   },
   {
     "text": "pagas",
-    "start": 84.24,
-    "end": 84.55,
+    "start": 82.92,
+    "end": 83.24,
     "id": "w222"
   },
   {
     "text": "algo",
-    "start": 84.55,
-    "end": 84.72,
+    "start": 83.24,
+    "end": 83.51,
     "id": "w223"
   },
   {
     "text": "que",
-    "start": 84.8,
-    "end": 84.98,
+    "start": 83.51,
+    "end": 83.71,
     "id": "w224"
   },
   {
     "text": "no",
-    "start": 84.99,
-    "end": 85.09,
+    "start": 83.71,
+    "end": 83.84,
     "id": "w225"
   },
   {
     "text": "usas,",
-    "start": 85.23,
-    "end": 85.47,
+    "start": 83.84,
+    "end": 84.23,
     "id": "w226"
   },
   {
     "text": "puede",
-    "start": 85.47,
-    "end": 85.79,
+    "start": 84.23,
+    "end": 84.57,
     "id": "w227"
   },
   {
     "text": "que",
-    "start": 85.79,
-    "end": 85.98,
+    "start": 84.57,
+    "end": 84.77,
     "id": "w228"
   },
   {
     "text": "no",
-    "start": 85.98,
-    "end": 86.1,
+    "start": 84.77,
+    "end": 84.83,
     "id": "w229"
   },
   {
     "text": "seas",
-    "start": 86.1,
-    "end": 86.44,
+    "start": 84.91,
+    "end": 85.17,
     "id": "w230"
   },
   {
     "text": "solo",
-    "start": 86.5,
-    "end": 86.73,
+    "start": 85.17,
+    "end": 85.44,
     "id": "w231"
   },
   {
     "text": "descuido.",
-    "start": 86.73,
-    "end": 87.56,
+    "start": 85.44,
+    "end": 86.33,
     "id": "w232"
   },
   {
     "text": "Mira",
-    "start": 87.75,
-    "end": 87.85,
+    "start": 86.48,
+    "end": 86.6,
     "id": "w233"
   },
   {
     "text": "cuántas",
-    "start": 87.85,
-    "end": 88.36,
+    "start": 86.6,
+    "end": 87.05,
     "id": "w234"
   },
   {
     "text": "veces",
-    "start": 88.36,
-    "end": 88.73,
+    "start": 87.05,
+    "end": 87.37,
     "id": "w235"
   },
   {
     "text": "lo",
-    "start": 88.73,
-    "end": 88.87,
+    "start": 87.37,
+    "end": 87.45,
     "id": "w236"
   },
   {
     "text": "usaste",
-    "start": 88.87,
-    "end": 89.3,
+    "start": 87.53,
+    "end": 87.89,
     "id": "w237"
   },
   {
     "text": "el",
-    "start": 89.3,
-    "end": 89.44,
+    "start": 87.89,
+    "end": 88.02,
     "id": "w238"
   },
   {
     "text": "mes",
-    "start": 89.44,
-    "end": 89.66,
+    "start": 88.02,
+    "end": 88.21,
     "id": "w239"
   },
   {
     "text": "pasado,",
-    "start": 89.66,
-    "end": 90.29,
+    "start": 88.21,
+    "end": 88.76,
     "id": "w240"
   },
   {
     "text": "revisa",
-    "start": 90.29,
-    "end": 90.52,
+    "start": 88.76,
+    "end": 89.13,
     "id": "w241"
   },
   {
     "text": "tu",
-    "start": 90.57,
-    "end": 90.66,
+    "start": 89.13,
+    "end": 89.24,
     "id": "w242"
   },
   {
     "text": "extracto,",
-    "start": 90.66,
-    "end": 91.12,
+    "start": 89.24,
+    "end": 89.9,
     "id": "w243"
   },
   {
     "text": "decide",
-    "start": 91.22,
-    "end": 91.44,
+    "start": 89.94,
+    "end": 90.3,
     "id": "w244"
   },
   {
     "text": "hoy",
-    "start": 91.5,
-    "end": 91.66,
+    "start": 90.37,
+    "end": 90.58,
     "id": "w245"
   },
   {
     "text": "y",
-    "start": 91.66,
-    "end": 91.73,
+    "start": 90.58,
+    "end": 90.64,
     "id": "w246"
   },
   {
     "text": "si",
-    "start": 91.73,
-    "end": 91.88,
+    "start": 90.64,
+    "end": 90.72,
     "id": "w247"
   },
   {
-    "text": "cancelas",
-    "start": 91.88,
-    "end": 92.48,
+    "text": "cancelas,",
+    "start": 91.09,
+    "end": 91.42,
     "id": "w248"
   },
   {
     "text": "guarda",
-    "start": 92.75,
-    "end": 92.92,
+    "start": 91.42,
+    "end": 91.78,
     "id": "w249"
   },
   {
     "text": "la",
-    "start": 92.92,
-    "end": 93.07,
+    "start": 91.78,
+    "end": 91.85,
     "id": "w250"
   },
   {
     "text": "constancia.",
-    "start": 93.07,
-    "end": 94.08,
+    "start": 91.97,
+    "end": 92.7,
     "id": "w251"
   },
   {
     "text": "Para",
-    "start": 94.08,
-    "end": 94.3,
+    "start": 92.84,
+    "end": 92.97,
     "id": "w252"
   },
   {
     "text": "entenderlo",
-    "start": 94.3,
-    "end": 94.86,
+    "start": 92.97,
+    "end": 93.64,
     "id": "w253"
   },
   {
     "text": "a",
-    "start": 94.86,
-    "end": 94.91,
+    "start": 93.64,
+    "end": 93.68,
     "id": "w254"
   },
   {
     "text": "fondo,",
-    "start": 94.91,
-    "end": 95.29,
+    "start": 93.73,
+    "end": 94.16,
     "id": "w255"
   },
   {
     "text": "probarlo",
-    "start": 95.29,
-    "end": 95.68,
+    "start": 94.16,
+    "end": 94.7,
     "id": "w256"
   },
   {
     "text": "y",
-    "start": 95.74,
-    "end": 95.79,
+    "start": 94.7,
+    "end": 94.76,
     "id": "w257"
   },
   {
     "text": "armar",
-    "start": 95.79,
-    "end": 96.12,
+    "start": 94.76,
+    "end": 95.09,
     "id": "w258"
   },
   {
     "text": "tu",
-    "start": 96.22,
-    "end": 96.24,
+    "start": 95.09,
+    "end": 95.22,
     "id": "w259"
   },
   {
     "text": "lista",
-    "start": 96.24,
-    "end": 96.58,
+    "start": 95.22,
+    "end": 95.55,
     "id": "w260"
   },
   {
     "text": "de",
-    "start": 96.66,
-    "end": 96.74,
+    "start": 95.55,
+    "end": 95.67,
     "id": "w261"
   },
   {
     "text": "salida,",
-    "start": 96.74,
-    "end": 97.3,
+    "start": 95.67,
+    "end": 96.21,
     "id": "w262"
   },
   {
     "text": "revisa",
-    "start": 97.3,
-    "end": 97.72,
+    "start": 96.3,
+    "end": 96.61,
     "id": "w263"
   },
   {
-    "text": "umbral.",
-    "start": 97.86,
-    "end": 98.2,
+    "text": "un",
+    "start": 96.61,
+    "end": 96.74,
     "id": "w264"
+  },
+  {
+    "text": "bel.",
+    "start": 96.74,
+    "end": 97.08,
+    "id": "w265"
   }
 ]

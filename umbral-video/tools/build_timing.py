@@ -13,7 +13,7 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DURACION_AUDIO = 100.173
+DURACION_AUDIO = 98.991  # narracion_limpia.wav: original recortado 1,18 s al inicio
 
 # Guión v4, parte 1, con las cifras ya en números (regla de subtítulos de la instrucción).
 # "|" marca un corte de frase de subtítulo (1 a 6 palabras por pastilla). "#n" marca inicio de escena.
@@ -31,12 +31,12 @@ GUION = """
 
 # Tokens de Whisper que vienen pegados: se parten en el silencio medido (audio-src/silencios.tsv).
 PARTIR = {
-    "Yno": [("Y", 27.28, 27.34), ("no", 27.34, 27.46)],
-    "oscuro.¿Funcionan?": [("oscuro.", 35.24, 35.86), ("¿Funcionan?", 36.04, 37.0)],
-    "42%.¿Era": [("42%.", 51.93, 52.76), ("Era", 53.29, 53.4)],
-    "Yaquí,": [("¿Y", 67.45, 67.6), ("aquí?", 67.6, 68.09)],
-    "Yen": [("Y", 76.2, 76.26), ("en", 76.26, 76.36)],
-    "sospecha.¿Entonces": [("sospecha.", 79.85, 80.42), ("Entonces", 81.24, 81.41)],
+    "Yno": [("Y", 26.13, 26.19), ("no", 26.19, 26.27)],
+    "oscuro.¿Funcionan?": [("oscuro.", 34.48, 34.74), ("¿Funcionan?", 35.3, 35.89)],
+    "42%.¿Era": [("42%.", 51.3, 51.61), ("Era", 52.11, 52.32)],
+    "Yaquí,": [("¿Y", 66.23, 66.35), ("aquí?", 66.35, 66.57)],
+    "Yen": [("Y", 74.98, 75.03), ("en", 75.03, 75.11)],
+    "sospecho.¿Entonces": [("sospecha.", 79.11, 79.31), ("Entonces", 80.06, 80.66)],
 }
 
 

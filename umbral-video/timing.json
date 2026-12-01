@@ -1,69 +1,69 @@
 {
  "fuente": "Whisper medium (es) vía npx hyperframes transcribe; texto del guión v4 alineado",
- "duracion": 100.173,
+ "duracion": 98.991,
  "escenas": [
   {
    "n": 1,
-   "primeraPalabra": 0.06,
-   "ultimaPalabra": 4.78,
+   "primeraPalabra": 0.05,
+   "ultimaPalabra": 3.46,
    "start": 0.0,
-   "end": 4.54
+   "end": 3.3
   },
   {
    "n": 2,
-   "primeraPalabra": 4.84,
-   "ultimaPalabra": 13.2,
-   "start": 4.54,
-   "end": 12.9
+   "primeraPalabra": 3.6,
+   "ultimaPalabra": 11.84,
+   "start": 3.3,
+   "end": 11.68
   },
   {
    "n": 3,
-   "primeraPalabra": 13.2,
-   "ultimaPalabra": 27.27,
-   "start": 12.9,
-   "end": 26.98
+   "primeraPalabra": 11.98,
+   "ultimaPalabra": 26.06,
+   "start": 11.68,
+   "end": 25.83
   },
   {
    "n": 4,
-   "primeraPalabra": 27.28,
-   "ultimaPalabra": 35.86,
-   "start": 26.98,
-   "end": 35.74
+   "primeraPalabra": 26.13,
+   "ultimaPalabra": 34.74,
+   "start": 25.83,
+   "end": 35.0
   },
   {
    "n": 5,
-   "primeraPalabra": 36.04,
-   "ultimaPalabra": 56.98,
-   "start": 35.74,
-   "end": 56.73
+   "primeraPalabra": 35.3,
+   "ultimaPalabra": 55.67,
+   "start": 35.0,
+   "end": 55.37
   },
   {
    "n": 6,
-   "primeraPalabra": 57.03,
-   "ultimaPalabra": 67.4,
-   "start": 56.73,
-   "end": 67.15
+   "primeraPalabra": 55.67,
+   "ultimaPalabra": 66.14,
+   "start": 55.37,
+   "end": 65.93
   },
   {
    "n": 7,
-   "primeraPalabra": 67.45,
-   "ultimaPalabra": 80.42,
-   "start": 67.15,
-   "end": 80.94
+   "primeraPalabra": 66.23,
+   "ultimaPalabra": 79.31,
+   "start": 65.93,
+   "end": 79.76
   },
   {
    "n": 8,
-   "primeraPalabra": 81.24,
-   "ultimaPalabra": 94.08,
-   "start": 80.94,
-   "end": 93.78
+   "primeraPalabra": 80.06,
+   "ultimaPalabra": 92.7,
+   "start": 79.76,
+   "end": 92.54
   },
   {
    "n": 9,
-   "primeraPalabra": 94.08,
-   "ultimaPalabra": 98.2,
-   "start": 93.78,
-   "end": 100.173
+   "primeraPalabra": 92.84,
+   "ultimaPalabra": 97.08,
+   "start": 92.54,
+   "end": 98.991
   }
  ],
  "frases": [
@@ -75,8 +75,8 @@
     1
    ],
    "texto": "¿Cuántas suscripciones",
-   "start": 0.06,
-   "end": 1.89
+   "start": 0.05,
+   "end": 1.07
   },
   {
    "id": "f1",
@@ -88,8 +88,8 @@
     5
    ],
    "texto": "estás pagando ahora mismo…",
-   "start": 1.89,
-   "end": 3.87
+   "start": 1.07,
+   "end": 2.28
   },
   {
    "id": "f2",
@@ -100,8 +100,8 @@
     8
    ],
    "texto": "y no usas?",
-   "start": 3.87,
-   "end": 4.78
+   "start": 2.28,
+   "end": 3.46
   },
   {
    "id": "f3",
@@ -113,8 +113,8 @@
     12
    ],
    "texto": "Seguro te ha pasado:",
-   "start": 4.84,
-   "end": 5.78
+   "start": 3.6,
+   "end": 4.77
   },
   {
    "id": "f4",
@@ -127,8 +127,8 @@
     17
    ],
    "texto": "te inscribes en dos toques,",
-   "start": 5.78,
-   "end": 7.2
+   "start": 4.86,
+   "end": 6.04
   },
   {
    "id": "f5",
@@ -140,8 +140,8 @@
     21
    ],
    "texto": "y cuando quieres cancelar,",
-   "start": 7.2,
-   "end": 8.52
+   "start": 6.04,
+   "end": 7.2
   },
   {
    "id": "f6",
@@ -153,8 +153,8 @@
     25
    ],
    "texto": "el botón no aparece.",
-   "start": 8.52,
-   "end": 10.38
+   "start": 7.2,
+   "end": 8.96
   },
   {
    "id": "f7",
@@ -165,8 +165,8 @@
     28
    ],
    "texto": "Eso tiene nombre:",
-   "start": 10.44,
-   "end": 11.38
+   "start": 9.1,
+   "end": 10.38
   },
   {
    "id": "f8",
@@ -176,8 +176,8 @@
     30
    ],
    "texto": "patrones oscuros.",
-   "start": 11.48,
-   "end": 13.2
+   "start": 10.52,
+   "end": 11.84
   },
   {
    "id": "f9",
@@ -189,8 +189,8 @@
     34
    ],
    "texto": "Son decisiones de diseño",
-   "start": 13.2,
-   "end": 14.12
+   "start": 11.98,
+   "end": 12.94
   },
   {
    "id": "f10",
@@ -201,8 +201,8 @@
     37
    ],
    "texto": "que te empujan",
-   "start": 14.18,
-   "end": 14.89
+   "start": 12.94,
+   "end": 13.56
   },
   {
    "id": "f11",
@@ -217,8 +217,8 @@
     44
    ],
    "texto": "a hacer lo que quizás no harías",
-   "start": 14.89,
-   "end": 16.49
+   "start": 13.56,
+   "end": 14.82
   },
   {
    "id": "f12",
@@ -230,8 +230,8 @@
     48
    ],
    "texto": "con un camino neutral.",
-   "start": 16.49,
-   "end": 17.92
+   "start": 14.95,
+   "end": 16.59
   },
   {
    "id": "f13",
@@ -241,8 +241,8 @@
     50
    ],
    "texto": "Por ejemplo:",
-   "start": 17.92,
-   "end": 18.62
+   "start": 16.73,
+   "end": 17.5
   },
   {
    "id": "f14",
@@ -254,8 +254,8 @@
     54
    ],
    "texto": "el botón de cancelar",
-   "start": 18.62,
-   "end": 19.8
+   "start": 17.5,
+   "end": 18.77
   },
   {
    "id": "f15",
@@ -269,8 +269,8 @@
     60
    ],
    "texto": "es pequeño y gris, al fondo.",
-   "start": 19.8,
-   "end": 21.92
+   "start": 18.77,
+   "end": 20.64
   },
   {
    "id": "f16",
@@ -282,8 +282,8 @@
     64
    ],
    "texto": "Luego vienen más pantallas,",
-   "start": 21.92,
-   "end": 23.54
+   "start": 20.78,
+   "end": 22.36
   },
   {
    "id": "f17",
@@ -294,8 +294,8 @@
     67
    ],
    "texto": "una cuenta regresiva",
-   "start": 23.72,
-   "end": 24.77
+   "start": 22.36,
+   "end": 23.52
   },
   {
    "id": "f18",
@@ -307,8 +307,8 @@
     71
    ],
    "texto": "y una pregunta enredada",
-   "start": 24.83,
-   "end": 26.19
+   "start": 23.52,
+   "end": 24.96
   },
   {
    "id": "f19",
@@ -319,8 +319,8 @@
     74
    ],
    "texto": "para que dudes.",
-   "start": 26.19,
-   "end": 27.27
+   "start": 24.96,
+   "end": 26.06
   },
   {
    "id": "f20",
@@ -332,8 +332,8 @@
     78
    ],
    "texto": "Y no es raro:",
-   "start": 27.28,
-   "end": 27.94
+   "start": 26.13,
+   "end": 26.8
   },
   {
    "id": "f21",
@@ -345,8 +345,8 @@
     82
    ],
    "texto": "autoridades de 26 países",
-   "start": 27.94,
-   "end": 29.54
+   "start": 26.89,
+   "end": 28.66
   },
   {
    "id": "f22",
@@ -357,8 +357,8 @@
     85
    ],
    "texto": "revisaron 642 comercios",
-   "start": 29.56,
-   "end": 31.36
+   "start": 28.66,
+   "end": 30.44
   },
   {
    "id": "f23",
@@ -368,8 +368,8 @@
     87
    ],
    "texto": "con suscripciones,",
-   "start": 31.36,
-   "end": 32.58
+   "start": 30.82,
+   "end": 31.81
   },
   {
    "id": "f24",
@@ -382,8 +382,8 @@
     92
    ],
    "texto": "y 3 de cada 4",
-   "start": 32.58,
-   "end": 33.65
+   "start": 31.81,
+   "end": 32.94
   },
   {
    "id": "f25",
@@ -394,8 +394,8 @@
     95
    ],
    "texto": "usaban al menos",
-   "start": 33.65,
-   "end": 34.64
+   "start": 32.94,
+   "end": 33.9
   },
   {
    "id": "f26",
@@ -406,8 +406,8 @@
     98
    ],
    "texto": "un patrón oscuro.",
-   "start": 34.76,
-   "end": 35.86
+   "start": 33.9,
+   "end": 34.74
   },
   {
    "id": "f27",
@@ -416,8 +416,8 @@
     99
    ],
    "texto": "¿Funcionan?",
-   "start": 36.04,
-   "end": 37.0
+   "start": 35.3,
+   "end": 35.89
   },
   {
    "id": "f28",
@@ -428,8 +428,8 @@
     102
    ],
    "texto": "En un experimento,",
-   "start": 37.44,
-   "end": 38.32
+   "start": 36.31,
+   "end": 37.1
   },
   {
    "id": "f29",
@@ -441,8 +441,8 @@
     106
    ],
    "texto": "a casi 2.000 adultos",
-   "start": 38.32,
-   "end": 39.58
+   "start": 37.2,
+   "end": 38.32
   },
   {
    "id": "f30",
@@ -456,8 +456,8 @@
     112
    ],
    "texto": "les dijeron que ya estaban inscritos",
-   "start": 39.58,
-   "end": 41.27
+   "start": 38.32,
+   "end": 39.9
   },
   {
    "id": "f31",
@@ -472,8 +472,8 @@
     119
    ],
    "texto": "en un servicio de protección de datos,",
-   "start": 41.27,
-   "end": 42.91
+   "start": 39.96,
+   "end": 41.44
   },
   {
    "id": "f32",
@@ -484,8 +484,8 @@
     122
    ],
    "texto": "con cobro mensual.",
-   "start": 42.91,
-   "end": 43.88
+   "start": 41.44,
+   "end": 42.78
   },
   {
    "id": "f33",
@@ -499,8 +499,8 @@
     128
    ],
    "texto": "Si rechazarlo era un solo toque,",
-   "start": 44.06,
-   "end": 46.29
+   "start": 42.92,
+   "end": 44.82
   },
   {
    "id": "f34",
@@ -513,8 +513,8 @@
     133
    ],
    "texto": "se quedó con el servicio",
-   "start": 46.29,
-   "end": 47.98
+   "start": 44.82,
+   "end": 46.6
   },
   {
    "id": "f35",
@@ -524,8 +524,8 @@
     135
    ],
    "texto": "el 11%.",
-   "start": 47.98,
-   "end": 49.03
+   "start": 46.6,
+   "end": 47.69
   },
   {
    "id": "f36",
@@ -536,8 +536,8 @@
     138
    ],
    "texto": "Con más pantallas",
-   "start": 49.05,
-   "end": 49.86
+   "start": 47.84,
+   "end": 48.9
   },
   {
    "id": "f37",
@@ -548,8 +548,8 @@
     141
    ],
    "texto": "y preguntas confusas,",
-   "start": 49.86,
-   "end": 51.12
+   "start": 48.9,
+   "end": 50.5
   },
   {
    "id": "f38",
@@ -561,8 +561,8 @@
     145
    ],
    "texto": "se quedó el 42%.",
-   "start": 51.12,
-   "end": 52.76
+   "start": 50.5,
+   "end": 51.61
   },
   {
    "id": "f39",
@@ -574,8 +574,8 @@
     149
    ],
    "texto": "Era el mismo servicio:",
-   "start": 53.29,
-   "end": 54.84
+   "start": 52.11,
+   "end": 53.62
   },
   {
    "id": "f40",
@@ -589,8 +589,8 @@
     155
    ],
    "texto": "cambió lo difícil que era irse.",
-   "start": 54.84,
-   "end": 56.98
+   "start": 53.76,
+   "end": 55.67
   },
   {
    "id": "f41",
@@ -602,8 +602,8 @@
     159
    ],
    "texto": "A eso se suma",
-   "start": 57.03,
-   "end": 57.68
+   "start": 55.67,
+   "end": 56.39
   },
   {
    "id": "f42",
@@ -614,8 +614,8 @@
     162
    ],
    "texto": "que somos optimistas",
-   "start": 57.68,
-   "end": 58.9
+   "start": 56.41,
+   "end": 57.61
   },
   {
    "id": "f43",
@@ -628,8 +628,8 @@
     167
    ],
    "texto": "con nuestro yo del futuro.",
-   "start": 58.99,
-   "end": 60.72
+   "start": 57.61,
+   "end": 59.32
   },
   {
    "id": "f44",
@@ -642,8 +642,8 @@
     172
    ],
    "texto": "En gimnasios de Estados Unidos,",
-   "start": 60.72,
-   "end": 62.04
+   "start": 59.32,
+   "end": 61.04
   },
   {
    "id": "f45",
@@ -654,8 +654,8 @@
     175
    ],
    "texto": "quienes pagaban mensual",
-   "start": 62.1,
-   "end": 63.67
+   "start": 61.04,
+   "end": 62.3
   },
   {
    "id": "f46",
@@ -670,8 +670,8 @@
     182
    ],
    "texto": "esperaban ir casi diez veces al mes",
-   "start": 63.67,
-   "end": 65.91
+   "start": 62.45,
+   "end": 64.52
   },
   {
    "id": "f47",
@@ -683,8 +683,8 @@
     186
    ],
    "texto": "y iban unas cuatro.",
-   "start": 65.91,
-   "end": 67.4
+   "start": 64.58,
+   "end": 66.14
   },
   {
    "id": "f48",
@@ -694,8 +694,8 @@
     188
    ],
    "texto": "¿Y aquí?",
-   "start": 67.45,
-   "end": 68.09
+   "start": 66.23,
+   "end": 66.57
   },
   {
    "id": "f49",
@@ -707,8 +707,8 @@
     192
    ],
    "texto": "En Colombia, desde octubre,",
-   "start": 68.22,
-   "end": 69.52
+   "start": 66.57,
+   "end": 68.19
   },
   {
    "id": "f50",
@@ -719,8 +719,8 @@
     195
    ],
    "texto": "los operadores móviles",
-   "start": 69.52,
-   "end": 70.57
+   "start": 68.27,
+   "end": 69.14
   },
   {
    "id": "f51",
@@ -733,8 +733,8 @@
     200
    ],
    "texto": "deben ofrecer un canal digital",
-   "start": 70.57,
-   "end": 71.95
+   "start": 69.14,
+   "end": 70.94
   },
   {
    "id": "f52",
@@ -744,8 +744,8 @@
     202
    ],
    "texto": "para cancelar,",
-   "start": 71.95,
-   "end": 72.92
+   "start": 70.94,
+   "end": 72.02
   },
   {
    "id": "f53",
@@ -757,8 +757,8 @@
     206
    ],
    "texto": "y no pueden usarlo",
-   "start": 72.92,
-   "end": 74.04
+   "start": 72.02,
+   "end": 73.01
   },
   {
    "id": "f54",
@@ -769,8 +769,8 @@
     209
    ],
    "texto": "para ofrecerte retenciones.",
-   "start": 74.07,
-   "end": 76.2
+   "start": 73.04,
+   "end": 74.9
   },
   {
    "id": "f55",
@@ -782,8 +782,8 @@
     213
    ],
    "texto": "Y en cuatro relatos",
-   "start": 76.2,
-   "end": 77.22
+   "start": 74.98,
+   "end": 76.04
   },
   {
    "id": "f56",
@@ -796,8 +796,8 @@
     218
    ],
    "texto": "de Colombia, México y Chile",
-   "start": 77.22,
-   "end": 78.77
+   "start": 76.11,
+   "end": 77.82
   },
   {
    "id": "f57",
@@ -809,8 +809,8 @@
     222
    ],
    "texto": "aparece frustración y sospecha.",
-   "start": 78.77,
-   "end": 80.42
+   "start": 77.82,
+   "end": 79.31
   },
   {
    "id": "f58",
@@ -823,8 +823,8 @@
     227
    ],
    "texto": "Entonces, lo que te llevas:",
-   "start": 81.24,
-   "end": 81.41
+   "start": 80.06,
+   "end": 80.66
   },
   {
    "id": "f59",
@@ -835,8 +835,8 @@
     230
    ],
    "texto": "ahora puedes reconocerlos.",
-   "start": 81.41,
-   "end": 84.12
+   "start": 80.66,
+   "end": 82.78
   },
   {
    "id": "f60",
@@ -850,8 +850,8 @@
     236
    ],
    "texto": "Si pagas algo que no usas,",
-   "start": 84.12,
-   "end": 85.47
+   "start": 82.78,
+   "end": 84.23
   },
   {
    "id": "f61",
@@ -865,8 +865,8 @@
     242
    ],
    "texto": "puede que no sea solo descuido.",
-   "start": 85.47,
-   "end": 87.56
+   "start": 84.23,
+   "end": 86.33
   },
   {
    "id": "f62",
@@ -879,8 +879,8 @@
     247
    ],
    "texto": "Mira cuántas veces lo usaste",
-   "start": 87.75,
-   "end": 89.3
+   "start": 86.48,
+   "end": 87.89
   },
   {
    "id": "f63",
@@ -891,8 +891,8 @@
     250
    ],
    "texto": "el mes pasado,",
-   "start": 89.3,
-   "end": 90.29
+   "start": 87.89,
+   "end": 88.76
   },
   {
    "id": "f64",
@@ -903,8 +903,8 @@
     253
    ],
    "texto": "revisa tu extracto,",
-   "start": 90.29,
-   "end": 91.12
+   "start": 88.76,
+   "end": 89.9
   },
   {
    "id": "f65",
@@ -917,8 +917,8 @@
     258
    ],
    "texto": "decide hoy y, si cancelas,",
-   "start": 91.22,
-   "end": 92.48
+   "start": 89.94,
+   "end": 91.42
   },
   {
    "id": "f66",
@@ -929,8 +929,8 @@
     261
    ],
    "texto": "guarda la constancia.",
-   "start": 92.75,
-   "end": 94.08
+   "start": 91.42,
+   "end": 92.7
   },
   {
    "id": "f67",
@@ -942,8 +942,8 @@
     265
    ],
    "texto": "Para entenderlo a fondo,",
-   "start": 94.08,
-   "end": 95.29
+   "start": 92.84,
+   "end": 94.16
   },
   {
    "id": "f68",
@@ -952,8 +952,8 @@
     266
    ],
    "texto": "probarlo",
-   "start": 95.29,
-   "end": 95.68
+   "start": 94.16,
+   "end": 94.7
   },
   {
    "id": "f69",
@@ -967,8 +967,8 @@
     272
    ],
    "texto": "y armar tu lista de salida,",
-   "start": 95.74,
-   "end": 97.3
+   "start": 94.7,
+   "end": 96.21
   },
   {
    "id": "f70",
@@ -978,8 +978,8 @@
     274
    ],
    "texto": "revisa Umbral.",
-   "start": 97.3,
-   "end": 98.2
+   "start": 96.3,
+   "end": 97.08
   }
  ],
  "palabras": [
@@ -988,216 +988,217 @@
    "text": "¿Cuántas",
    "frase": 0,
    "escena": 1,
-   "start": 0.06,
-   "end": 0.72
+   "start": 0.05,
+   "end": 0.4
   },
   {
    "id": "w1",
    "text": "suscripciones",
    "frase": 0,
    "escena": 1,
-   "start": 0.89,
-   "end": 1.89
+   "start": 0.4,
+   "end": 1.07
   },
   {
    "id": "w2",
    "text": "estás",
    "frase": 1,
    "escena": 1,
-   "start": 1.89,
-   "end": 2.33
+   "start": 1.07,
+   "end": 1.31
   },
   {
    "id": "w3",
    "text": "pagando",
    "frase": 1,
    "escena": 1,
-   "start": 2.34,
-   "end": 2.97
+   "start": 1.4,
+   "end": 1.69
   },
   {
    "id": "w4",
    "text": "ahora",
    "frase": 1,
    "escena": 1,
-   "start": 2.97,
-   "end": 3.42
+   "start": 1.69,
+   "end": 1.95
   },
   {
    "id": "w5",
    "text": "mismo…",
    "frase": 1,
    "escena": 1,
-   "start": 3.42,
-   "end": 3.87
+   "start": 1.95,
+   "end": 2.28
   },
   {
    "id": "w6",
    "text": "y",
    "frase": 2,
    "escena": 1,
-   "start": 3.87,
-   "end": 3.94
+   "start": 2.28,
+   "end": 2.39
   },
   {
    "id": "w7",
    "text": "no",
    "frase": 2,
    "escena": 1,
-   "start": 3.95,
-   "end": 4.08
+   "start": 2.39,
+   "end": 2.62
   },
   {
    "id": "w8",
    "text": "usas?",
    "frase": 2,
    "escena": 1,
-   "start": 4.13,
-   "end": 4.78
+   "start": 2.62,
+   "end": 3.46
   },
   {
    "id": "w9",
    "text": "Seguro",
    "frase": 3,
    "escena": 2,
-   "start": 4.84,
-   "end": 5.08
+   "start": 3.6,
+   "end": 3.89
   },
   {
    "id": "w10",
    "text": "te",
    "frase": 3,
    "escena": 2,
-   "start": 5.08,
-   "end": 5.18
+   "start": 3.89,
+   "end": 4
   },
   {
    "id": "w11",
    "text": "ha",
    "frase": 3,
    "escena": 2,
-   "start": 5.18,
-   "end": 5.28
+   "start": 4.03,
+   "end": 4.19
   },
   {
    "id": "w12",
    "text": "pasado:",
    "frase": 3,
    "escena": 2,
-   "start": 5.28,
-   "end": 5.78
+   "start": 4.19,
+   "end": 4.77
   },
   {
    "id": "w13",
    "text": "te",
    "frase": 4,
    "escena": 2,
-   "start": 5.78,
-   "end": 5.9
+   "start": 4.86,
+   "end": 4.88
   },
   {
    "id": "w14",
    "text": "inscribes",
    "frase": 4,
    "escena": 2,
-   "start": 6.09,
-   "end": 6.47
+   "start": 4.88,
+   "end": 5.39
   },
   {
    "id": "w15",
    "text": "en",
    "frase": 4,
    "escena": 2,
-   "start": 6.47,
-   "end": 6.53
+   "start": 5.39,
+   "end": 5.5
   },
   {
    "id": "w16",
    "text": "dos",
    "frase": 4,
    "escena": 2,
-   "start": 6.63,
-   "end": 6.7
+   "start": 5.5,
+   "end": 5.67
   },
   {
    "id": "w17",
    "text": "toques,",
    "frase": 4,
    "escena": 2,
-   "start": 6.79,
-   "end": 7.2
+   "start": 5.67,
+   "end": 6.04,
+   "whisper": "doques"
   },
   {
    "id": "w18",
    "text": "y",
    "frase": 5,
    "escena": 2,
-   "start": 7.2,
-   "end": 7.24
+   "start": 6.04,
+   "end": 6.08
   },
   {
    "id": "w19",
    "text": "cuando",
    "frase": 5,
    "escena": 2,
-   "start": 7.24,
-   "end": 7.51
+   "start": 6.08,
+   "end": 6.33
   },
   {
    "id": "w20",
    "text": "quieres",
    "frase": 5,
    "escena": 2,
-   "start": 7.51,
-   "end": 7.84
+   "start": 6.33,
+   "end": 6.44
   },
   {
    "id": "w21",
    "text": "cancelar,",
    "frase": 5,
    "escena": 2,
-   "start": 7.84,
-   "end": 8.52
+   "start": 7.06,
+   "end": 7.2
   },
   {
    "id": "w22",
    "text": "el",
    "frase": 6,
    "escena": 2,
-   "start": 8.52,
-   "end": 8.63
+   "start": 7.2,
+   "end": 7.41
   },
   {
    "id": "w23",
    "text": "botón",
    "frase": 6,
    "escena": 2,
-   "start": 8.63,
-   "end": 8.86
+   "start": 7.41,
+   "end": 7.84
   },
   {
    "id": "w24",
    "text": "no",
    "frase": 6,
    "escena": 2,
-   "start": 8.93,
-   "end": 9.02
+   "start": 7.84,
+   "end": 8.22
   },
   {
    "id": "w25",
    "text": "aparece.",
    "frase": 6,
    "escena": 2,
-   "start": 9.11,
-   "end": 10.38
+   "start": 8.22,
+   "end": 8.96
   },
   {
    "id": "w26",
    "text": "Eso",
    "frase": 7,
    "escena": 2,
-   "start": 10.44,
-   "end": 10.6,
+   "start": 9.1,
+   "end": 9.33,
    "whisper": "Esto"
   },
   {
@@ -1205,528 +1206,528 @@
    "text": "tiene",
    "frase": 7,
    "escena": 2,
-   "start": 10.6,
-   "end": 10.86
+   "start": 9.33,
+   "end": 9.7
   },
   {
    "id": "w28",
    "text": "nombre:",
    "frase": 7,
    "escena": 2,
-   "start": 10.86,
-   "end": 11.38
+   "start": 9.79,
+   "end": 10.38
   },
   {
    "id": "w29",
    "text": "patrones",
    "frase": 8,
    "escena": 2,
-   "start": 11.48,
-   "end": 12.09
+   "start": 10.52,
+   "end": 11.12
   },
   {
    "id": "w30",
    "text": "oscuros.",
    "frase": 8,
    "escena": 2,
-   "start": 12.23,
-   "end": 13.2
+   "start": 11.21,
+   "end": 11.84
   },
   {
    "id": "w31",
    "text": "Son",
    "frase": 9,
    "escena": 3,
-   "start": 13.2,
-   "end": 13.33
+   "start": 11.98,
+   "end": 12
   },
   {
    "id": "w32",
    "text": "decisiones",
    "frase": 9,
    "escena": 3,
-   "start": 13.33,
-   "end": 13.76
+   "start": 12,
+   "end": 12.53
   },
   {
    "id": "w33",
    "text": "de",
    "frase": 9,
    "escena": 3,
-   "start": 13.76,
-   "end": 13.83
+   "start": 12.53,
+   "end": 12.58
   },
   {
    "id": "w34",
    "text": "diseño",
    "frase": 9,
    "escena": 3,
-   "start": 13.84,
-   "end": 14.12
+   "start": 12.67,
+   "end": 12.94
   },
   {
    "id": "w35",
    "text": "que",
    "frase": 10,
    "escena": 3,
-   "start": 14.18,
-   "end": 14.31
+   "start": 12.94,
+   "end": 13.1
   },
   {
    "id": "w36",
    "text": "te",
    "frase": 10,
    "escena": 3,
-   "start": 14.31,
-   "end": 14.44
+   "start": 13.1,
+   "end": 13.11
   },
   {
    "id": "w37",
    "text": "empujan",
    "frase": 10,
    "escena": 3,
-   "start": 14.44,
-   "end": 14.89
+   "start": 13.24,
+   "end": 13.56
   },
   {
    "id": "w38",
    "text": "a",
    "frase": 11,
    "escena": 3,
-   "start": 14.89,
-   "end": 14.94
+   "start": 13.56,
+   "end": 13.61
   },
   {
    "id": "w39",
    "text": "hacer",
    "frase": 11,
    "escena": 3,
-   "start": 14.95,
-   "end": 15.27
+   "start": 13.61,
+   "end": 13.88
   },
   {
    "id": "w40",
    "text": "lo",
    "frase": 11,
    "escena": 3,
-   "start": 15.27,
-   "end": 15.43
+   "start": 13.88,
+   "end": 13.98
   },
   {
    "id": "w41",
    "text": "que",
    "frase": 11,
    "escena": 3,
-   "start": 15.43,
-   "end": 15.59
+   "start": 13.98,
+   "end": 14.13
   },
   {
    "id": "w42",
    "text": "quizás",
    "frase": 11,
    "escena": 3,
-   "start": 15.59,
-   "end": 15.98
+   "start": 14.2,
+   "end": 14.45
   },
   {
    "id": "w43",
    "text": "no",
    "frase": 11,
    "escena": 3,
-   "start": 15.98,
-   "end": 16.04
+   "start": 14.45,
+   "end": 14.54
   },
   {
    "id": "w44",
    "text": "harías",
    "frase": 11,
    "escena": 3,
-   "start": 16.13,
-   "end": 16.49
+   "start": 14.54,
+   "end": 14.82
   },
   {
    "id": "w45",
    "text": "con",
    "frase": 12,
    "escena": 3,
-   "start": 16.49,
-   "end": 16.63
+   "start": 14.95,
+   "end": 15.18
   },
   {
    "id": "w46",
    "text": "un",
    "frase": 12,
    "escena": 3,
-   "start": 16.7,
-   "end": 16.81
+   "start": 15.18,
+   "end": 15.44
   },
   {
    "id": "w47",
    "text": "camino",
    "frase": 12,
    "escena": 3,
-   "start": 16.81,
-   "end": 17.2
+   "start": 15.44,
+   "end": 15.68
   },
   {
    "id": "w48",
    "text": "neutral.",
    "frase": 12,
    "escena": 3,
-   "start": 17.2,
-   "end": 17.92
+   "start": 15.68,
+   "end": 16.59
   },
   {
    "id": "w49",
    "text": "Por",
    "frase": 13,
    "escena": 3,
-   "start": 17.92,
-   "end": 18.1
+   "start": 16.73,
+   "end": 16.82
   },
   {
    "id": "w50",
    "text": "ejemplo:",
    "frase": 13,
    "escena": 3,
-   "start": 18.1,
-   "end": 18.62
+   "start": 16.82,
+   "end": 17.5
   },
   {
    "id": "w51",
    "text": "el",
    "frase": 14,
    "escena": 3,
-   "start": 18.62,
-   "end": 18.71
+   "start": 17.5,
+   "end": 17.65
   },
   {
    "id": "w52",
    "text": "botón",
    "frase": 14,
    "escena": 3,
-   "start": 18.8,
-   "end": 18.94
+   "start": 17.65,
+   "end": 18.02
   },
   {
    "id": "w53",
    "text": "de",
    "frase": 14,
    "escena": 3,
-   "start": 19,
-   "end": 19.11
+   "start": 18.02,
+   "end": 18.17
   },
   {
    "id": "w54",
    "text": "cancelar",
    "frase": 14,
    "escena": 3,
-   "start": 19.11,
-   "end": 19.8
+   "start": 18.17,
+   "end": 18.77
   },
   {
    "id": "w55",
    "text": "es",
    "frase": 15,
    "escena": 3,
-   "start": 19.8,
-   "end": 19.97
+   "start": 18.77,
+   "end": 18.89
   },
   {
    "id": "w56",
    "text": "pequeño",
    "frase": 15,
    "escena": 3,
-   "start": 20.25,
-   "end": 20.58
+   "start": 18.95,
+   "end": 19.45
   },
   {
    "id": "w57",
    "text": "y",
    "frase": 15,
    "escena": 3,
-   "start": 20.58,
-   "end": 20.66
+   "start": 19.45,
+   "end": 19.5
   },
   {
    "id": "w58",
    "text": "gris,",
    "frase": 15,
    "escena": 3,
-   "start": 20.66,
-   "end": 21
+   "start": 19.54,
+   "end": 19.77
   },
   {
    "id": "w59",
    "text": "al",
    "frase": 15,
    "escena": 3,
-   "start": 21,
-   "end": 21.17
+   "start": 19.77,
+   "end": 19.97
   },
   {
    "id": "w60",
    "text": "fondo.",
    "frase": 15,
    "escena": 3,
-   "start": 21.17,
-   "end": 21.92
+   "start": 20.2,
+   "end": 20.64
   },
   {
    "id": "w61",
    "text": "Luego",
    "frase": 16,
    "escena": 3,
-   "start": 21.92,
-   "end": 22.18
+   "start": 20.78,
+   "end": 20.98
   },
   {
    "id": "w62",
    "text": "vienen",
    "frase": 16,
    "escena": 3,
-   "start": 22.25,
-   "end": 22.64
+   "start": 20.98,
+   "end": 21.38
   },
   {
    "id": "w63",
    "text": "más",
    "frase": 16,
    "escena": 3,
-   "start": 22.64,
-   "end": 22.83
+   "start": 21.47,
+   "end": 21.59
   },
   {
    "id": "w64",
    "text": "pantallas,",
    "frase": 16,
    "escena": 3,
-   "start": 22.83,
-   "end": 23.54
+   "start": 21.59,
+   "end": 22.36
   },
   {
    "id": "w65",
    "text": "una",
    "frase": 17,
    "escena": 3,
-   "start": 23.72,
-   "end": 23.74
+   "start": 22.36,
+   "end": 22.56
   },
   {
    "id": "w66",
    "text": "cuenta",
    "frase": 17,
    "escena": 3,
-   "start": 23.74,
-   "end": 24.08
+   "start": 22.56,
+   "end": 22.93
   },
   {
    "id": "w67",
    "text": "regresiva",
    "frase": 17,
    "escena": 3,
-   "start": 24.15,
-   "end": 24.77
+   "start": 23,
+   "end": 23.52
   },
   {
    "id": "w68",
    "text": "y",
    "frase": 18,
    "escena": 3,
-   "start": 24.83,
-   "end": 24.84
+   "start": 23.52,
+   "end": 23.61
   },
   {
    "id": "w69",
    "text": "una",
    "frase": 18,
    "escena": 3,
-   "start": 24.85,
-   "end": 25.06
+   "start": 23.61,
+   "end": 23.64
   },
   {
    "id": "w70",
    "text": "pregunta",
    "frase": 18,
    "escena": 3,
-   "start": 25.06,
-   "end": 25.63
+   "start": 24.24,
+   "end": 24.41
   },
   {
    "id": "w71",
    "text": "enredada",
    "frase": 18,
    "escena": 3,
-   "start": 25.63,
-   "end": 26.19
+   "start": 24.41,
+   "end": 24.96
   },
   {
    "id": "w72",
    "text": "para",
    "frase": 19,
    "escena": 3,
-   "start": 26.19,
-   "end": 26.47
+   "start": 24.96,
+   "end": 25.03
   },
   {
    "id": "w73",
    "text": "que",
    "frase": 19,
    "escena": 3,
-   "start": 26.47,
-   "end": 26.68
+   "start": 25.4,
+   "end": 25.46
   },
   {
    "id": "w74",
    "text": "dudes.",
    "frase": 19,
    "escena": 3,
-   "start": 26.68,
-   "end": 27.27
+   "start": 25.46,
+   "end": 26.06
   },
   {
    "id": "w75",
    "text": "Y",
    "frase": 20,
    "escena": 4,
-   "start": 27.28,
-   "end": 27.34
+   "start": 26.13,
+   "end": 26.19
   },
   {
    "id": "w76",
    "text": "no",
    "frase": 20,
    "escena": 4,
-   "start": 27.34,
-   "end": 27.46
+   "start": 26.19,
+   "end": 26.27
   },
   {
    "id": "w77",
    "text": "es",
    "frase": 20,
    "escena": 4,
-   "start": 27.46,
-   "end": 27.58
+   "start": 26.27,
+   "end": 26.41
   },
   {
    "id": "w78",
    "text": "raro:",
    "frase": 20,
    "escena": 4,
-   "start": 27.58,
-   "end": 27.94
+   "start": 26.41,
+   "end": 26.8
   },
   {
    "id": "w79",
    "text": "autoridades",
    "frase": 21,
    "escena": 4,
-   "start": 27.94,
-   "end": 28.62
+   "start": 26.89,
+   "end": 27.64
   },
   {
    "id": "w80",
    "text": "de",
    "frase": 21,
    "escena": 4,
-   "start": 28.62,
-   "end": 28.72
+   "start": 27.64,
+   "end": 27.78
   },
   {
    "id": "w81",
    "text": "26",
    "frase": 21,
    "escena": 4,
-   "start": 28.72,
-   "end": 28.97
+   "start": 27.78,
+   "end": 28.22
   },
   {
    "id": "w82",
    "text": "países",
    "frase": 21,
    "escena": 4,
-   "start": 29.31,
-   "end": 29.54
+   "start": 28.22,
+   "end": 28.66
   },
   {
    "id": "w83",
    "text": "revisaron",
    "frase": 22,
    "escena": 4,
-   "start": 29.56,
-   "end": 29.92
+   "start": 28.66,
+   "end": 29.05
   },
   {
    "id": "w84",
    "text": "642",
    "frase": 22,
    "escena": 4,
-   "start": 30.04,
-   "end": 30.67
+   "start": 29.66,
+   "end": 29.97
   },
   {
    "id": "w85",
    "text": "comercios",
    "frase": 22,
    "escena": 4,
-   "start": 30.67,
-   "end": 31.36
+   "start": 29.97,
+   "end": 30.44
   },
   {
    "id": "w86",
    "text": "con",
    "frase": 23,
    "escena": 4,
-   "start": 31.36,
-   "end": 31.59
+   "start": 30.82,
+   "end": 30.84
   },
   {
    "id": "w87",
    "text": "suscripciones,",
    "frase": 23,
    "escena": 4,
-   "start": 31.59,
-   "end": 32.58
+   "start": 30.84,
+   "end": 31.81
   },
   {
    "id": "w88",
    "text": "y",
    "frase": 24,
    "escena": 4,
-   "start": 32.58,
-   "end": 32.65
+   "start": 31.81,
+   "end": 32.04
   },
   {
    "id": "w89",
    "text": "3",
    "frase": 24,
    "escena": 4,
-   "start": 32.65,
-   "end": 32.96
+   "start": 32.04,
+   "end": 32.27
   },
   {
    "id": "w90",
    "text": "de",
    "frase": 24,
    "escena": 4,
-   "start": 32.96,
-   "end": 33.11
+   "start": 32.27,
+   "end": 32.42
   },
   {
    "id": "w91",
    "text": "cada",
    "frase": 24,
    "escena": 4,
-   "start": 33.11,
-   "end": 33.42
+   "start": 32.42,
+   "end": 32.64
   },
   {
    "id": "w92",
    "text": "4",
    "frase": 24,
    "escena": 4,
-   "start": 33.42,
-   "end": 33.65,
+   "start": 32.73,
+   "end": 32.94,
    "whisper": "uno"
   },
   {
@@ -1734,264 +1735,264 @@
    "text": "usaban",
    "frase": 25,
    "escena": 4,
-   "start": 33.65,
-   "end": 34.06
+   "start": 32.94,
+   "end": 33.38
   },
   {
    "id": "w94",
    "text": "al",
    "frase": 25,
    "escena": 4,
-   "start": 34.11,
-   "end": 34.22
+   "start": 33.38,
+   "end": 33.53
   },
   {
    "id": "w95",
    "text": "menos",
    "frase": 25,
    "escena": 4,
-   "start": 34.26,
-   "end": 34.64
+   "start": 33.53,
+   "end": 33.9
   },
   {
    "id": "w96",
    "text": "un",
    "frase": 26,
    "escena": 4,
-   "start": 34.76,
-   "end": 34.79
+   "start": 33.9,
+   "end": 34.05
   },
   {
    "id": "w97",
    "text": "patrón",
    "frase": 26,
    "escena": 4,
-   "start": 34.79,
-   "end": 35.24
+   "start": 34.05,
+   "end": 34.48
   },
   {
    "id": "w98",
    "text": "oscuro.",
    "frase": 26,
    "escena": 4,
-   "start": 35.24,
-   "end": 35.86
+   "start": 34.48,
+   "end": 34.74
   },
   {
    "id": "w99",
    "text": "¿Funcionan?",
    "frase": 27,
    "escena": 5,
-   "start": 36.04,
-   "end": 37.0
+   "start": 35.3,
+   "end": 35.89
   },
   {
    "id": "w100",
    "text": "En",
    "frase": 28,
    "escena": 5,
-   "start": 37.44,
-   "end": 37.54
+   "start": 36.31,
+   "end": 36.5
   },
   {
    "id": "w101",
    "text": "un",
    "frase": 28,
    "escena": 5,
-   "start": 37.54,
-   "end": 37.64
+   "start": 36.5,
+   "end": 36.54
   },
   {
    "id": "w102",
    "text": "experimento,",
    "frase": 28,
    "escena": 5,
-   "start": 37.75,
-   "end": 38.32
+   "start": 36.54,
+   "end": 37.1
   },
   {
    "id": "w103",
    "text": "a",
    "frase": 29,
    "escena": 5,
-   "start": 38.32,
-   "end": 38.37
+   "start": 37.2,
+   "end": 37.21
   },
   {
    "id": "w104",
    "text": "casi",
    "frase": 29,
    "escena": 5,
-   "start": 38.45,
-   "end": 38.58
+   "start": 37.21,
+   "end": 37.4
   },
   {
    "id": "w105",
    "text": "2.000",
    "frase": 29,
    "escena": 5,
-   "start": 38.58,
-   "end": 39.22
+   "start": 37.4,
+   "end": 37.99
   },
   {
    "id": "w106",
    "text": "adultos",
    "frase": 29,
    "escena": 5,
-   "start": 39.22,
-   "end": 39.58
+   "start": 37.99,
+   "end": 38.32
   },
   {
    "id": "w107",
    "text": "les",
    "frase": 30,
    "escena": 5,
-   "start": 39.58,
-   "end": 39.8
+   "start": 38.32,
+   "end": 38.41
   },
   {
    "id": "w108",
    "text": "dijeron",
    "frase": 30,
    "escena": 5,
-   "start": 39.86,
-   "end": 40.16
+   "start": 38.49,
+   "end": 38.9
   },
   {
    "id": "w109",
    "text": "que",
    "frase": 30,
    "escena": 5,
-   "start": 40.16,
-   "end": 40.32
+   "start": 38.9,
+   "end": 39.03
   },
   {
    "id": "w110",
    "text": "ya",
    "frase": 30,
    "escena": 5,
-   "start": 40.32,
-   "end": 40.42
+   "start": 39.04,
+   "end": 39.09
   },
   {
    "id": "w111",
    "text": "estaban",
    "frase": 30,
    "escena": 5,
-   "start": 40.42,
-   "end": 40.8
+   "start": 39.09,
+   "end": 39.33
   },
   {
    "id": "w112",
    "text": "inscritos",
    "frase": 30,
    "escena": 5,
-   "start": 40.8,
-   "end": 41.27
+   "start": 39.46,
+   "end": 39.9
   },
   {
    "id": "w113",
    "text": "en",
    "frase": 31,
    "escena": 5,
-   "start": 41.27,
-   "end": 41.37
+   "start": 39.96,
+   "end": 40
   },
   {
    "id": "w114",
    "text": "un",
    "frase": 31,
    "escena": 5,
-   "start": 41.37,
-   "end": 41.47
+   "start": 40,
+   "end": 40.08
   },
   {
    "id": "w115",
    "text": "servicio",
    "frase": 31,
    "escena": 5,
-   "start": 41.47,
-   "end": 41.9
+   "start": 40.08,
+   "end": 40.45
   },
   {
    "id": "w116",
    "text": "de",
    "frase": 31,
    "escena": 5,
-   "start": 41.9,
-   "end": 42
+   "start": 40.55,
+   "end": 40.68
   },
   {
    "id": "w117",
    "text": "protección",
    "frase": 31,
    "escena": 5,
-   "start": 42,
-   "end": 42.54
+   "start": 40.7,
+   "end": 41.08
   },
   {
    "id": "w118",
    "text": "de",
    "frase": 31,
    "escena": 5,
-   "start": 42.54,
-   "end": 42.64
+   "start": 41.12,
+   "end": 41.18
   },
   {
    "id": "w119",
    "text": "datos,",
    "frase": 31,
    "escena": 5,
-   "start": 42.64,
-   "end": 42.91
+   "start": 41.18,
+   "end": 41.44
   },
   {
    "id": "w120",
    "text": "con",
    "frase": 32,
    "escena": 5,
-   "start": 42.91,
-   "end": 43.06
+   "start": 41.44,
+   "end": 41.7
   },
   {
    "id": "w121",
    "text": "cobro",
    "frase": 32,
    "escena": 5,
-   "start": 43.06,
-   "end": 43.32
+   "start": 41.7,
+   "end": 42.11
   },
   {
    "id": "w122",
    "text": "mensual.",
    "frase": 32,
    "escena": 5,
-   "start": 43.33,
-   "end": 43.88
+   "start": 42.21,
+   "end": 42.78
   },
   {
    "id": "w123",
    "text": "Si",
    "frase": 33,
    "escena": 5,
-   "start": 44.06,
-   "end": 44.17
+   "start": 42.92,
+   "end": 42.93
   },
   {
    "id": "w124",
    "text": "rechazarlo",
    "frase": 33,
    "escena": 5,
-   "start": 44.17,
-   "end": 45.02
+   "start": 42.93,
+   "end": 43.68
   },
   {
    "id": "w125",
    "text": "era",
    "frase": 33,
    "escena": 5,
-   "start": 45.02,
-   "end": 45.19,
+   "start": 43.68,
+   "end": 43.83,
    "whisper": "en"
   },
   {
@@ -1999,464 +2000,465 @@
    "text": "un",
    "frase": 33,
    "escena": 5,
-   "start": 45.31,
-   "end": 45.36
+   "start": 43.83,
+   "end": 43.98
   },
   {
    "id": "w127",
    "text": "solo",
    "frase": 33,
    "escena": 5,
-   "start": 45.36,
-   "end": 45.7
+   "start": 43.98,
+   "end": 44.28
   },
   {
    "id": "w128",
    "text": "toque,",
    "frase": 33,
    "escena": 5,
-   "start": 45.7,
-   "end": 46.29
+   "start": 44.28,
+   "end": 44.82
   },
   {
    "id": "w129",
    "text": "se",
    "frase": 34,
    "escena": 5,
-   "start": 46.29,
-   "end": 46.46
+   "start": 44.82,
+   "end": 45
   },
   {
    "id": "w130",
    "text": "quedó",
    "frase": 34,
    "escena": 5,
-   "start": 46.49,
-   "end": 46.88
+   "start": 45,
+   "end": 45.44
   },
   {
    "id": "w131",
    "text": "con",
    "frase": 34,
    "escena": 5,
-   "start": 46.88,
-   "end": 47.13
+   "start": 45.44,
+   "end": 45.66
   },
   {
    "id": "w132",
    "text": "el",
    "frase": 34,
    "escena": 5,
-   "start": 47.13,
-   "end": 47.29
+   "start": 45.71,
+   "end": 45.76
   },
   {
    "id": "w133",
    "text": "servicio",
    "frase": 34,
    "escena": 5,
-   "start": 47.3,
-   "end": 47.98
+   "start": 46.38,
+   "end": 46.6
   },
   {
    "id": "w134",
    "text": "el",
    "frase": 35,
    "escena": 5,
-   "start": 47.98,
-   "end": 48.08
+   "start": 46.6,
+   "end": 46.74
   },
   {
    "id": "w135",
    "text": "11%.",
    "frase": 35,
    "escena": 5,
-   "start": 48.13,
-   "end": 49.03
+   "start": 46.78,
+   "end": 47.69
   },
   {
    "id": "w136",
    "text": "Con",
    "frase": 36,
    "escena": 5,
-   "start": 49.05,
-   "end": 49.14
+   "start": 47.84,
+   "end": 47.94
   },
   {
    "id": "w137",
    "text": "más",
    "frase": 36,
    "escena": 5,
-   "start": 49.21,
-   "end": 49.36
+   "start": 47.94,
+   "end": 48.18
   },
   {
    "id": "w138",
    "text": "pantallas",
    "frase": 36,
    "escena": 5,
-   "start": 49.36,
-   "end": 49.86
+   "start": 48.18,
+   "end": 48.9
   },
   {
    "id": "w139",
    "text": "y",
    "frase": 37,
    "escena": 5,
-   "start": 49.86,
-   "end": 49.93
+   "start": 48.9,
+   "end": 48.98
   },
   {
    "id": "w140",
    "text": "preguntas",
    "frase": 37,
    "escena": 5,
-   "start": 49.93,
-   "end": 50.4
+   "start": 49.1,
+   "end": 49.7
   },
   {
    "id": "w141",
    "text": "confusas,",
    "frase": 37,
    "escena": 5,
-   "start": 50.46,
-   "end": 51.12
+   "start": 49.7,
+   "end": 50.5
   },
   {
    "id": "w142",
    "text": "se",
    "frase": 38,
    "escena": 5,
-   "start": 51.12,
-   "end": 51.3
+   "start": 50.5,
+   "end": 50.6
   },
   {
    "id": "w143",
    "text": "quedó",
    "frase": 38,
    "escena": 5,
-   "start": 51.3,
-   "end": 51.75
+   "start": 50.6,
+   "end": 51.06
   },
   {
    "id": "w144",
    "text": "el",
    "frase": 38,
    "escena": 5,
-   "start": 51.75,
-   "end": 51.93
+   "start": 51.06,
+   "end": 51.3
   },
   {
    "id": "w145",
    "text": "42%.",
    "frase": 38,
    "escena": 5,
-   "start": 51.93,
-   "end": 52.76
+   "start": 51.3,
+   "end": 51.61
   },
   {
    "id": "w146",
    "text": "Era",
    "frase": 39,
    "escena": 5,
-   "start": 53.29,
-   "end": 53.4
+   "start": 52.11,
+   "end": 52.32
   },
   {
    "id": "w147",
    "text": "el",
    "frase": 39,
    "escena": 5,
-   "start": 53.19,
-   "end": 53.37
+   "start": 52.32,
+   "end": 52.46
   },
   {
    "id": "w148",
    "text": "mismo",
    "frase": 39,
    "escena": 5,
-   "start": 53.37,
-   "end": 53.82
+   "start": 52.46,
+   "end": 52.78
   },
   {
    "id": "w149",
    "text": "servicio:",
    "frase": 39,
    "escena": 5,
-   "start": 53.82,
-   "end": 54.84
+   "start": 52.87,
+   "end": 53.62
   },
   {
    "id": "w150",
    "text": "cambió",
    "frase": 40,
    "escena": 5,
-   "start": 54.84,
-   "end": 55.14
+   "start": 53.76,
+   "end": 54.07
   },
   {
    "id": "w151",
    "text": "lo",
    "frase": 40,
    "escena": 5,
-   "start": 55.18,
-   "end": 55.24
+   "start": 54.07,
+   "end": 54.16
   },
   {
    "id": "w152",
    "text": "difícil",
    "frase": 40,
    "escena": 5,
-   "start": 55.24,
-   "end": 55.54
+   "start": 54.29,
+   "end": 54.73
   },
   {
    "id": "w153",
    "text": "que",
    "frase": 40,
    "escena": 5,
-   "start": 55.61,
-   "end": 55.76
+   "start": 54.81,
+   "end": 54.93
   },
   {
    "id": "w154",
    "text": "era",
    "frase": 40,
    "escena": 5,
-   "start": 55.76,
-   "end": 56.12
+   "start": 55.02,
+   "end": 55.18
   },
   {
    "id": "w155",
    "text": "irse.",
    "frase": 40,
    "escena": 5,
-   "start": 56.12,
-   "end": 56.98
+   "start": 55.18,
+   "end": 55.67
   },
   {
    "id": "w156",
    "text": "A",
    "frase": 41,
    "escena": 6,
-   "start": 57.03,
-   "end": 57.04
+   "start": 55.67,
+   "end": 55.88
   },
   {
    "id": "w157",
    "text": "eso",
    "frase": 41,
    "escena": 6,
-   "start": 57.05,
-   "end": 57.26
+   "start": 55.88,
+   "end": 56
   },
   {
    "id": "w158",
    "text": "se",
    "frase": 41,
    "escena": 6,
-   "start": 57.26,
-   "end": 57.4
+   "start": 56,
+   "end": 56.13
   },
   {
    "id": "w159",
    "text": "suma",
    "frase": 41,
    "escena": 6,
-   "start": 57.4,
-   "end": 57.68
+   "start": 56.13,
+   "end": 56.39
   },
   {
    "id": "w160",
    "text": "que",
    "frase": 42,
    "escena": 6,
-   "start": 57.68,
-   "end": 57.89
+   "start": 56.41,
+   "end": 56.59
   },
   {
    "id": "w161",
    "text": "somos",
    "frase": 42,
    "escena": 6,
-   "start": 57.89,
-   "end": 58.23
+   "start": 56.59,
+   "end": 56.85
   },
   {
    "id": "w162",
    "text": "optimistas",
    "frase": 42,
    "escena": 6,
-   "start": 58.29,
-   "end": 58.9
+   "start": 56.93,
+   "end": 57.61
   },
   {
    "id": "w163",
    "text": "con",
    "frase": 43,
    "escena": 6,
-   "start": 58.99,
-   "end": 59.15
+   "start": 57.61,
+   "end": 57.79
   },
   {
    "id": "w164",
    "text": "nuestro",
    "frase": 43,
    "escena": 6,
-   "start": 59.15,
-   "end": 59.65
+   "start": 57.88,
+   "end": 58.29
   },
   {
    "id": "w165",
    "text": "yo",
    "frase": 43,
    "escena": 6,
-   "start": 59.65,
-   "end": 59.79
+   "start": 58.29,
+   "end": 58.41
   },
   {
    "id": "w166",
    "text": "del",
    "frase": 43,
    "escena": 6,
-   "start": 59.79,
-   "end": 60
+   "start": 58.41,
+   "end": 58.62
   },
   {
    "id": "w167",
    "text": "futuro.",
    "frase": 43,
    "escena": 6,
-   "start": 60,
-   "end": 60.72
+   "start": 58.62,
+   "end": 59.32
   },
   {
    "id": "w168",
    "text": "En",
    "frase": 44,
    "escena": 6,
-   "start": 60.72,
-   "end": 60.82
+   "start": 59.32,
+   "end": 59.46
   },
   {
    "id": "w169",
    "text": "gimnasios",
    "frase": 44,
    "escena": 6,
-   "start": 60.82,
-   "end": 61.22
+   "start": 59.46,
+   "end": 60.05
   },
   {
    "id": "w170",
    "text": "de",
    "frase": 44,
    "escena": 6,
-   "start": 61.28,
-   "end": 61.37
+   "start": 60.05,
+   "end": 60.18
   },
   {
    "id": "w171",
    "text": "Estados",
    "frase": 44,
    "escena": 6,
-   "start": 61.39,
-   "end": 61.7
+   "start": 60.18,
+   "end": 60.63
   },
   {
    "id": "w172",
    "text": "Unidos,",
    "frase": 44,
    "escena": 6,
-   "start": 61.76,
-   "end": 62.04
+   "start": 60.72,
+   "end": 61.04
   },
   {
    "id": "w173",
    "text": "quienes",
    "frase": 45,
    "escena": 6,
-   "start": 62.1,
-   "end": 62.59
+   "start": 61.04,
+   "end": 61.5
   },
   {
    "id": "w174",
    "text": "pagaban",
    "frase": 45,
    "escena": 6,
-   "start": 62.59,
-   "end": 63.13
+   "start": 61.5,
+   "end": 61.96
   },
   {
    "id": "w175",
    "text": "mensual",
    "frase": 45,
    "escena": 6,
-   "start": 63.35,
-   "end": 63.67
+   "start": 61.96,
+   "end": 62.3
   },
   {
    "id": "w176",
    "text": "esperaban",
    "frase": 46,
    "escena": 6,
-   "start": 63.67,
-   "end": 64.37
+   "start": 62.45,
+   "end": 63.01
   },
   {
    "id": "w177",
    "text": "ir",
    "frase": 46,
    "escena": 6,
-   "start": 64.37,
-   "end": 64.51
+   "start": 63.01,
+   "end": 63.14
   },
   {
    "id": "w178",
    "text": "casi",
    "frase": 46,
    "escena": 6,
-   "start": 64.53,
-   "end": 64.83
+   "start": 63.14,
+   "end": 63.4
   },
   {
    "id": "w179",
    "text": "diez",
    "frase": 46,
    "escena": 6,
-   "start": 64.83,
-   "end": 65.14
+   "start": 63.4,
+   "end": 63.7,
+   "whisper": "10"
   },
   {
    "id": "w180",
    "text": "veces",
    "frase": 46,
    "escena": 6,
-   "start": 65.14,
-   "end": 65.53
+   "start": 64.07,
+   "end": 64.13
   },
   {
    "id": "w181",
    "text": "al",
    "frase": 46,
    "escena": 6,
-   "start": 65.53,
-   "end": 65.68
+   "start": 64.13,
+   "end": 64.2
   },
   {
    "id": "w182",
    "text": "mes",
    "frase": 46,
    "escena": 6,
-   "start": 65.68,
-   "end": 65.91
+   "start": 64.33,
+   "end": 64.52
   },
   {
    "id": "w183",
    "text": "y",
    "frase": 47,
    "escena": 6,
-   "start": 65.91,
-   "end": 65.97,
+   "start": 64.58,
+   "end": 64.64,
    "whisper": "e"
   },
   {
@@ -2464,320 +2466,320 @@
    "text": "iban",
    "frase": 47,
    "escena": 6,
-   "start": 65.98,
-   "end": 66.23
+   "start": 64.64,
+   "end": 65.05
   },
   {
    "id": "w185",
    "text": "unas",
    "frase": 47,
    "escena": 6,
-   "start": 66.27,
-   "end": 66.59
+   "start": 65.05,
+   "end": 65.47
   },
   {
    "id": "w186",
    "text": "cuatro.",
    "frase": 47,
    "escena": 6,
-   "start": 66.82,
-   "end": 67.4
+   "start": 65.47,
+   "end": 66.14
   },
   {
    "id": "w187",
    "text": "¿Y",
    "frase": 48,
    "escena": 7,
-   "start": 67.45,
-   "end": 67.6
+   "start": 66.23,
+   "end": 66.35
   },
   {
    "id": "w188",
    "text": "aquí?",
    "frase": 48,
    "escena": 7,
-   "start": 67.6,
-   "end": 68.09
+   "start": 66.35,
+   "end": 66.57
   },
   {
    "id": "w189",
    "text": "En",
    "frase": 49,
    "escena": 7,
-   "start": 68.22,
-   "end": 68.26
+   "start": 66.57,
+   "end": 66.68
   },
   {
    "id": "w190",
    "text": "Colombia,",
    "frase": 49,
    "escena": 7,
-   "start": 68.26,
-   "end": 68.79
+   "start": 66.69,
+   "end": 67.25
   },
   {
    "id": "w191",
    "text": "desde",
    "frase": 49,
    "escena": 7,
-   "start": 68.79,
-   "end": 69.06
+   "start": 67.33,
+   "end": 67.62
   },
   {
    "id": "w192",
    "text": "octubre,",
    "frase": 49,
    "escena": 7,
-   "start": 69.06,
-   "end": 69.52
+   "start": 67.62,
+   "end": 68.19
   },
   {
    "id": "w193",
    "text": "los",
    "frase": 50,
    "escena": 7,
-   "start": 69.52,
-   "end": 69.68
+   "start": 68.27,
+   "end": 68.39
   },
   {
    "id": "w194",
    "text": "operadores",
    "frase": 50,
    "escena": 7,
-   "start": 69.68,
-   "end": 70.21
+   "start": 68.39,
+   "end": 68.97
   },
   {
    "id": "w195",
    "text": "móviles",
    "frase": 50,
    "escena": 7,
-   "start": 70.21,
-   "end": 70.57
+   "start": 68.97,
+   "end": 69.14
   },
   {
    "id": "w196",
    "text": "deben",
    "frase": 51,
    "escena": 7,
-   "start": 70.57,
-   "end": 70.84
+   "start": 69.14,
+   "end": 69.74
   },
   {
    "id": "w197",
    "text": "ofrecer",
    "frase": 51,
    "escena": 7,
-   "start": 70.84,
-   "end": 71.2
+   "start": 69.74,
+   "end": 70.04
   },
   {
    "id": "w198",
    "text": "un",
    "frase": 51,
    "escena": 7,
-   "start": 71.2,
-   "end": 71.3
+   "start": 70.04,
+   "end": 70.1
   },
   {
    "id": "w199",
    "text": "canal",
    "frase": 51,
    "escena": 7,
-   "start": 71.3,
-   "end": 71.57
+   "start": 70.17,
+   "end": 70.43
   },
   {
    "id": "w200",
    "text": "digital",
    "frase": 51,
    "escena": 7,
-   "start": 71.57,
-   "end": 71.95
+   "start": 70.43,
+   "end": 70.94
   },
   {
    "id": "w201",
    "text": "para",
    "frase": 52,
    "escena": 7,
-   "start": 71.95,
-   "end": 72.24
+   "start": 70.94,
+   "end": 71.3
   },
   {
    "id": "w202",
    "text": "cancelar,",
    "frase": 52,
    "escena": 7,
-   "start": 72.38,
-   "end": 72.92
+   "start": 71.3,
+   "end": 72.02
   },
   {
    "id": "w203",
    "text": "y",
    "frase": 53,
    "escena": 7,
-   "start": 72.92,
-   "end": 73
+   "start": 72.02,
+   "end": 72.16
   },
   {
    "id": "w204",
    "text": "no",
    "frase": 53,
    "escena": 7,
-   "start": 73,
-   "end": 73.14
+   "start": 72.16,
+   "end": 72.21
   },
   {
    "id": "w205",
    "text": "pueden",
    "frase": 53,
    "escena": 7,
-   "start": 73.21,
-   "end": 73.61
+   "start": 72.21,
+   "end": 72.56
   },
   {
    "id": "w206",
    "text": "usarlo",
    "frase": 53,
    "escena": 7,
-   "start": 73.63,
-   "end": 74.04
+   "start": 72.69,
+   "end": 73.01
   },
   {
    "id": "w207",
    "text": "para",
    "frase": 54,
    "escena": 7,
-   "start": 74.07,
-   "end": 74.38
+   "start": 73.04,
+   "end": 73.29
   },
   {
    "id": "w208",
    "text": "ofrecerte",
    "frase": 54,
    "escena": 7,
-   "start": 74.38,
-   "end": 75.06
+   "start": 73.29,
+   "end": 73.89
   },
   {
    "id": "w209",
    "text": "retenciones.",
    "frase": 54,
    "escena": 7,
-   "start": 75.06,
-   "end": 76.2
+   "start": 73.89,
+   "end": 74.9
   },
   {
    "id": "w210",
    "text": "Y",
    "frase": 55,
    "escena": 7,
-   "start": 76.2,
-   "end": 76.26
+   "start": 74.98,
+   "end": 75.03
   },
   {
    "id": "w211",
    "text": "en",
    "frase": 55,
    "escena": 7,
-   "start": 76.26,
-   "end": 76.36
+   "start": 75.03,
+   "end": 75.11
   },
   {
    "id": "w212",
    "text": "cuatro",
    "frase": 55,
    "escena": 7,
-   "start": 76.36,
-   "end": 76.71
+   "start": 75.11,
+   "end": 75.46
   },
   {
    "id": "w213",
    "text": "relatos",
    "frase": 55,
    "escena": 7,
-   "start": 76.71,
-   "end": 77.22
+   "start": 75.59,
+   "end": 76.04
   },
   {
    "id": "w214",
    "text": "de",
    "frase": 56,
    "escena": 7,
-   "start": 77.22,
-   "end": 77.33
+   "start": 76.11,
+   "end": 76.23
   },
   {
    "id": "w215",
    "text": "Colombia,",
    "frase": 56,
    "escena": 7,
-   "start": 77.33,
-   "end": 78
+   "start": 76.32,
+   "end": 76.9
   },
   {
    "id": "w216",
    "text": "México",
    "frase": 56,
    "escena": 7,
-   "start": 78.06,
-   "end": 78.33
+   "start": 76.9,
+   "end": 77.3
   },
   {
    "id": "w217",
    "text": "y",
    "frase": 56,
    "escena": 7,
-   "start": 78.33,
-   "end": 78.38
+   "start": 77.3,
+   "end": 77.36
   },
   {
    "id": "w218",
    "text": "Chile",
    "frase": 56,
    "escena": 7,
-   "start": 78.38,
-   "end": 78.77
+   "start": 77.36,
+   "end": 77.82
   },
   {
    "id": "w219",
    "text": "aparece",
    "frase": 57,
    "escena": 7,
-   "start": 78.77,
-   "end": 79.16
+   "start": 77.82,
+   "end": 77.91
   },
   {
    "id": "w220",
    "text": "frustración",
    "frase": 57,
    "escena": 7,
-   "start": 79.31,
-   "end": 79.71
+   "start": 78.52,
+   "end": 79.01
   },
   {
    "id": "w221",
    "text": "y",
    "frase": 57,
    "escena": 7,
-   "start": 79.71,
-   "end": 79.85
+   "start": 79.02,
+   "end": 79.05
   },
   {
    "id": "w222",
    "text": "sospecha.",
    "frase": 57,
    "escena": 7,
-   "start": 79.85,
-   "end": 80.42
+   "start": 79.11,
+   "end": 79.31
   },
   {
    "id": "w223",
    "text": "Entonces,",
    "frase": 58,
    "escena": 8,
-   "start": 81.24,
-   "end": 81.41
+   "start": 80.06,
+   "end": 80.66
   },
   {
    "id": "w224",
@@ -2785,8 +2787,8 @@
    "frase": 58,
    "escena": 8,
    "noEnAudio": true,
-   "start": 81.41,
-   "end": 81.41
+   "start": 80.66,
+   "end": 80.66
   },
   {
    "id": "w225",
@@ -2794,8 +2796,8 @@
    "frase": 58,
    "escena": 8,
    "noEnAudio": true,
-   "start": 81.41,
-   "end": 81.41
+   "start": 80.66,
+   "end": 80.66
   },
   {
    "id": "w226",
@@ -2803,8 +2805,8 @@
    "frase": 58,
    "escena": 8,
    "noEnAudio": true,
-   "start": 81.41,
-   "end": 81.41
+   "start": 80.66,
+   "end": 80.66
   },
   {
    "id": "w227",
@@ -2812,112 +2814,112 @@
    "frase": 58,
    "escena": 8,
    "noEnAudio": true,
-   "start": 81.41,
-   "end": 81.41
+   "start": 80.66,
+   "end": 80.66
   },
   {
    "id": "w228",
    "text": "ahora",
    "frase": 59,
    "escena": 8,
-   "start": 81.41,
-   "end": 81.92
+   "start": 80.66,
+   "end": 81.05
   },
   {
    "id": "w229",
    "text": "puedes",
    "frase": 59,
    "escena": 8,
-   "start": 81.92,
-   "end": 82.54
+   "start": 81.13,
+   "end": 81.54
   },
   {
    "id": "w230",
    "text": "reconocerlos.",
    "frase": 59,
    "escena": 8,
-   "start": 82.54,
-   "end": 84.12
+   "start": 81.54,
+   "end": 82.78
   },
   {
    "id": "w231",
    "text": "Si",
    "frase": 60,
    "escena": 8,
-   "start": 84.12,
-   "end": 84.24
+   "start": 82.78,
+   "end": 82.92
   },
   {
    "id": "w232",
    "text": "pagas",
    "frase": 60,
    "escena": 8,
-   "start": 84.24,
-   "end": 84.55
+   "start": 82.92,
+   "end": 83.24
   },
   {
    "id": "w233",
    "text": "algo",
    "frase": 60,
    "escena": 8,
-   "start": 84.55,
-   "end": 84.72
+   "start": 83.24,
+   "end": 83.51
   },
   {
    "id": "w234",
    "text": "que",
    "frase": 60,
    "escena": 8,
-   "start": 84.8,
-   "end": 84.98
+   "start": 83.51,
+   "end": 83.71
   },
   {
    "id": "w235",
    "text": "no",
    "frase": 60,
    "escena": 8,
-   "start": 84.99,
-   "end": 85.09
+   "start": 83.71,
+   "end": 83.84
   },
   {
    "id": "w236",
    "text": "usas,",
    "frase": 60,
    "escena": 8,
-   "start": 85.23,
-   "end": 85.47
+   "start": 83.84,
+   "end": 84.23
   },
   {
    "id": "w237",
    "text": "puede",
    "frase": 61,
    "escena": 8,
-   "start": 85.47,
-   "end": 85.79
+   "start": 84.23,
+   "end": 84.57
   },
   {
    "id": "w238",
    "text": "que",
    "frase": 61,
    "escena": 8,
-   "start": 85.79,
-   "end": 85.98
+   "start": 84.57,
+   "end": 84.77
   },
   {
    "id": "w239",
    "text": "no",
    "frase": 61,
    "escena": 8,
-   "start": 85.98,
-   "end": 86.1
+   "start": 84.77,
+   "end": 84.83
   },
   {
    "id": "w240",
    "text": "sea",
    "frase": 61,
    "escena": 8,
-   "start": 86.1,
-   "end": 86.44,
+   "start": 84.91,
+   "end": 85.17,
    "whisper": "seas"
   },
   {
@@ -2925,319 +2927,335 @@
    "text": "solo",
    "frase": 61,
    "escena": 8,
-   "start": 86.5,
-   "end": 86.73
+   "start": 85.17,
+   "end": 85.44
   },
   {
    "id": "w242",
    "text": "descuido.",
    "frase": 61,
    "escena": 8,
-   "start": 86.73,
-   "end": 87.56
+   "start": 85.44,
+   "end": 86.33
   },
   {
    "id": "w243",
    "text": "Mira",
    "frase": 62,
    "escena": 8,
-   "start": 87.75,
-   "end": 87.85
+   "start": 86.48,
+   "end": 86.6
   },
   {
    "id": "w244",
    "text": "cuántas",
    "frase": 62,
    "escena": 8,
-   "start": 87.85,
-   "end": 88.36
+   "start": 86.6,
+   "end": 87.05
   },
   {
    "id": "w245",
    "text": "veces",
    "frase": 62,
    "escena": 8,
-   "start": 88.36,
-   "end": 88.73
+   "start": 87.05,
+   "end": 87.37
   },
   {
    "id": "w246",
    "text": "lo",
    "frase": 62,
    "escena": 8,
-   "start": 88.73,
-   "end": 88.87
+   "start": 87.37,
+   "end": 87.45
   },
   {
    "id": "w247",
    "text": "usaste",
    "frase": 62,
    "escena": 8,
-   "start": 88.87,
-   "end": 89.3
+   "start": 87.53,
+   "end": 87.89
   },
   {
    "id": "w248",
    "text": "el",
    "frase": 63,
    "escena": 8,
-   "start": 89.3,
-   "end": 89.44
+   "start": 87.89,
+   "end": 88.02
   },
   {
    "id": "w249",
    "text": "mes",
    "frase": 63,
    "escena": 8,
-   "start": 89.44,
-   "end": 89.66
+   "start": 88.02,
+   "end": 88.21
   },
   {
    "id": "w250",
    "text": "pasado,",
    "frase": 63,
    "escena": 8,
-   "start": 89.66,
-   "end": 90.29
+   "start": 88.21,
+   "end": 88.76
   },
   {
    "id": "w251",
    "text": "revisa",
    "frase": 64,
    "escena": 8,
-   "start": 90.29,
-   "end": 90.52
+   "start": 88.76,
+   "end": 89.13
   },
   {
    "id": "w252",
    "text": "tu",
    "frase": 64,
    "escena": 8,
-   "start": 90.57,
-   "end": 90.66
+   "start": 89.13,
+   "end": 89.24
   },
   {
    "id": "w253",
    "text": "extracto,",
    "frase": 64,
    "escena": 8,
-   "start": 90.66,
-   "end": 91.12
+   "start": 89.24,
+   "end": 89.9
   },
   {
    "id": "w254",
    "text": "decide",
    "frase": 65,
    "escena": 8,
-   "start": 91.22,
-   "end": 91.44
+   "start": 89.94,
+   "end": 90.3
   },
   {
    "id": "w255",
    "text": "hoy",
    "frase": 65,
    "escena": 8,
-   "start": 91.5,
-   "end": 91.66
+   "start": 90.37,
+   "end": 90.58
   },
   {
    "id": "w256",
    "text": "y,",
    "frase": 65,
    "escena": 8,
-   "start": 91.66,
-   "end": 91.73
+   "start": 90.58,
+   "end": 90.64
   },
   {
    "id": "w257",
    "text": "si",
    "frase": 65,
    "escena": 8,
-   "start": 91.73,
-   "end": 91.88
+   "start": 90.64,
+   "end": 90.72
   },
   {
    "id": "w258",
    "text": "cancelas,",
    "frase": 65,
    "escena": 8,
-   "start": 91.88,
-   "end": 92.48
+   "start": 91.09,
+   "end": 91.42
   },
   {
    "id": "w259",
    "text": "guarda",
    "frase": 66,
    "escena": 8,
-   "start": 92.75,
-   "end": 92.92
+   "start": 91.42,
+   "end": 91.78
   },
   {
    "id": "w260",
    "text": "la",
    "frase": 66,
    "escena": 8,
-   "start": 92.92,
-   "end": 93.07
+   "start": 91.78,
+   "end": 91.85
   },
   {
    "id": "w261",
    "text": "constancia.",
    "frase": 66,
    "escena": 8,
-   "start": 93.07,
-   "end": 94.08
+   "start": 91.97,
+   "end": 92.7
   },
   {
    "id": "w262",
    "text": "Para",
    "frase": 67,
    "escena": 9,
-   "start": 94.08,
-   "end": 94.3
+   "start": 92.84,
+   "end": 92.97
   },
   {
    "id": "w263",
    "text": "entenderlo",
    "frase": 67,
    "escena": 9,
-   "start": 94.3,
-   "end": 94.86
+   "start": 92.97,
+   "end": 93.64
   },
   {
    "id": "w264",
    "text": "a",
    "frase": 67,
    "escena": 9,
-   "start": 94.86,
-   "end": 94.91
+   "start": 93.64,
+   "end": 93.68
   },
   {
    "id": "w265",
    "text": "fondo,",
    "frase": 67,
    "escena": 9,
-   "start": 94.91,
-   "end": 95.29
+   "start": 93.73,
+   "end": 94.16
   },
   {
    "id": "w266",
    "text": "probarlo",
    "frase": 68,
    "escena": 9,
-   "start": 95.29,
-   "end": 95.68
+   "start": 94.16,
+   "end": 94.7
   },
   {
    "id": "w267",
    "text": "y",
    "frase": 69,
    "escena": 9,
-   "start": 95.74,
-   "end": 95.79
+   "start": 94.7,
+   "end": 94.76
   },
   {
    "id": "w268",
    "text": "armar",
    "frase": 69,
    "escena": 9,
-   "start": 95.79,
-   "end": 96.12
+   "start": 94.76,
+   "end": 95.09
   },
   {
    "id": "w269",
    "text": "tu",
    "frase": 69,
    "escena": 9,
-   "start": 96.22,
-   "end": 96.24
+   "start": 95.09,
+   "end": 95.22
   },
   {
    "id": "w270",
    "text": "lista",
    "frase": 69,
    "escena": 9,
-   "start": 96.24,
-   "end": 96.58
+   "start": 95.22,
+   "end": 95.55
   },
   {
    "id": "w271",
    "text": "de",
    "frase": 69,
    "escena": 9,
-   "start": 96.66,
-   "end": 96.74
+   "start": 95.55,
+   "end": 95.67
   },
   {
    "id": "w272",
    "text": "salida,",
    "frase": 69,
    "escena": 9,
-   "start": 96.74,
-   "end": 97.3
+   "start": 95.67,
+   "end": 96.21
   },
   {
    "id": "w273",
    "text": "revisa",
    "frase": 70,
    "escena": 9,
-   "start": 97.3,
-   "end": 97.72
+   "start": 96.3,
+   "end": 96.61
   },
   {
    "id": "w274",
    "text": "Umbral.",
    "frase": 70,
    "escena": 9,
-   "start": 97.86,
-   "end": 98.2
+   "start": 96.61,
+   "end": 97.08,
+   "whisper": "un bel."
   }
  ],
  "diferencias": [
   {
+   "guion": "toques,",
+   "whisper": "doques",
+   "t": 5.67
+  },
+  {
    "guion": "Eso",
    "whisper": "Esto",
-   "t": 10.44
+   "t": 9.1
   },
   {
    "guion": "4",
    "whisper": "uno",
-   "t": 33.42
+   "t": 32.73
   },
   {
    "guion": "era",
    "whisper": "en",
-   "t": 45.02
+   "t": 43.68
+  },
+  {
+   "guion": "diez",
+   "whisper": "10",
+   "t": 63.4
   },
   {
    "guion": "y",
    "whisper": "e",
-   "t": 65.91
+   "t": 64.58
   },
   {
    "guion": "sea",
    "whisper": "seas",
-   "t": 86.1
+   "t": 84.91
+  },
+  {
+   "guion": "Umbral.",
+   "whisper": "un bel.",
+   "t": 96.61
   },
   {
    "guion": "lo",
    "whisper": null,
-   "t": 81.41
+   "t": 80.66
   },
   {
    "guion": "que",
    "whisper": null,
-   "t": 81.41
+   "t": 80.66
   },
   {
    "guion": "te",
    "whisper": null,
-   "t": 81.41
+   "t": 80.66
   },
   {
    "guion": "llevas:",
    "whisper": null,
-   "t": 81.41
+   "t": 80.66
   }
  ]
 }

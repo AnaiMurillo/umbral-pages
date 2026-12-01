@@ -101,23 +101,24 @@
       // Pantalla "Listo" en menta con palomita dibujada
       const tListo = tap2 + 0.22;
       tl.fromTo("#e2-listo", { opacity: 0 }, { opacity: 1, duration: 0.2 }, tListo);
-      tl.to(["#e2-toque1", "#e2-toque2"], { opacity: 0, duration: 0.15 }, tListo + 0.45);
+      tl.set("#e2-oferta", { opacity: 0 }, tListo + 0.21);
+      tl.to(["#e2-toque1", "#e2-toque2"], { opacity: 0, duration: 0.15 }, tListo + 0.2);
       tl.to("#e2-dedo-mov", { y: 700, duration: 0.35, ease: "power2.in" }, tListo);
       U.e6(tl, "#e2-check", tListo + 0.1, 0.4);
 
       // ---- "y cuando quieres cancelar": Ajustes, el dedo busca ----
-      const tAj = Math.max(L("y cuando"), tListo + 0.6);
+      const tAj = Math.max(L("y cuando"), tListo + 0.4);
       tl.fromTo("#e2-ajustes", { opacity: 1, xPercent: 100 }, { xPercent: 0, duration: 0.45, ease: "power3.out" }, tAj);
-      tl.set(["#e2-listo", "#e2-oferta"], { opacity: 0 }, tAj + 0.45);
+      tl.set("#e2-listo", { opacity: 0 }, tAj + 0.45);
       gsap.set("#e2-dedo-pos", { attr: { transform: "translate(760,1150) scale(1.5)" } });
       tl.fromTo("#e2-dedo-mov", { y: 700 }, { y: 0, duration: 0.35, ease: "power3.out" }, tAj + 0.3);
       U.e7(tl, "#e2-salir", L("cancelar"));
       tl.fromTo("#e2-salir", { rotation: 0 }, { rotation: 4, duration: 0.3, yoyo: true, repeat: 5, ease: "sine.inOut" }, L("cancelar") + 0.3);
       // Tres pasadas de arriba abajo
       const fondo = -(filas.length * 140 + 120 - 600);
-      const s0 = tAj + 0.7, fin = L("no aparece") + 0.1;
-      const paso = (fin - s0) / 5;
-      const pos = [fondo, -120, fondo, -260, fondo];
+      const s0 = tAj + 0.45, fin = L("aparece") + 0.2;
+      const pos = [fondo, -150, fondo];
+      const paso = (fin - s0) / pos.length;
       pos.forEach((p, i) => {
         tl.to("#e2-filas", { y: p, duration: paso * 0.9, ease: "power2.inOut" }, s0 + i * paso);
         tl.to("#e2-dedo-mov", { y: i % 2 ? 60 : -60, duration: paso * 0.9, ease: "power2.inOut" }, s0 + i * paso);
