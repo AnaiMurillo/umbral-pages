@@ -8,3 +8,4 @@ agent/
 # copias generadas para los prototipos
 prototipos/assets/
 audio-src/*.png
+audio-src/musica_base.wav

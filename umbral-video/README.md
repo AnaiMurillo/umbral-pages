@@ -11,6 +11,7 @@ Proyecto de Hyperframes (HTML + GSAP → MP4), 1080×1920, 30 fps.
 | Personas, teléfono, sala, efectos de texto | `assets/lib/umbral.js` · estilos en `assets/umbral.css` |
 | Voz limpia (la que usa el video) | `assets/narracion_limpia.wav` (recortada 1,18 s al inicio; Resemble Enhance con tau 0 + `tools/voz/master.sh`, −17 LUFS, pico −1,5 dB). Alternativa: `audio-src/narracion_deepfilternet.flac` |
 | Voz original | `audio-src/narracion_original.flac` · comparación en `out/comparacion_antes_despues.m4a` (original · DeepFilterNet · Resemble Enhance) |
+| Música (composición propia) | `assets/musica.wav` ← `python3 -I tools/musica/componer.py 98.991 audio-src/musica_base.wav`, luego nivel −20 dB y ducking con la voz (`sidechaincompress`): queda ~22 dB bajo la voz al hablar |
 | Mapa horneado | `assets/mapa-region.json` ← `node tools/bake_mapa.mjs` |
 | Informe de viabilidad | `VIABILIDAD.md` · prototipos en `prototipos/` |
 | Video final | `out/articulo01_con_subtitulos.mp4` y `out/articulo01_sin_subtitulos.mp4` |
