@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Historia 1 · Esto es Umbral</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <style>
+    .etiqueta { background: var(--celeste); }
+    .titulo { top: 380px; font-size: 112px; }
+    #texto { left: 65px; top: 790px; width: 950px; padding: 40px 48px; }
+    .fichas { position: absolute; left: 65px; width: 950px; top: 1060px; display: grid; gap: 22px; }
+    .ficha { position: relative; height: 118px; background: var(--blanco); border: 1.5px solid var(--tinta); border-radius: var(--r-card);
+      display: flex; align-items: center; gap: 30px; padding: 0 36px; font-family: "Bricolage Grotesque"; font-weight: 700; font-size: 50px; letter-spacing: -0.02em; }
+    .ficha .n { flex: none; width: 66px; height: 66px; border-radius: 50%; background: var(--celeste-v); display: flex; align-items: center; justify-content: center;
+      font-family: "Questrial"; font-weight: 400; font-size: 36px; letter-spacing: 0; color: var(--tinta); }
+  </style>
+</head>
+<body>
+  <div class="lienzo">
+    <!-- Fondo: formas de recorte de papel y el camino, que sale por la derecha hacia la historia 2 -->
+    <svg class="fondo" width="1080" height="1920" viewBox="0 0 1080 1920" aria-hidden="true">
+      <path d="M760 0 A320 320 0 0 0 1080 320 L1080 0 Z" fill="#7CCBE8"/>
+      <circle cx="905" cy="120" r="70" fill="#BDEBCB"/>
+      <path d="M0 1560 A150 150 0 0 1 150 1710 L0 1710 Z" fill="#D6F7FF"/>
+      <path d="M150 2160 C 150 1880, 420 1760, 700 1760 C 900 1760, 1000 1760, 1320 1760" fill="none" stroke="#7CCBE8" stroke-width="240" stroke-linecap="round"/>
+      <path d="M470 1560 l14 30 33 4 -24 22 7 33 -30 -17 -30 17 7 -33 -24 -22 33 -4 Z" fill="#FFE27A"/>
+      <path d="M560 1650 C 640 1600, 720 1620, 790 1590" fill="none" stroke="#1F2120" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 18"/>
+    </svg>
+
+    <div class="etiqueta clave">Esto es Umbral</div>
+    <h1 class="titulo clave">Por qué haces lo que haces frente a una pantalla</h1>
+    <div class="tarjeta clave" id="texto"><p class="texto">Explico desde la psicología, con evidencia, qué provoca la tecnología en nosotros.</p></div>
+    <div class="fichas">
+      <div class="ficha clave"><span class="n">1</span>Reconoces</div>
+      <div class="ficha clave"><span class="n">2</span>Entiendes</div>
+      <div class="ficha clave"><span class="n">3</span>Te llevas algo para hacer</div>
+    </div>
+  </div>
+</body>
+</html>

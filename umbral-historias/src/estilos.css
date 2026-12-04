@@ -1,0 +1,30 @@
+/* Umbral · historias de Instagram (1080 × 1920). Tokens de docs/DESIGN.md, solo modo claro. */
+@font-face { font-family: "Bricolage Grotesque"; src: url("../../public/fonts/bricolage-grotesque-latin.woff2") format("woff2"); font-weight: 200 800; font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Bricolage Grotesque"; src: url("../../public/fonts/bricolage-grotesque-latin-ext.woff2") format("woff2"); font-weight: 200 800; font-display: block;
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Questrial"; src: url("../../public/fonts/questrial-latin.woff2") format("woff2"); font-weight: 400; font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Questrial"; src: url("../../public/fonts/questrial-latin-ext.woff2") format("woff2"); font-weight: 400; font-display: block;
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+:root {
+  --crema: #FCFCF0; --celeste: #D6F7FF; --rosa: #FFCFE9; --gris: #464746; --tinta: #1F2120;
+  --celeste-v: #7CCBE8; --rosa-v: #FF8DC7; --mantequilla: #FFE27A; --menta: #BDEBCB; --blanco: #FFFFFF;
+  --r-card: 28px; --r-band: 36px; --r-pill: 999px;
+  color-scheme: light;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--crema); color: var(--tinta); font-family: "Questrial", sans-serif; }
+.lienzo { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--crema); }
+.fondo { position: absolute; inset: 0; }
+/* Zona de texto clave: x 65–1015, y 270–1580 */
+.etiqueta { position: absolute; left: 65px; top: 290px; display: inline-block; font-family: "Questrial"; font-size: 34px; letter-spacing: 0.12em; text-transform: uppercase;
+  line-height: 1; padding: 18px 30px 16px; border-radius: var(--r-pill); color: var(--tinta); }
+.titulo { position: absolute; left: 65px; width: 950px; font-family: "Bricolage Grotesque"; font-weight: 800; letter-spacing: -0.03em; line-height: 1.02;
+  color: var(--tinta); text-wrap: balance; }
+.titulo .marca { position: relative; display: inline-block; padding: 0 10px; margin: 0 -10px; }
+.titulo .marca i { position: absolute; inset: 10% 0 0 0; border-radius: 16px; }
+.titulo .marca span { position: relative; }
+.tarjeta { position: absolute; background: var(--blanco); border: 1.5px solid var(--tinta); border-radius: var(--r-card); }
+.texto { font-family: "Questrial"; font-size: 44px; line-height: 1.4; color: var(--tinta); }

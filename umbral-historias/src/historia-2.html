@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Historia 2 · Por qué la creé</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <style>
+    .etiqueta { background: var(--mantequilla); }
+    .titulo { top: 380px; font-size: 100px; }
+    #texto { left: 65px; top: 770px; width: 520px; padding: 38px 40px; }
+    #texto .texto { font-size: 40px; line-height: 1.42; }
+    /* Foto sin fondo, tratada como una criatura: formas detrás y parte de la figura fuera de ellas */
+    #foto { position: absolute; left: 585px; top: 990px; width: 470px; height: auto; }
+  </style>
+</head>
+<body>
+  <div class="lienzo">
+    <!-- Fondo: el camino llega desde la historia 1 por la izquierda y sale por la derecha hacia la historia 3 -->
+    <svg class="fondo" width="1080" height="1920" viewBox="0 0 1080 1920" aria-hidden="true">
+      <path d="M0 0 L300 0 A300 300 0 0 1 0 300 Z" fill="#FFE27A"/>
+      <circle cx="150" cy="120" r="52" fill="#FF8DC7"/>
+      <circle cx="822" cy="1250" r="250" fill="#FFE27A"/>
+      <path d="M592 1690 A230 230 0 0 1 1052 1690 Z" fill="#7CCBE8"/>
+      <circle cx="1000" cy="1010" r="44" fill="#BDEBCB"/>
+      <path d="M110 1420 C 190 1380, 290 1395, 380 1360" fill="none" stroke="#1F2120" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 18"/>
+    </svg>
+    <img id="foto" src="isabel.png" alt="" />
+    <svg class="fondo" width="1080" height="1920" viewBox="0 0 1080 1920" aria-hidden="true" style="pointer-events:none">
+      <path d="M-240 1760 C 100 1760, 250 1760, 380 1700 C 520 1640, 640 1640, 760 1720 C 860 1785, 980 1760, 1320 1760" fill="none" stroke="#FFE27A" stroke-width="240" stroke-linecap="round"/>
+    </svg>
+
+    <div class="etiqueta clave">Por qué la creé</div>
+    <h1 class="titulo clave">La tecnología no nos afecta a todas las personas igual</h1>
+    <div class="tarjeta clave" id="texto"><p class="texto">Pocas veces alguien explica qué nos hace. Creé Umbral para estudiarlo con evidencia, de una forma que se pueda recorrer y probar, desde Latinoamérica.</p></div>
+  </div>
+</body>
+</html>

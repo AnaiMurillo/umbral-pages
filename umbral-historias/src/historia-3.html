@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Historia 3 · Primer artículo</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <style>
+    .etiqueta { background: var(--rosa); }
+    .titulo { top: 380px; font-size: 118px; }
+    .titulo .marca i { background: var(--rosa); }
+    #bajada { position: absolute; left: 65px; top: 650px; width: 950px; font-size: 46px; line-height: 1.35; }
+    /* Teléfono: cuerpo tinta, pantalla crema; el botón para salir es diminuto y gris */
+    #tel { position: absolute; left: 390px; top: 795px; width: 300px; height: 470px; background: var(--tinta); border-radius: 56px; padding: 16px; }
+    #tel .pantalla { position: relative; width: 100%; height: 100%; background: var(--crema); border-radius: 42px; overflow: hidden; }
+    #tel .estado { position: absolute; left: 30px; right: 30px; top: 22px; display: flex; justify-content: space-between; }
+    #tel .estado i { display: block; height: 12px; border-radius: 6px; background: var(--tinta); }
+    #tel .cab { position: absolute; left: 26px; top: 62px; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 34px; letter-spacing: -0.03em; }
+    #tel .plan { position: absolute; left: 22px; right: 22px; top: 118px; height: 76px; background: var(--blanco); border: 1.5px solid var(--tinta); border-radius: 18px; }
+    #tel .plan b { position: absolute; left: 16px; top: 16px; width: 44px; height: 44px; border-radius: 50%; background: var(--mantequilla); }
+    #tel .plan i { position: absolute; left: 74px; height: 10px; border-radius: 5px; background: #DEDED6; }
+    #tel .suspender { position: absolute; left: 20px; right: 20px; top: 210px; height: 150px; border-radius: 999px; background: var(--rosa-v);
+      display: flex; align-items: center; justify-content: center; text-align: center; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 35px; line-height: 1.0; letter-spacing: -0.02em; }
+    #tel .cancelar { position: absolute; left: 0; right: 0; top: 380px; text-align: center; font-family: "Questrial"; font-size: 17px; color: var(--gris); }
+    #tel .home { position: absolute; left: 104px; right: 104px; bottom: 14px; height: 6px; border-radius: 3px; background: var(--tinta); }
+    #llamado { position: absolute; left: 65px; width: 950px; top: 1282px; display: flex; justify-content: center; align-items: center; gap: 16px;
+      font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 58px; letter-spacing: -0.03em; }
+  </style>
+</head>
+<body>
+  <div class="lienzo">
+    <!-- Fondo: el camino llega desde la historia 2 y termina aquí, debajo de la zona del enlace -->
+    <svg class="fondo" width="1080" height="1920" viewBox="0 0 1080 1920" aria-hidden="true">
+      <path d="M1080 0 L780 0 A300 300 0 0 0 1080 300 Z" fill="#FF8DC7"/>
+      <circle cx="930" cy="125" r="50" fill="#FFE27A"/>
+      <circle cx="250" cy="1030" r="150" fill="#FFCFE9"/>
+      <path d="M740 1250 A130 130 0 0 1 1000 1250 Z" fill="#BDEBCB"/>
+      <path d="M-240 1760 C 150 1760, 350 1800, 560 1790 C 760 1780, 900 1760, 975 1700" fill="none" stroke="#FF8DC7" stroke-width="240" stroke-linecap="round"/>
+    </svg>
+
+    <div class="etiqueta clave">Primer artículo</div>
+    <h1 class="titulo clave">¿Descuido tuyo o <span class="marca"><i></i><span>diseño</span></span>?</h1>
+    <p id="bajada" class="texto clave">Si pagas algo que no usas, puede que no sea solo descuido.</p>
+
+    <div id="tel" class="clave" aria-hidden="true">
+      <div class="pantalla">
+        <div class="estado"><i style="width:50px"></i><i style="width:56px"></i></div>
+        <div class="cab">Suscripción</div>
+        <div class="plan"><b></b><i style="top:24px;width:120px"></i><i style="top:44px;width:84px"></i></div>
+        <div class="suspender">Suspender<br>cuenta</div>
+        <div class="cancelar">cancelar</div>
+        <div class="home"></div>
+      </div>
+    </div>
+
+    <!-- Óvalo dibujado alrededor del "cancelar" diminuto -->
+    <svg class="fondo" width="1080" height="1920" viewBox="0 0 1080 1920" aria-hidden="true">
+      <ellipse cx="540" cy="1201" rx="74" ry="22" fill="none" stroke="#FF8DC7" stroke-width="6" transform="rotate(-3 540 1201)"/>
+    </svg>
+    <div id="llamado" class="clave">Léelo aquí
+      <svg width="56" height="64" viewBox="0 0 56 64" aria-hidden="true"><path d="M28 6 V54 M8 36 L28 56 L48 36" fill="none" stroke="#1F2120" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <!-- Zona libre para el sticker de enlace: 700 × 180, centrada, y 1360–1540. No se dibuja nada aquí. -->
+  </div>
+</body>
+</html>
