@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 const aqui = path.dirname(fileURLToPath(import.meta.url));
-const PIEZAS = ["historia-1", "historia-2", "historia-3", "portada"];
+const PIEZAS = ["historia-0", "historia-1", "historia-2", "historia-3", "portada", "miniatura"];
 const SEGURA = { x0: 65, x1: 1015, y0: 270, y1: 1580 };
 const ENLACE = { x0: 190, x1: 890, y0: 1360, y1: 1540 }; // 700 × 180 centrada, solo en la historia 3
 

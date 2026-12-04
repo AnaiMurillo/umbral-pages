@@ -15,7 +15,7 @@ Proyecto de Hyperframes (HTML + GSAP → MP4), 1080×1920, 30 fps.
 | Mapa horneado | `assets/mapa-region.json` ← `node tools/bake_mapa.mjs` |
 | Informe de viabilidad | `VIABILIDAD.md` · prototipos en `prototipos/` |
 | Video final | `out/articulo01_con_subtitulos.mp4` y `out/articulo01_sin_subtitulos.mp4` |
-| Miniatura | `out/miniatura.png` ← `tools/miniatura/miniatura.html` (captura con Playwright a 1080 × 1920) |
+| Miniatura | `out/miniatura.png` ← `../umbral-historias/src/miniatura.html` (mismo estilo que las historias; `node exportar.mjs` en esa carpeta) |
 | Sin subtítulos | se renderiza con `data-hidden` en el host `#subtitulos` de `index.html` |
 
 Comandos (desde esta carpeta, con las skills instaladas: `npx skills add heygen-com/hyperframes --all`):

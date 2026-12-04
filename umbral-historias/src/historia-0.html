@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Historia 0 · Umbral</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <style>
+    #marca { position: absolute; left: 65px; width: 950px; top: 560px; display: flex; flex-direction: column; align-items: center; }
+    #marca svg { display: block; }
+    #nombre { margin-top: 26px; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 236px; line-height: 0.9; letter-spacing: -0.04em; color: var(--tinta); }
+    #lema { position: absolute; left: 115px; width: 850px; top: 1150px; text-align: center; font-family: "Questrial"; font-size: 50px; line-height: 1.35; color: var(--gris); text-wrap: balance; }
+  </style>
+</head>
+<body>
+  <div class="lienzo">
+    <!-- Fondo: formas de recorte de papel; el camino nace aquí y sale por la derecha hacia la historia 1 -->
+    <svg class="fondo" width="1080" height="1920" viewBox="0 0 1080 1920" aria-hidden="true">
+      <path d="M760 0 A320 320 0 0 0 1080 320 L1080 0 Z" fill="#7CCBE8"/>
+      <circle cx="905" cy="120" r="70" fill="#FFE27A"/>
+      <path d="M0 160 A200 200 0 0 1 0 560 Z" fill="#FFCFE9"/>
+      <circle cx="120" cy="1430" r="48" fill="#BDEBCB"/>
+      <path d="M840 1440 l15 32 35 4 -26 24 8 35 -32 -18 -32 18 8 -35 -26 -24 35 -4 Z" fill="#FFE27A"/>
+      <path d="M540 2160 C 540 1900, 640 1760, 860 1760 C 960 1760, 1040 1760, 1320 1760" fill="none" stroke="#7CCBE8" stroke-width="240" stroke-linecap="round"/>
+      <path d="M200 1600 C 290 1560, 370 1580, 450 1550" fill="none" stroke="#1F2120" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 18"/>
+    </svg>
+
+    <div id="marca" class="clave">
+      <!-- Ícono de Umbral (el del favicon): una puerta y su umbral -->
+      <svg width="250" height="250" viewBox="0 0 32 32" aria-label="Umbral" role="img">
+        <rect width="32" height="32" rx="6" fill="#1F2120"/>
+        <rect x="9" y="7" width="14" height="18" fill="none" stroke="#FCFCF0" stroke-width="2.5"/>
+        <line x1="5" y1="25" x2="27" y2="25" stroke="#FFCFE9" stroke-width="3"/>
+      </svg>
+      <div id="nombre">umbral</div>
+    </div>
+    <p id="lema" class="clave">Behavioral HCI y <span style="white-space:nowrap">Human-Centered AI</span> para Latinoamérica.</p>
+  </div>
+</body>
+</html>
